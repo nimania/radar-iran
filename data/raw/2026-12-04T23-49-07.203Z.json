@@ -1,0 +1,191 @@
+{
+  "generated_at": "2026-12-04T23:49:07.203Z",
+  "source": "digikala-mcp",
+  "mode": "rotating",
+  "categories": {
+    "network": {
+      "label": "شبکه و ذخیره‌سازی",
+      "queries": [
+        "مودم هارد حافظه",
+        "شبکه و ذخیره‌سازی",
+        "مودم"
+      ],
+      "results": [
+        {
+          "query": "مودم هارد حافظه",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala returned HTTP 502. That is on their side - retry the same call in about a minute. The failure was recorded for the service owner."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "شبکه و ذخیره‌سازی",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala is temporarily not serving data (rate-limited on their side). Retry the same call in about 15-30 seconds. The failure was recorded for the service owner - no need to report it."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "مودم",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala is temporarily not serving data (rate-limited on their side). Retry the same call in about 15-30 seconds. The failure was recorded for the service owner - no need to report it."
+              }
+            ],
+            "isError": true
+          }
+        }
+      ]
+    },
+    "snacks": {
+      "label": "تنقلات و شیرینی",
+      "queries": [
+        "تنقلات شکلات بیسکویت",
+        "تنقلات و شیرینی",
+        "تنقلات"
+      ],
+      "results": [
+        {
+          "query": "تنقلات شکلات بیسکویت",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala is temporarily not serving data (rate-limited on their side). Retry the same call in about 15-30 seconds. The failure was recorded for the service owner - no need to report it."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "تنقلات و شیرینی",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala is temporarily not serving data (rate-limited on their side). Retry the same call in about 15-30 seconds. The failure was recorded for the service owner - no need to report it."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "تنقلات",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala is temporarily not serving data (rate-limited on their side). Retry the same call in about 15-30 seconds. The failure was recorded for the service owner - no need to report it."
+              }
+            ],
+            "isError": true
+          }
+        }
+      ]
+    },
+    "baby": {
+      "label": "کودک و نوزاد",
+      "queries": [
+        "کودک نوزاد",
+        "کودک و نوزاد",
+        "کودک"
+      ],
+      "results": [
+        {
+          "query": "کودک نوزاد",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala is temporarily not serving data (rate-limited on their side). Retry the same call in about 15-30 seconds. The failure was recorded for the service owner - no need to report it."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "کودک و نوزاد",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala returned HTTP 504. That is on their side - retry the same call in about a minute. The failure was recorded for the service owner."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "کودک",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala is temporarily not serving data (rate-limited on their side). Retry the same call in about 15-30 seconds. The failure was recorded for the service owner - no need to report it."
+              }
+            ],
+            "isError": true
+          }
+        }
+      ]
+    },
+    "garden": {
+      "label": "باغبانی",
+      "queries": [
+        "لوازم باغبانی",
+        "باغبانی",
+        "لوازم"
+      ],
+      "results": [
+        {
+          "query": "لوازم باغبانی",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala returned HTTP 504. That is on their side - retry the same call in about a minute. The failure was recorded for the service owner."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "باغبانی",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala returned HTTP 504. That is on their side - retry the same call in about a minute. The failure was recorded for the service owner."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "لوازم",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala returned HTTP 502. That is on their side - retry the same call in about a minute. The failure was recorded for the service owner."
+              }
+            ],
+            "isError": true
+          }
+        }
+      ]
+    }
+  }
+}
