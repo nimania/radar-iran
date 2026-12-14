@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T18:18:10.855Z",
-  "count": 5684,
+  "generated_at": "2026-12-14T07:41:48.762Z",
+  "count": 5712,
   "collection": {
     "mode": "rotating",
     "categories_scanned": 4,
@@ -57129,7 +57129,7 @@
       "brand": "متفرقه",
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 370000,
       "list_price": null,
       "discount_percent": 0,
@@ -57256,6 +57256,36 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "18421570",
+      "title": "مجسمه مدل دکوری",
+      "url": "https://www.digikala.com/product/dkp-18421570/مجسمه-مدل-دکوری",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/19a572e69bbe7400327551edffc67b686ee17964_1787636468.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 18500000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 5,
+      "rating_count": 1,
+      "seller": "برنزریا",
+      "rank": 1,
+      "available": true,
+      "badges": [],
+      "raw_ref": {
+        "query": "دکوراسیون"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "4448015",
       "title": "کتاب دکوراتیو هوم دیزاین کد HM DSGN 01",
       "url": "https://www.digikala.com/product/dkp-4448015/کتاب-دکوراتیو-هوم-دیزاین-کد-hm-dsgn-01",
@@ -57366,7 +57396,7 @@
       "brand": "متفرقه",
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-05T23:07:37.452Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 774200,
       "list_price": 790000,
       "discount_percent": 2,
@@ -57433,13 +57463,13 @@
       "brand": null,
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 1045000,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 1107780,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4,
       "rating_count": 79,
-      "seller": "بهی سنتر پلاس",
+      "seller": "پلونیا شاپ",
       "rank": 2,
       "available": true,
       "badges": [
@@ -57450,7 +57480,7 @@
       },
       "supplier": {},
       "signals": {
-        "price_change_pct": 0,
+        "price_change_pct": 6.01,
         "rank_change": 0,
         "is_new": false
       }
@@ -57465,14 +57495,14 @@
       "brand": "متفرقه",
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 340000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.2,
       "rating_count": 11,
       "seller": "دکو مارکت",
-      "rank": 2,
+      "rank": 3,
       "available": true,
       "badges": [
         "فروشنده معتبر"
@@ -57486,7 +57516,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -57601,7 +57631,7 @@
       "brand": null,
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 699000,
       "list_price": null,
       "discount_percent": 0,
@@ -57633,14 +57663,14 @@
       "brand": "متفرقه",
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 250000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.4,
       "rating_count": 72,
       "seller": "کالا میکس",
-      "rank": 3,
+      "rank": 4,
       "available": true,
       "badges": [
         "فروشنده معتبر"
@@ -57654,7 +57684,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -57801,17 +57831,17 @@
       "brand": null,
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 2199000,
-      "list_price": 2500000,
-      "discount_percent": 12,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 2500000,
+      "list_price": null,
+      "discount_percent": 0,
       "rating": 4.4,
-      "rating_count": 261,
+      "rating_count": 263,
       "seller": "خونه خاص",
       "rank": 4,
       "available": true,
       "badges": [
-        "فروش ویژه",
+        "انبار دیجی‌کالا",
         "فروشنده معتبر"
       ],
       "raw_ref": {
@@ -57819,7 +57849,7 @@
       },
       "supplier": {},
       "signals": {
-        "price_change_pct": 0,
+        "price_change_pct": 13.69,
         "rank_change": 0,
         "is_new": false
       }
@@ -57834,14 +57864,14 @@
       "brand": "متفرقه",
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 445000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.7,
       "rating_count": 22,
       "seller": "چوب ارا",
-      "rank": 4,
+      "rank": 5,
       "available": true,
       "badges": [
         "فروشنده معتبر",
@@ -57856,7 +57886,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -58011,16 +58041,19 @@
       "brand": null,
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 450000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.3,
-      "rating_count": 1056,
+      "rating_count": 1061,
       "seller": "چاپ پاییزان",
       "rank": 5,
       "available": true,
-      "badges": [],
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا"
+      ],
       "raw_ref": {
         "query": "دکوراسیون"
       },
@@ -58028,38 +58061,6 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "21115222",
-      "title": "مبل راحتی یکنفره مدل مینیمال چوبی هلندی",
-      "url": "https://www.digikala.com/product/dkp-21115222/مبل-راحتی-یکنفره-مدل-مینیمال-چوبی-هلندی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/3ea6c746dbf96d473b80d2f0ac38cabfb3e189ee_1766046735.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
-      "category_key": "home-decor",
-      "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 14970000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.5,
-      "rating_count": 2,
-      "seller": "مبلمان علیخانی",
-      "rank": 5,
-      "available": true,
-      "badges": [
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "دکوراسیون و مبلمان"
-      },
-      "supplier": {},
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 3,
         "is_new": false
       }
     },
@@ -58201,33 +58202,100 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "13246135",
-      "title": "دکوری مدل ست رومیزی مجموعه 8 عددی",
-      "url": "https://www.digikala.com/product/dkp-13246135/دکوری-مدل-ست-رومیزی-مجموعه-8-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/3a5f05b3154f214bf746e5b9ed8bd23420780d67_1786445935.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "21238767",
+      "title": "مبل راحتی هشت نفره شاهان دکور مدل مدرن 08",
+      "url": "https://www.digikala.com/product/dkp-21238767/مبل-راحتی-هشت-نفره-شاهان-دکور-مدل-مدرن-08",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/8d2713016206d95c79e59592b3a234e35716159d_1777963063.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "شاهان دکور",
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 477480,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 69069000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.8,
-      "rating_count": 1008,
-      "seller": "برای لبخندتون",
+      "rating": 2.8,
+      "rating_count": 9,
+      "seller": "شاهان دکور",
       "rank": 6,
       "available": true,
-      "badges": [],
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
       "raw_ref": {
         "query": "دکوراسیون و مبلمان"
       },
       "supplier": {
-        "name": "گالری هدیه مادربزرگ",
-        "url": "https://www.digikala.com/seller/GX6GM/"
+        "name": "شاهان دکور",
+        "url": "https://www.digikala.com/seller/CVVAY/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": 2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "18453098",
+      "title": "جاشمعی مدل کلبه کد 015",
+      "url": "https://www.digikala.com/product/dkp-18453098/جاشمعی-مدل-کلبه-کد-015",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/8a44045b9eeb081733d2319aba1ccffb16c58db0_1740512990.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 295000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.1,
+      "rating_count": 43,
+      "seller": "مرسانا شاپینگ",
+      "rank": 6,
+      "available": true,
+      "badges": [
+        "انبار دیجی‌کالا",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "دکوراسیون"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "21115222",
+      "title": "مبل راحتی یکنفره مدل مینیمال چوبی هلندی",
+      "url": "https://www.digikala.com/product/dkp-21115222/مبل-راحتی-یکنفره-مدل-مینیمال-چوبی-هلندی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/3ea6c746dbf96d473b80d2f0ac38cabfb3e189ee_1766046735.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 14970000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.5,
+      "rating_count": 2,
+      "seller": "مبلمان علیخانی",
+      "rank": 7,
+      "available": true,
+      "badges": [
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "دکوراسیون و مبلمان"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -58341,7 +58409,7 @@
       "brand": null,
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 2642400,
       "list_price": null,
       "discount_percent": 0,
@@ -58364,36 +58432,33 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "17949484",
-      "title": "مبل راحتی 8 نفره شاهان دکور مدل مینیمال کد 02",
-      "url": "https://www.digikala.com/product/dkp-17949484/مبل-راحتی-8-نفره-شاهان-دکور-مدل-مینیمال-کد-02",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/75e00c977b3e59d174e9b3464d5c02eb249550d1_1736273364.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "شاهان دکور",
+      "source_id": "13246135",
+      "title": "دکوری مدل ست رومیزی مجموعه 8 عددی",
+      "url": "https://www.digikala.com/product/dkp-13246135/دکوری-مدل-ست-رومیزی-مجموعه-8-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/3a5f05b3154f214bf746e5b9ed8bd23420780d67_1786445935.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 84240000,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 510000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 2.8,
-      "rating_count": 11,
-      "seller": "شاهان دکور",
-      "rank": 7,
+      "rating": 3.8,
+      "rating_count": 1014,
+      "seller": "گالری هدیه مادربزرگ",
+      "rank": 8,
       "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "بهترین قیمت در ۳۰ روز گذشته"
-      ],
+      "badges": [],
       "raw_ref": {
         "query": "دکوراسیون و مبلمان"
       },
       "supplier": {
-        "name": "شاهان دکور",
-        "url": "https://www.digikala.com/seller/CVVAY/"
+        "name": "گالری هدیه مادربزرگ",
+        "url": "https://www.digikala.com/seller/GX6GM/"
       },
       "signals": {
-        "price_change_pct": -15.76,
-        "rank_change": 1,
+        "price_change_pct": 6.81,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -58600,36 +58665,31 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "21238767",
-      "title": "مبل راحتی هشت نفره شاهان دکور مدل مدرن 08",
-      "url": "https://www.digikala.com/product/dkp-21238767/مبل-راحتی-هشت-نفره-شاهان-دکور-مدل-مدرن-08",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/8d2713016206d95c79e59592b3a234e35716159d_1777963063.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "شاهان دکور",
+      "source_id": "23286094",
+      "title": "اویز دیواری دکوراتیو و نظم‌دهنده لوازم حیوانات خانگی مدل Becausecat",
+      "url": "https://www.digikala.com/product/dkp-23286094/آویز-دیواری-دکوراتیو-و-نظمدهنده-لوازم-حیوانات-خانگی-مدل-becausecat",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/9d81d71c608b73089f593d3c5d58adeb45cc596c_1794912534.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 69069000,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 155000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 2.8,
-      "rating_count": 9,
-      "seller": "شاهان دکور",
+      "rating": null,
+      "rating_count": 0,
+      "seller": "اکاشا استور",
       "rank": 8,
       "available": true,
-      "badges": [
-        "ارسال توسط فروشنده"
-      ],
+      "badges": [],
       "raw_ref": {
-        "query": "دکوراسیون و مبلمان"
+        "query": "دکوراسیون"
       },
-      "supplier": {
-        "name": "شاهان دکور",
-        "url": "https://www.digikala.com/seller/CVVAY/"
-      },
+      "supplier": {},
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
       }
     },
     {
@@ -58848,6 +58908,72 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "21419828",
+      "title": "جعبه دکوری مدل کتاب دکوراتیو طرح هوم دکور کد 59",
+      "url": "https://www.digikala.com/product/dkp-21419828/جعبه-دکوری-مدل-کتاب-دکوراتیو-طرح-هوم-دکور-کد-59",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/1d78e1699df376523b66f027ce23ed89db7f3f64_1770585515.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 278000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.5,
+      "rating_count": 45,
+      "seller": "کوچرو کمپانی",
+      "rank": 9,
+      "available": true,
+      "badges": [],
+      "raw_ref": {
+        "query": "دکوراسیون"
+      },
+      "supplier": {
+        "name": "کوچرو کمپانی",
+        "url": "https://www.digikala.com/seller/GYCXX/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "21292590",
+      "title": "مبل راحتی 7 نفره مدل مینیمال",
+      "url": "https://www.digikala.com/product/dkp-21292590/مبل-راحتی-7-نفره-مدل-مینیمال",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/456d05656228a53fa6b41d4112b8166a0ced1be8_1777963063.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 59000000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.6,
+      "rating_count": 16,
+      "seller": "مبلمان ملودی",
+      "rank": 9,
+      "available": true,
+      "badges": [],
+      "raw_ref": {
+        "query": "دکوراسیون و مبلمان"
+      },
+      "supplier": {
+        "name": "مبلمان ملودی",
+        "url": "https://www.digikala.com/seller/HUM2W/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "1835477",
       "title": "ماکت دکوری طرح مبل دو نفره بسته 2 عددی",
       "url": "https://www.digikala.com/product/dkp-1835477/ماکت-دکوری-طرح-مبل-دو-نفره-بسته-2-عددی",
@@ -58855,14 +58981,14 @@
       "brand": "متفرقه",
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 150000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 3.5,
       "rating_count": 4,
       "seller": "کالا میکس",
-      "rank": 9,
+      "rank": 10,
       "available": true,
       "badges": [
         "فروشنده معتبر"
@@ -58876,39 +59002,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "21131607",
-      "title": "مبل راحتی یکنفره مدل مینیمال Rs01",
-      "url": "https://www.digikala.com/product/dkp-21131607/مبل-راحتی-یکنفره-مدل-مینیمال-rs01",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/ab9800e1662dc38369d62cfc5cd510996d6b452c_1791281421.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
-      "category_key": "home-decor",
-      "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 12730000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 2,
-      "rating_count": 2,
-      "seller": "مبلمان علیخانی",
-      "rank": 10,
-      "available": true,
-      "badges": [
-        "تنها 3 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "دکوراسیون خانه مبلمان"
-      },
-      "supplier": {},
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -59226,35 +59320,64 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "18976089",
-      "title": "ماکت دکوری مبلمان مینیاتوری مدل مینو مجموعه 7 عددی",
-      "url": "https://www.digikala.com/product/dkp-18976089/ماکت-دکوری-مبلمان-مینیاتوری-مدل-مینو-مجموعه-7-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/77e76ced45e3529569241c01afe5daf49e09ab9e_1753815096.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "23059804",
+      "title": "پوستر طرح دکوراسیون مدل مسیر ورودی خانه کد DVL1624",
+      "url": "https://www.digikala.com/product/dkp-23059804/پوستر-طرح-دکوراسیون-مدل-مسیر-ورودی-خانه-کد-dvl1624",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/c52bcd096e710aac540dd4ee5b93b76f7c1919f4_1792962544.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-04T07:47:40.365Z",
-      "price": 1298000,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 169000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.2,
-      "rating_count": 12,
-      "seller": "گالری هنری نهال",
+      "rating": null,
+      "rating_count": 0,
+      "seller": "هایکا هوم",
+      "rank": 10,
+      "available": true,
+      "badges": [
+        "بهترین قیمت در ۳۰ روز گذشته"
+      ],
+      "raw_ref": {
+        "query": "دکوراسیون"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "21131607",
+      "title": "مبل راحتی یکنفره مدل مینیمال Rs01",
+      "url": "https://www.digikala.com/product/dkp-21131607/مبل-راحتی-یکنفره-مدل-مینیمال-rs01",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/ab9800e1662dc38369d62cfc5cd510996d6b452c_1791281421.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 12730000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 2,
+      "rating_count": 2,
+      "seller": "مبلمان علیخانی",
       "rank": 11,
       "available": true,
       "badges": [
         "تنها 2 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
-        "query": "دکوراسیون و مبلمان"
+        "query": "دکوراسیون خانه مبلمان"
       },
-      "supplier": {
-        "name": "گالری هنری نهال",
-        "url": "https://www.digikala.com/seller/CN9MX/"
-      },
+      "supplier": {},
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -59433,39 +59556,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "21419828",
-      "title": "جعبه دکوری مدل کتاب دکوراتیو طرح هوم دکور کد 59",
-      "url": "https://www.digikala.com/product/dkp-21419828/جعبه-دکوری-مدل-کتاب-دکوراتیو-طرح-هوم-دکور-کد-59",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/1d78e1699df376523b66f027ce23ed89db7f3f64_1770585515.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "home-decor",
-      "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-11-23T11:06:23.684Z",
-      "price": 278000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.5,
-      "rating_count": 38,
-      "seller": "کوچرو کمپانی",
-      "rank": 11,
-      "available": true,
-      "badges": [],
-      "raw_ref": {
-        "query": "دکوراسیون"
-      },
-      "supplier": {
-        "name": "کوچرو کمپانی",
-        "url": "https://www.digikala.com/seller/GYCXX/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 4,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "7904122",
       "title": "ریسه ال ای دی مدل دکوریشن طول 2 متر",
       "url": "https://www.digikala.com/product/dkp-7904122/ریسه-ال-ای-دی-مدل-دکوریشن-طول-2-متر",
@@ -59473,17 +59563,17 @@
       "brand": null,
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 199000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.6,
       "rating_count": 40,
-      "seller": "شبکه پخش دید برتر",
+      "seller": "شایا استور",
       "rank": 11,
       "available": true,
       "badges": [
-        "فروشنده معتبر"
+        "تنها 3 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "دکوراسیون"
@@ -59505,7 +59595,7 @@
       "brand": null,
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 27570000,
       "list_price": null,
       "discount_percent": 0,
@@ -59523,40 +59613,42 @@
       "supplier": {},
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "21292590",
-      "title": "مبل راحتی 7 نفره مدل مینیمال",
-      "url": "https://www.digikala.com/product/dkp-21292590/مبل-راحتی-7-نفره-مدل-مینیمال",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/456d05656228a53fa6b41d4112b8166a0ced1be8_1777963063.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "18976089",
+      "title": "ماکت دکوری مبلمان مینیاتوری مدل مینو مجموعه 7 عددی",
+      "url": "https://www.digikala.com/product/dkp-18976089/ماکت-دکوری-مبلمان-مینیاتوری-مدل-مینو-مجموعه-7-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/77e76ced45e3529569241c01afe5daf49e09ab9e_1753815096.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 59000000,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 1298000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.6,
-      "rating_count": 16,
-      "seller": "مبلمان ملودی",
-      "rank": 11,
+      "rating": 3.2,
+      "rating_count": 12,
+      "seller": "گالری هنری نهال",
+      "rank": 12,
       "available": true,
-      "badges": [],
+      "badges": [
+        "تنها 2 عدد در انبار باقی مانده"
+      ],
       "raw_ref": {
-        "query": "دکوراسیون خانه مبلمان"
+        "query": "دکوراسیون و مبلمان"
       },
       "supplier": {
-        "name": "مبلمان ملودی",
-        "url": "https://www.digikala.com/seller/HUM2W/"
+        "name": "گالری هنری نهال",
+        "url": "https://www.digikala.com/seller/CN9MX/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 2,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -59763,104 +59855,31 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "19987461",
-      "title": "مبل راحتی هشت نفره یابان مدل مینیمال",
-      "url": "https://www.digikala.com/product/dkp-19987461/مبل-راحتی-هشت-نفره-یابان-مدل-مینیمال",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/8a56d0af9faa5b288a8044af2d2215d50c5d6321_1777963056.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "یابان",
-      "category_key": "home-decor",
-      "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 61500000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 2.7,
-      "rating_count": 24,
-      "seller": "تولیدی راول",
-      "rank": 12,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 2 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "دکوراسیون و مبلمان"
-      },
-      "supplier": {
-        "name": "دکوراسیون و مبلمان پاپیلون",
-        "url": "https://www.digikala.com/seller/C7VYZ/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "21072804",
-      "title": "مبل راحتی یکنفره مدل مینیمال موچی",
-      "url": "https://www.digikala.com/product/dkp-21072804/مبل-راحتی-یکنفره-مدل-مینیمال-موچی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/144b96e25f7d3bf381834a10c00d0a423a140061_1765438992.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "21539954",
+      "title": "ست 8 تکه هفت سین دکوری بتنی مدل دفورمه",
+      "url": "https://www.digikala.com/product/dkp-21539954/ست-8-تکه-هفت-سین-دکوری-بتنی-مدل-دفورمه",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/0c63b67330ea92aee6d21114063e50cbdf9aa913_1772125509.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": null,
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 23470000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "مبلمان علیخانی",
-      "rank": 13,
-      "available": true,
-      "badges": [
-        "تنها 3 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "دکوراسیون و مبلمان"
-      },
-      "supplier": {},
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -6,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "13363531",
-      "title": "ست اسباب بازی لوازم خانه مدل مبلمان مجموعه 5 عددی",
-      "url": "https://www.digikala.com/product/dkp-13363531/ست-اسباب-بازی-مدل-مبلمان-r-01-5-تیکه",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/2966f9ef915798b9474cd49cef37a0b76c1005bb_1700030961.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "home-decor",
-      "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 989000,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 1000000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 5,
-      "rating_count": 3,
-      "seller": "خونه ی باربی",
-      "rank": 13,
+      "rating_count": 1,
+      "seller": "خانه آرا مدرن",
+      "rank": 12,
       "available": true,
-      "badges": [
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
+      "badges": [],
       "raw_ref": {
-        "query": "دکوراسیون خانه مبلمان"
+        "query": "دکوراسیون"
       },
-      "supplier": {
-        "name": "خونه ی باربی",
-        "url": "https://www.digikala.com/seller/ESCEV/"
-      },
+      "supplier": {},
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
       }
     },
     {
@@ -60114,16 +60133,17 @@
       "brand": null,
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-11-28T01:53:34.913Z",
-      "price": 99800,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 104420,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.8,
-      "rating_count": 31,
-      "seller": "راسگوادو",
+      "rating": 3.7,
+      "rating_count": 32,
+      "seller": "فروشگاه توپ تاپ",
       "rank": 13,
       "available": true,
       "badges": [
+        "فروشنده معتبر",
         "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
@@ -60131,7 +60151,7 @@
       },
       "supplier": {},
       "signals": {
-        "price_change_pct": 0,
+        "price_change_pct": 4.63,
         "rank_change": 0,
         "is_new": false
       }
@@ -60166,6 +60186,114 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "4963001",
+      "title": "ماکت دکوری مدل میز و صندلی مجموعه 3 عددی",
+      "url": "https://www.digikala.com/product/dkp-4963001/ماکت-دکوری-مدل-میز-و-صندلی-مجموعه-3-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/2b1ecdb7c3f6179d1c5b730fbcf5cbe564fafe5b_1618981157.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 340000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.6,
+      "rating_count": 30,
+      "seller": "دکو مارکت",
+      "rank": 13,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "دکوراسیون و مبلمان"
+      },
+      "supplier": {
+        "name": "دکو مارکت",
+        "url": "https://www.digikala.com/seller/AGFDW/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 4,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "19987461",
+      "title": "مبل راحتی هشت نفره یابان مدل مینیمال",
+      "url": "https://www.digikala.com/product/dkp-19987461/مبل-راحتی-هشت-نفره-یابان-مدل-مینیمال",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/8a56d0af9faa5b288a8044af2d2215d50c5d6321_1777963056.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "یابان",
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 61500000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 2.7,
+      "rating_count": 24,
+      "seller": "تولیدی راول",
+      "rank": 14,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "تنها 2 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "دکوراسیون و مبلمان"
+      },
+      "supplier": {
+        "name": "دکوراسیون و مبلمان پاپیلون",
+        "url": "https://www.digikala.com/seller/C7VYZ/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "13363531",
+      "title": "ست اسباب بازی لوازم خانه مدل مبلمان مجموعه 5 عددی",
+      "url": "https://www.digikala.com/product/dkp-13363531/ست-اسباب-بازی-مدل-مبلمان-r-01-5-تیکه",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/2966f9ef915798b9474cd49cef37a0b76c1005bb_1700030961.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 989000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 5,
+      "rating_count": 3,
+      "seller": "خونه ی باربی",
+      "rank": 14,
+      "available": true,
+      "badges": [
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "دکوراسیون خانه مبلمان"
+      },
+      "supplier": {
+        "name": "خونه ی باربی",
+        "url": "https://www.digikala.com/seller/ESCEV/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -60459,13 +60587,13 @@
       "brand": null,
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 650000,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 640000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 3.3,
-      "rating_count": 34,
-      "seller": "برای لبخندتون",
+      "rating_count": 37,
+      "seller": "خوروش",
       "rank": 14,
       "available": true,
       "badges": [],
@@ -60474,7 +60602,7 @@
       },
       "supplier": {},
       "signals": {
-        "price_change_pct": 0,
+        "price_change_pct": -1.54,
         "rank_change": 0,
         "is_new": false
       }
@@ -60482,35 +60610,32 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "12969853",
-      "title": "مبل راحتی هشت نفره شاهان دکور مدل هوگو",
-      "url": "https://www.digikala.com/product/dkp-12969853/مبل-راحتی-هشت-نفره-شاهان-دکور-مدل-هوکو",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6ded49a79721f4ecf0bb5eae9e284a3e9521041a_1777963044.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "شاهان دکور",
+      "source_id": "21072804",
+      "title": "مبل راحتی یکنفره مدل مینیمال موچی",
+      "url": "https://www.digikala.com/product/dkp-21072804/مبل-راحتی-یکنفره-مدل-مینیمال-موچی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/144b96e25f7d3bf381834a10c00d0a423a140061_1765438992.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 68607000,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 21800000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.5,
-      "rating_count": 51,
-      "seller": "شاهان دکور",
-      "rank": 14,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "مبل هاناا",
+      "rank": 15,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده"
+        "بهترین قیمت در ۳۰ روز گذشته"
       ],
       "raw_ref": {
         "query": "دکوراسیون و مبلمان"
       },
-      "supplier": {
-        "name": "شاهان دکور",
-        "url": "https://www.digikala.com/seller/CVVAY/"
-      },
+      "supplier": {},
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": 2,
+        "price_change_pct": -7.12,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -60876,12 +61001,12 @@
       "brand": null,
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 860000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 3.9,
-      "rating_count": 24,
+      "rating_count": 25,
       "seller": "جاوید شاپ",
       "rank": 15,
       "available": true,
@@ -60966,77 +61091,6 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "2584324",
-      "title": "ماکت دکوری طرح صندلی راحتی مدل Q1 بسته 2 عددی",
-      "url": "https://www.digikala.com/product/dkp-2584324/ماکت-دکوری-طرح-صندلی-راحتی-مدل-q1-بسته-2-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/119930488.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "home-decor",
-      "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 295000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.2,
-      "rating_count": 236,
-      "seller": "چوب ارا",
-      "rank": 15,
-      "available": true,
-      "badges": [
-        "فروشنده معتبر",
-        "تنها 3 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "دکوراسیون و مبلمان"
-      },
-      "supplier": {
-        "name": "چوب ارا",
-        "url": "https://www.digikala.com/seller/5AN5T/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "15347300",
-      "title": "مگنت طرح مبلمان خانه کد wmg2810",
-      "url": "https://www.digikala.com/product/dkp-15347300/مگنت-طرح-مبلمان-خانه-کد-wmg2810",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/5f64cceed18f22540caa89efeb8b181f67319a52_1714717357.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "home-decor",
-      "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 123560,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "میناگر",
-      "rank": 16,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "دکوراسیون خانه مبلمان"
-      },
-      "supplier": {
-        "name": "میناگر",
-        "url": "https://www.digikala.com/seller/FSZUC/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
         "is_new": false
       }
     },
@@ -61239,6 +61293,75 @@
         "price_change_pct": 0,
         "rank_change": 2,
         "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "19922945",
+      "title": "مبل ال راحتی 5 نفره شاهان دکور مدل کمجا کد 02",
+      "url": "https://www.digikala.com/product/dkp-19922945/مبل-ال-راحتی-5-نفره-شاهان-دکور-مدل-کمجا-کد-02",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/49672df12be34d5a1359e0d4138fe20cfa2a604d_1785062865.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "شاهان دکور",
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 39044500,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.3,
+      "rating_count": 20,
+      "seller": "شاهان دکور",
+      "rank": 16,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "دکوراسیون و مبلمان"
+      },
+      "supplier": {
+        "name": "شاهان دکور",
+        "url": "https://www.digikala.com/seller/CVVAY/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 4,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "7467650",
+      "title": "قاب عکس کرانه مدل FT2020-1318 رومیزی",
+      "url": "https://www.digikala.com/product/dkp-7467650/قاب-عکس-کرانه-مدل-ft2020-1318-رومیزی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/04ad12b7989426e6f4e0a866e3ef498dd74b42b1_1778046738.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 380000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.4,
+      "rating_count": 984,
+      "seller": "کرانه گالری",
+      "rank": 16,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "دکوراسیون"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
       }
     },
     {
@@ -61628,7 +61751,7 @@
       "brand": null,
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 299000,
       "list_price": null,
       "discount_percent": 0,
@@ -61651,37 +61774,35 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "4963001",
-      "title": "ماکت دکوری مدل میز و صندلی مجموعه 3 عددی",
-      "url": "https://www.digikala.com/product/dkp-4963001/ماکت-دکوری-مدل-میز-و-صندلی-مجموعه-3-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/2b1ecdb7c3f6179d1c5b730fbcf5cbe564fafe5b_1618981157.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "17949484",
+      "title": "مبل راحتی 8 نفره شاهان دکور مدل مینیمال کد 02",
+      "url": "https://www.digikala.com/product/dkp-17949484/مبل-راحتی-8-نفره-شاهان-دکور-مدل-مینیمال-کد-02",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/75e00c977b3e59d174e9b3464d5c02eb249550d1_1736273364.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "شاهان دکور",
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 340000,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 100002060,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 4.6,
-      "rating_count": 30,
-      "seller": "دکو مارکت",
-      "rank": 17,
+      "rating": 2.8,
+      "rating_count": 11,
+      "seller": "شاهان دکور",
+      "rank": 18,
       "available": true,
       "badges": [
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "فروشنده معتبر"
+        "ارسال توسط فروشنده"
       ],
       "raw_ref": {
         "query": "دکوراسیون و مبلمان"
       },
       "supplier": {
-        "name": "دکو مارکت",
-        "url": "https://www.digikala.com/seller/AGFDW/"
+        "name": "شاهان دکور",
+        "url": "https://www.digikala.com/seller/CVVAY/"
       },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": 2,
+        "price_change_pct": 18.71,
+        "rank_change": -11,
         "is_new": false
       }
     },
@@ -62198,6 +62319,108 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "9656127",
+      "title": "مبل راحتی سه نفره شاهان دکور مدل 2020 کد 20-33",
+      "url": "https://www.digikala.com/product/dkp-9656127/مبل-راحتی-سه-نفره-شاهان-دکور-مدل-2020-کد-20-33",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/8cd0bab94de07fd52ab2bde033360a3dd35bed3c_1777963036.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 21483000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.6,
+      "rating_count": 42,
+      "seller": "شاهان دکور",
+      "rank": 18,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "دکوراسیون خانه مبلمان"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "13285452",
+      "title": "پرده نوین دکور سیلوانا مدل لاکچری 28 _ 1 سایز 280x140 سانتی‌متر",
+      "url": "https://www.digikala.com/product/dkp-13285452/پرده-نوین-دکور-سیلوانا-مدل-لاکچری-28-1-سایز-280x140-سانتیمتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/9b145e1b656bede29512c738e56ea97d955a8c51_1699434740.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 1699000,
+      "list_price": 3300000,
+      "discount_percent": 49,
+      "rating": 4.2,
+      "rating_count": 165,
+      "seller": "نوین دکوراتیو",
+      "rank": 18,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "دکوراسیون"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "15347300",
+      "title": "مگنت طرح مبلمان خانه کد wmg2810",
+      "url": "https://www.digikala.com/product/dkp-15347300/مگنت-طرح-مبلمان-خانه-کد-wmg2810",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/5f64cceed18f22540caa89efeb8b181f67319a52_1714717357.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 135000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "میناگر",
+      "rank": 19,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "دکوراسیون خانه مبلمان"
+      },
+      "supplier": {
+        "name": "میناگر",
+        "url": "https://www.digikala.com/seller/FSZUC/"
+      },
+      "signals": {
+        "price_change_pct": 9.26,
+        "rank_change": -3,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "3449432",
       "title": "ماکت دکوری طرح میز و صندلی ناهار خوری مدل A3",
       "url": "https://www.digikala.com/product/dkp-3449432/ماکت-دکوری-طرح-میز-و-صندلی-ناهار-خوری-مدل-a3",
@@ -62649,7 +62872,7 @@
       "brand": "شاهان دکور",
       "category_key": "home-decor",
       "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 47250000,
       "list_price": null,
       "discount_percent": 0,
@@ -62657,6 +62880,71 @@
       "rating_count": 8,
       "seller": "شاهان دکور",
       "rank": 19,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "دکوراسیون و مبلمان"
+      },
+      "supplier": {
+        "name": "شاهان دکور",
+        "url": "https://www.digikala.com/seller/CVVAY/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "9825106",
+      "title": "فرش ماشینی زانیس مدل مدرن طرح اشپزخانه زمینه قهوه ای",
+      "url": "https://www.digikala.com/product/dkp-9825106/فرش-ماشینی-زانیس-مدل-مدرن-طرح-آشپزخانه-زمینه-قهوه-ای",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e4411b4f8134adff425b42a23fca8ea0eeab395c_1787637273.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 319000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.7,
+      "rating_count": 27,
+      "seller": "فرش چاپی زانیس",
+      "rank": 19,
+      "available": true,
+      "badges": [],
+      "raw_ref": {
+        "query": "دکوراسیون"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "12969853",
+      "title": "مبل راحتی هشت نفره شاهان دکور مدل هوگو",
+      "url": "https://www.digikala.com/product/dkp-12969853/مبل-راحتی-هشت-نفره-شاهان-دکور-مدل-هوکو",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6ded49a79721f4ecf0bb5eae9e284a3e9521041a_1777963044.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "شاهان دکور",
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 68607000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.5,
+      "rating_count": 52,
+      "seller": "شاهان دکور",
+      "rank": 20,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده"
@@ -62670,7 +62958,43 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": -6,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "2584324",
+      "title": "ماکت دکوری طرح صندلی راحتی مدل Q1 بسته 2 عددی",
+      "url": "https://www.digikala.com/product/dkp-2584324/ماکت-دکوری-طرح-صندلی-راحتی-مدل-q1-بسته-2-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/119930488.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 295000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.2,
+      "rating_count": 237,
+      "seller": "چوب ارا",
+      "rank": 20,
+      "available": true,
+      "badges": [
+        "فروشنده معتبر",
+        "تنها 3 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "دکوراسیون و مبلمان"
+      },
+      "supplier": {
+        "name": "چوب ارا",
+        "url": "https://www.digikala.com/seller/5AN5T/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -5,
         "is_new": false
       }
     },
@@ -62702,41 +63026,6 @@
       "supplier": {
         "name": "چاپ دکوراتیو آدرین",
         "url": "https://www.digikala.com/seller/FJNC2/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "19922945",
-      "title": "مبل ال راحتی 5 نفره شاهان دکور مدل کمجا کد 02",
-      "url": "https://www.digikala.com/product/dkp-19922945/مبل-ال-راحتی-5-نفره-شاهان-دکور-مدل-کمجا-کد-02",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/49672df12be34d5a1359e0d4138fe20cfa2a604d_1785062865.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "شاهان دکور",
-      "category_key": "home-decor",
-      "category_label": "دکوراسیون و مبلمان",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 39044500,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.3,
-      "rating_count": 16,
-      "seller": "شاهان دکور",
-      "rank": 20,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "دکوراسیون خانه مبلمان"
-      },
-      "supplier": {
-        "name": "شاهان دکور",
-        "url": "https://www.digikala.com/seller/CVVAY/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -63429,6 +63718,39 @@
         "price_change_pct": 0,
         "rank_change": 0,
         "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "23024498",
+      "title": "اباژور مدل چراغ دکوری رومیزی",
+      "url": "https://www.digikala.com/product/dkp-23024498/آباژور-مدل-چراغ-دکوری-رومیزی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b948034b03e46a2b32c4c6af2f5a3f6b1d5cd366_1792569298.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "home-decor",
+      "category_label": "دکوراسیون و مبلمان",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 1990000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "هایلا استور",
+      "rank": 20,
+      "available": true,
+      "badges": [
+        "تنها 1 عدد در انبار باقی مانده",
+        "بهترین قیمت در ۳۰ روز گذشته"
+      ],
+      "raw_ref": {
+        "query": "دکوراسیون"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
       }
     },
     {
@@ -91288,38 +91610,35 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "13155954",
-      "title": "مجموعه ظروف سفری کمپینگ مدل AL-308 بسته 8 عددی",
-      "url": "https://www.digikala.com/product/dkp-13155954/مجموعه-ظروف-سفری-کمپینگ-مدل-al-308-بسته-8-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/dcb7fb2c8db20fbdf2a77ed30c9eb2418087e7a8_1787435109.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "22078095",
+      "title": "چادر کمپینگ 8 نفره نیچرهایک مدل CNH22ZP015",
+      "url": "https://www.digikala.com/product/dkp-22078095/چادر-کمپینگ-8-نفره-نیچرهایک-مدل-cnh22zp015",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/ec19ffe3a3a1b36782bb802c230059625ad8dd20_1782198760.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 5027850,
-      "list_price": 5586500,
-      "discount_percent": 10,
-      "rating": 4,
-      "rating_count": 138,
-      "seller": "کمپینگ کلاب",
-      "rank": 2,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 151305000,
+      "list_price": 198949990,
+      "discount_percent": 24,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "کاپری استور",
+      "rank": 1,
       "available": true,
       "badges": [
         "فروش ویژه",
         "ارسال توسط فروشنده",
-        "بهترین قیمت در ۳۰ روز گذشته"
+        "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
-        "query": "کمپینگ سفر"
+        "query": "کمپینگ"
       },
-      "supplier": {
-        "name": "سراج کمپ",
-        "url": "https://www.digikala.com/seller/ERWDG/"
-      },
+      "supplier": {},
       "signals": {
-        "price_change_pct": -11.58,
-        "rank_change": 0,
-        "is_new": false
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
       }
     },
     {
@@ -91390,37 +91709,68 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "17086264",
-      "title": "افتابه سفری هپی کمپ مدل 46819",
-      "url": "https://www.digikala.com/product/dkp-17086264/آفتابه-سفری-هپی-کمپ-مدل-46819",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/0ae93c229bfef1504c218677dd4f457700824969_1730104740.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "22986982",
+      "title": "کیسه خواب یک نفره کمپ مدل 700N",
+      "url": "https://www.digikala.com/product/dkp-22986982/کیسه-خواب-کمپ-مدل-700n",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/4d5d070da5d6998b983d4d237e382cef3d37b72e_1792150116.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 16480000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "آلپیکا کمپ",
+      "rank": 2,
+      "available": true,
+      "badges": [],
+      "raw_ref": {
+        "query": "کمپینگ"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "13155954",
+      "title": "مجموعه ظروف سفری کمپینگ مدل AL-308 بسته 8 عددی",
+      "url": "https://www.digikala.com/product/dkp-13155954/مجموعه-ظروف-سفری-کمپینگ-مدل-al-308-بسته-8-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/dcb7fb2c8db20fbdf2a77ed30c9eb2418087e7a8_1787435109.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 207000,
-      "list_price": 230000,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 5027850,
+      "list_price": 5586500,
       "discount_percent": 10,
-      "rating": 3.9,
-      "rating_count": 320,
-      "seller": "ماجراجویی",
+      "rating": 4,
+      "rating_count": 138,
+      "seller": "کمپینگ کلاب",
       "rank": 3,
       "available": true,
       "badges": [
         "فروش ویژه",
-        "فروشنده معتبر",
+        "ارسال توسط فروشنده",
+        "تنها 3 عدد در انبار باقی مانده",
         "بهترین قیمت در ۳۰ روز گذشته"
       ],
       "raw_ref": {
         "query": "کمپینگ سفر"
       },
       "supplier": {
-        "name": "ماجراجویی",
-        "url": "https://www.digikala.com/seller/5A9JJ/"
+        "name": "سراج کمپ",
+        "url": "https://www.digikala.com/seller/ERWDG/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -91543,25 +91893,25 @@
       "brand": null,
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 1699000,
-      "list_price": 1845000,
-      "discount_percent": 8,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 1624000,
+      "list_price": null,
+      "discount_percent": 0,
       "rating": 4.1,
-      "rating_count": 1002,
-      "seller": "کالا آذین",
+      "rating_count": 1010,
+      "seller": "کالای خواب شمس",
       "rank": 3,
       "available": true,
       "badges": [
-        "فروش ویژه",
-        "فروشنده معتبر"
+        "ارسال سریع دیجی‌کالا",
+        "ارسال توسط فروشنده"
       ],
       "raw_ref": {
         "query": "کمپینگ"
       },
       "supplier": {},
       "signals": {
-        "price_change_pct": 0,
+        "price_change_pct": -4.41,
         "rank_change": 0,
         "is_new": false
       }
@@ -91648,17 +91998,18 @@
       "brand": "متفرقه",
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 390000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4,
-      "rating_count": 210,
+      "rating_count": 218,
       "seller": "سدید اسپرت",
       "rank": 4,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
         "فروشنده معتبر"
       ],
       "raw_ref": {
@@ -91677,6 +92028,43 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "10889777",
+      "title": "مجموعه ظروف سفری مدل EXTRA",
+      "url": "https://www.digikala.com/product/dkp-10889777/مجموعه-ظروف-سفری-مدل-extra",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/ce54dff47dec1250485cd23c1406f799c1e05cbb_1787434976.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 650000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.4,
+      "rating_count": 1321,
+      "seller": "کوه مان",
+      "rank": 4,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ سفر"
+      },
+      "supplier": {
+        "name": "ستاره صنعت",
+        "url": "https://www.digikala.com/seller/FMKGH/"
+      },
+      "signals": {
+        "price_change_pct": 6.32,
+        "rank_change": 2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "19037178",
       "title": "افتابه سفری مدل هپی کمپ",
       "url": "https://www.digikala.com/product/dkp-19037178/آفتابه-سفری-مدل-هپی-کمپ",
@@ -91684,12 +92072,12 @@
       "brand": "متفرقه",
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 210000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4,
-      "rating_count": 102,
+      "rating_count": 104,
       "seller": "ماجراجویی",
       "rank": 5,
       "available": true,
@@ -91704,8 +92092,8 @@
         "url": "https://www.digikala.com/seller/5A9JJ/"
       },
       "signals": {
-        "price_change_pct": 1.45,
-        "rank_change": -2,
+        "price_change_pct": 0,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -91822,17 +92210,16 @@
       "brand": null,
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 3740000,
-      "list_price": 5500000,
-      "discount_percent": 32,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 4800000,
+      "list_price": null,
+      "discount_percent": 0,
       "rating": 3.6,
       "rating_count": 5,
       "seller": "هوم کالا رویال",
       "rank": 5,
       "available": true,
       "badges": [
-        "فروش ویژه",
         "ارسال توسط فروشنده",
         "فروشنده معتبر"
       ],
@@ -91841,7 +92228,7 @@
       },
       "supplier": {},
       "signals": {
-        "price_change_pct": 0,
+        "price_change_pct": 28.34,
         "rank_change": 0,
         "is_new": false
       }
@@ -91849,36 +92236,35 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "10889777",
-      "title": "مجموعه ظروف سفری مدل EXTRA",
-      "url": "https://www.digikala.com/product/dkp-10889777/مجموعه-ظروف-سفری-مدل-extra",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/ce54dff47dec1250485cd23c1406f799c1e05cbb_1787434976.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "17086264",
+      "title": "افتابه سفری هپی کمپ مدل 46819",
+      "url": "https://www.digikala.com/product/dkp-17086264/آفتابه-سفری-هپی-کمپ-مدل-46819",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/0ae93c229bfef1504c218677dd4f457700824969_1730104740.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 611360,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 250000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 4.4,
-      "rating_count": 1313,
-      "seller": "اینتکس ایران شاپ",
+      "rating": 3.9,
+      "rating_count": 320,
+      "seller": "ماجراجویی",
       "rank": 6,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 3 عدد در انبار باقی مانده"
+        "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "کمپینگ سفر"
       },
       "supplier": {
-        "name": "ستاره صنعت",
-        "url": "https://www.digikala.com/seller/FMKGH/"
+        "name": "ماجراجویی",
+        "url": "https://www.digikala.com/seller/5A9JJ/"
       },
       "signals": {
-        "price_change_pct": -0.3,
-        "rank_change": -1,
+        "price_change_pct": 20.77,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -92052,6 +92438,40 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "23273733",
+      "title": "تبر سفری لایف کمپ مدل L8 45890",
+      "url": "https://www.digikala.com/product/dkp-23273733/تبر-50cm-لایف-کمپ-مدل-l8-45890",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/512e4765f65aecb76c7edc01b2cfbbbb8cd30f60_1794832207.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 4691000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "کاپری استور",
+      "rank": 6,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "ارسال توسط فروشنده",
+        "تنها 3 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "22450065",
       "title": "نظم دهنده سفری مدل کمپینگ کد 700 بسته 7 عددی",
       "url": "https://www.digikala.com/product/dkp-22450065/نظم-دهنده-سفری-مدل-کمپینگ-کد-700-بسته-7-عددی",
@@ -92132,22 +92552,23 @@
       "brand": "لایف کمپ",
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 890000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 4.2,
-      "rating_count": 102,
+      "rating": 4.3,
+      "rating_count": 109,
       "seller": "کوه مان",
       "rank": 7,
       "available": true,
       "badges": [
         "ارسال سریع دیجی‌کالا",
         "انبار دیجی‌کالا",
-        "فروشنده معتبر"
+        "فروشنده معتبر",
+        "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
-        "query": "سفر و کمپینگ"
+        "query": "کمپینگ"
       },
       "supplier": {
         "name": "کوه مان",
@@ -92267,35 +92688,36 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "16571518",
-      "title": "مجموعه ظروف سفری لایف کمپ مدل کمپو 211",
-      "url": "https://www.digikala.com/product/dkp-16571518/مجموعه-ظروف-سفری-لایف-کمپ-مدل-کمپو-211",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/39fa919addc4bae2e1080e38b808b76ff1634b74_1787435323.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "2661138",
+      "title": "استند سفری مدل MA1007",
+      "url": "https://www.digikala.com/product/dkp-2661138/استند-سفری-مدل-ma1007",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/120331836.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 750000,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 253200,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 4.5,
-      "rating_count": 15,
-      "seller": "ماجراجویی",
-      "rank": 8,
+      "rating": 4.2,
+      "rating_count": 719,
+      "seller": "کمپ بوم باکس",
+      "rank": 7,
       "available": true,
       "badges": [
-        "فروشنده معتبر"
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا"
       ],
       "raw_ref": {
         "query": "کمپینگ سفر"
       },
       "supplier": {
-        "name": "ماجراجویی",
-        "url": "https://www.digikala.com/seller/5A9JJ/"
+        "name": "کمپ بوم باکس",
+        "url": "https://www.digikala.com/seller/J2JJJ/"
       },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
+        "price_change_pct": 19.15,
+        "rank_change": 4,
         "is_new": false
       }
     },
@@ -92309,12 +92731,12 @@
       "brand": "متفرقه",
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 1750000,
       "list_price": 2000000,
       "discount_percent": 13,
-      "rating": 4.8,
-      "rating_count": 14,
+      "rating": 4.6,
+      "rating_count": 17,
       "seller": " کیف استار",
       "rank": 8,
       "available": true,
@@ -92416,70 +92838,35 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "587478",
-      "title": "اجاق گاز سفری مدل ZT - 202",
-      "url": "https://www.digikala.com/product/dkp-587478/اجاق-گاز-سفری-مدل-zt-202",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/4d07c9b93a99e5915884de7cffcb5118a5c7f287_1787433637.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "20892498",
+      "title": "اجاق سفری مدل portable",
+      "url": "https://www.digikala.com/product/dkp-20892498/اجاق-سفری-مدل-portable",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/1e3a23535ef6f8cb475041d972774419dc6242fb_1763134428.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 987670,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.3,
-      "rating_count": 2183,
-      "seller": "نوتی مارکت",
-      "rank": 9,
-      "available": true,
-      "badges": [],
-      "raw_ref": {
-        "query": "کمپینگ سفر"
-      },
-      "supplier": {
-        "name": "بهار کام",
-        "url": "https://www.digikala.com/seller/AYF6M/"
-      },
-      "signals": {
-        "price_change_pct": 0.25,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "14320105",
-      "title": "میز سفری مدل کمپی",
-      "url": "https://www.digikala.com/product/dkp-14320105/میز-سفری-مدل-کمپی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/ad624e76ba3a8c6bd16ece8069fec5f804371d43_1707030901.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "travel",
-      "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 1970000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.1,
-      "rating_count": 357,
-      "seller": "گروه صنعتی میکائیل",
-      "rank": 9,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 4150000,
+      "list_price": 5000000,
+      "discount_percent": 17,
+      "rating": 3.7,
+      "rating_count": 58,
+      "seller": "پخش ارزونی",
+      "rank": 8,
       "available": true,
       "badges": [
-        "انبار دیجی‌کالا",
+        "فروش ویژه",
+        "ارسال توسط فروشنده",
         "فروشنده معتبر"
       ],
       "raw_ref": {
-        "query": "کمپینگ"
+        "query": "کمپینگ سفر"
       },
-      "supplier": {
-        "name": "شاپ صنعت",
-        "url": "https://www.digikala.com/seller/F6W4D/"
-      },
+      "supplier": {},
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
       }
     },
     {
@@ -92545,6 +92932,109 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "382473",
+      "title": "اجاق سفری مدل ZT-202",
+      "url": "https://www.digikala.com/product/dkp-382473/اجاق-سفری-مدل-zt-202",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/f29a53f59a41d423d1952ec597ab87348e395792_1787227889.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 999070,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4,
+      "rating_count": 386,
+      "seller": "نوتی مارکت",
+      "rank": 9,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ سفر"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "23158534",
+      "title": "میز و صندلی تاشو سفری تیا کمپ مدل 11 فنر تمام فوم همراه با کیف قابل حمل، مجموعه 5 عددی",
+      "url": "https://www.digikala.com/product/dkp-23158534/میز-و-صندلی-تاشو-سفری-مدل-11-فنر-تمام-فوم-همراه-با-کیف-قابل-حمل-مجموعه-5-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/c3836276c06d6c966986d2bc829fc5650cc8f785_1793874200.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 10050000,
+      "list_price": 15000000,
+      "discount_percent": 33,
+      "rating": 3.5,
+      "rating_count": 23,
+      "seller": "تیا تنت",
+      "rank": 9,
+      "available": true,
+      "badges": [
+        "فروش ویژه"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "587478",
+      "title": "اجاق گاز سفری مدل ZT - 202",
+      "url": "https://www.digikala.com/product/dkp-587478/اجاق-گاز-سفری-مدل-zt-202",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/4d07c9b93a99e5915884de7cffcb5118a5c7f287_1787433637.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 1016140,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.3,
+      "rating_count": 2192,
+      "seller": "آسا خانگی تهران",
+      "rank": 10,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ سفر"
+      },
+      "supplier": {
+        "name": "بهار کام",
+        "url": "https://www.digikala.com/seller/AYF6M/"
+      },
+      "signals": {
+        "price_change_pct": 2.88,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -92649,37 +93139,34 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "2661138",
-      "title": "استند سفری مدل MA1007",
-      "url": "https://www.digikala.com/product/dkp-2661138/استند-سفری-مدل-ma1007",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/120331836.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "23204737",
+      "title": "فلاسک شوتای مدل کمپی گنجایش 1.5 لیتر",
+      "url": "https://www.digikala.com/product/dkp-23204737/فلاسک-شوتای-مدل-کمپی-حجم-۱۵-لیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/292be892090265af5d243734b0862b2d10dbadd6_1794295046.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 212510,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 4450000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 4.2,
-      "rating_count": 714,
-      "seller": "کمپینو شاپ",
-      "rank": 11,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "ماه خونه شاپ",
+      "rank": 10,
       "available": true,
       "badges": [
         "ارسال سریع دیجی‌کالا",
-        "ارسال توسط فروشنده"
+        "ارسال توسط فروشنده",
+        "تنها 2 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
-        "query": "کمپینگ سفر"
-      },
-      "supplier": {
-        "name": "کمپ بوم باکس",
-        "url": "https://www.digikala.com/seller/J2JJJ/"
+        "query": "کمپینگ"
       },
       "signals": {
-        "price_change_pct": 0.91,
-        "rank_change": -1,
-        "is_new": false
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
       }
     },
     {
@@ -93003,43 +93490,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "20402200",
-      "title": "دفتر طراحی 50 برگ خندالو طرح کمپینگ (Camping) کد N5824",
-      "url": "https://www.digikala.com/product/dkp-20402200/دفتر-طراحی-50-برگ-خندالو-طرح-کمپینگ-camping-کد-n5824",
-      "image": "https://dkstatics-public.digikala.com/digikala-content-creation-requests/4a31dbb19d6962996f66cf052018bfb938989ce1_1757513345.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "خندالو",
-      "category_key": "travel",
-      "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-11-29T17:40:55.606Z",
-      "price": 359000,
-      "list_price": 450000,
-      "discount_percent": 20,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "خندالو",
-      "rank": 11,
-      "available": true,
-      "badges": [
-        "بلک فرایدی",
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "کمپینگ سفر"
-      },
-      "supplier": {
-        "name": "خندالو",
-        "url": "https://www.digikala.com/seller/5A9HF/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "19474964",
       "title": "نگهدارنده اب لایف کمپ مدل سه حالته کد 45824",
       "url": "https://www.digikala.com/product/dkp-19474964/نگهدارنده-آب-لايف-کمپ-مدل-سه-حالته-کد-45824",
@@ -93047,14 +93497,14 @@
       "brand": "لایف کمپ",
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 1473820,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 1485210,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.4,
-      "rating_count": 877,
+      "rating_count": 886,
       "seller": "اینتکس ایران شاپ",
-      "rank": 12,
+      "rank": 11,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده"
@@ -93067,8 +93517,77 @@
         "url": "https://www.digikala.com/seller/CCVRX/"
       },
       "signals": {
-        "price_change_pct": 12.94,
-        "rank_change": -7,
+        "price_change_pct": 0.77,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "21875686",
+      "title": "اسپرسوساز سفری لایف کمپ مدل L04 کد 45882",
+      "url": "https://www.digikala.com/product/dkp-21875686/اسپرسوساز-سفری-لایف-کمپ-مدل-l04-کد-45882",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/97cedfdfc2eae6fc4c00ca3a097eacd6af6c23ae_1779620720.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 48431000,
+      "list_price": 56379520,
+      "discount_percent": 14,
+      "rating": 4,
+      "rating_count": 1,
+      "seller": "کاپری استور",
+      "rank": 11,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال توسط فروشنده",
+        "تنها 2 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "16571518",
+      "title": "مجموعه ظروف سفری لایف کمپ مدل کمپو 211",
+      "url": "https://www.digikala.com/product/dkp-16571518/مجموعه-ظروف-سفری-لایف-کمپ-مدل-کمپو-211",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/39fa919addc4bae2e1080e38b808b76ff1634b74_1787435323.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 890000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.5,
+      "rating_count": 15,
+      "seller": "ماجراجویی",
+      "rank": 12,
+      "available": true,
+      "badges": [
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ سفر"
+      },
+      "supplier": {
+        "name": "ماجراجویی",
+        "url": "https://www.digikala.com/seller/5A9JJ/"
+      },
+      "signals": {
+        "price_change_pct": 18.67,
+        "rank_change": -4,
         "is_new": false
       }
     },
@@ -93213,36 +93732,34 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "15894254",
-      "title": "افتابه سفری هپی کمپ کد 46819",
-      "url": "https://www.digikala.com/product/dkp-15894254/آفتابه-سفری-هپی-کمپ-کد-46819",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e05d3ed8f5458885bf4c442e85952787359ebc28_1719243331.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "23144824",
+      "title": "ساک سفری دیکمپ مدل travel 068 با ابعاد 23×25×53 سانتی‌متر",
+      "url": "https://www.digikala.com/product/dkp-23144824/ساک-سفری-دیکمپ-مدل-travel-068-با-ابعاد-232553-سانتیمتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/04a4bea4e43afa69c710545f6d25137ddf21d3ab_1793773149.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 210000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.8,
-      "rating_count": 46,
-      "seller": "ماجراجویی",
-      "rank": 13,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 3243000,
+      "list_price": 5560000,
+      "discount_percent": 42,
+      "rating": 4.2,
+      "rating_count": 11,
+      "seller": "دیجی‌کالا",
+      "rank": 12,
       "available": true,
       "badges": [
-        "فروشنده معتبر"
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا"
       ],
       "raw_ref": {
-        "query": "کمپینگ سفر"
-      },
-      "supplier": {
-        "name": "تایرلند کمپ",
-        "url": "https://www.digikala.com/seller/H5RS2/"
+        "query": "کمپینگ"
       },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": -2,
-        "is_new": false
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
       }
     },
     {
@@ -93467,24 +93984,26 @@
       "brand": null,
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 960000,
-      "list_price": null,
-      "discount_percent": 0,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 959040,
+      "list_price": 999000,
+      "discount_percent": 4,
       "rating": 4.3,
-      "rating_count": 849,
-      "seller": "رپینو",
+      "rating_count": 851,
+      "seller": "اوروس",
       "rank": 13,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده"
+        "فروش ویژه",
+        "ارسال توسط فروشنده",
+        "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "کمپینگ"
       },
       "supplier": {},
       "signals": {
-        "price_change_pct": 0,
+        "price_change_pct": -0.1,
         "rank_change": 0,
         "is_new": false
       }
@@ -93499,20 +94018,21 @@
       "brand": "متفرقه",
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
+      "observed_at": "2026-12-14T07:41:48.762Z",
       "price": 315060,
       "list_price": 350000,
       "discount_percent": 10,
       "rating": 4.3,
-      "rating_count": 1299,
+      "rating_count": 1309,
       "seller": "تکهام کالا",
-      "rank": 14,
+      "rank": 13,
       "available": true,
       "badges": [
         "فروش ویژه",
         "ارسال سریع دیجی‌کالا",
         "ارسال توسط فروشنده",
-        "فروشنده معتبر"
+        "فروشنده معتبر",
+        "بهترین قیمت در ۳۰ روز گذشته"
       ],
       "raw_ref": {
         "query": "کمپینگ سفر"
@@ -93523,7 +94043,42 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "14320105",
+      "title": "میز سفری مدل کمپی",
+      "url": "https://www.digikala.com/product/dkp-14320105/میز-سفری-مدل-کمپی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/ad624e76ba3a8c6bd16ece8069fec5f804371d43_1707030901.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 2000000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.1,
+      "rating_count": 361,
+      "seller": "شاپ صنعت",
+      "rank": 14,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ سفر"
+      },
+      "supplier": {
+        "name": "شاپ صنعت",
+        "url": "https://www.digikala.com/seller/F6W4D/"
+      },
+      "signals": {
+        "price_change_pct": 1.52,
+        "rank_change": -5,
         "is_new": false
       }
     },
@@ -93772,6 +94327,40 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "23318375",
+      "title": "کول پشتی مردانه مدل King",
+      "url": "https://www.digikala.com/product/dkp-23318375/کول-پشتی-مردانه-مدل-king",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e90d5d63b1ab52a813272433bb827e11d2c8f48c_1795126541.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 7100000,
+      "list_price": 9500000,
+      "discount_percent": 25,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "کاریبو بگ",
+      "rank": 14,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "تنها 1 عدد در انبار باقی مانده",
+        "بهترین قیمت در ۳۰ روز گذشته"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "20405179",
       "title": "نظم دهنده سفری کوه پیما مدل N5 مجموعه 5 عددی",
       "url": "https://www.digikala.com/product/dkp-20405179/نظم-دهنده-سفری-کوه-پیما-مدل-n5-مجموعه-5-عددی",
@@ -93972,6 +94561,69 @@
         "price_change_pct": 0,
         "rank_change": 0,
         "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "23162799",
+      "title": "کیف پیک نیک مدل کمپ و طبیعتگردی H88",
+      "url": "https://www.digikala.com/product/dkp-23162799/کیف-پیک-نیک-مدل-کمپ-و-طبیعتگردی-h88",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/41a046b6271096219fb2f5e1b5f660e860761650_1793900457.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 997000,
+      "list_price": 1200000,
+      "discount_percent": 17,
+      "rating": null,
+      "rating_count": 0,
+      "seller": " کیف استار",
+      "rank": 15,
+      "available": true,
+      "badges": [
+        "فروش ویژه"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ سفر"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "2221231",
+      "title": "بخاری سفری کد 123",
+      "url": "https://www.digikala.com/product/dkp-2221231/بخاری-سفری-کد-123",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/114410635.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 844000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.1,
+      "rating_count": 547,
+      "seller": "اینتکس ایران شاپ",
+      "rank": 15,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ"
+      },
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
       }
     },
     {
@@ -94195,6 +94847,108 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "21994319",
+      "title": "کتری سفری لایف کمپ مدل 45855L",
+      "url": "https://www.digikala.com/product/dkp-21994319/کتری-سفری-لایف-کمپ-مدل-45855l",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/1e109f39ba8e2fea35b57a2ef0a8b634a1d38fd7_1781348116.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 1750000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.7,
+      "rating_count": 6,
+      "seller": "کوه مان",
+      "rank": 16,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ سفر"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "22572241",
+      "title": "کوله پشتی روزمره زنانه برزنتی مدل 05",
+      "url": "https://www.digikala.com/product/dkp-22572241/کوله-پشتی-روزمره-زنانه-برزنتی-مدل-05",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b6cc97ed9024d4317ecfb55a7101b249e01b0b70_1787645770.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 1824000,
+      "list_price": 4375000,
+      "discount_percent": 58,
+      "rating": 4.3,
+      "rating_count": 22,
+      "seller": "دیجی‌کالا",
+      "rank": 16,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "15894254",
+      "title": "افتابه سفری هپی کمپ کد 46819",
+      "url": "https://www.digikala.com/product/dkp-15894254/آفتابه-سفری-هپی-کمپ-کد-46819",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e05d3ed8f5458885bf4c442e85952787359ebc28_1719243331.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 210000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.8,
+      "rating_count": 46,
+      "seller": "ماجراجویی",
+      "rank": 17,
+      "available": true,
+      "badges": [
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ سفر"
+      },
+      "supplier": {
+        "name": "تایرلند کمپ",
+        "url": "https://www.digikala.com/seller/H5RS2/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -4,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "16821397",
       "title": "باربیکیو مدل لایف کمپ",
       "url": "https://www.digikala.com/product/dkp-16821397/باربیکیو-مدل-لایف-کمپ",
@@ -94202,17 +94956,16 @@
       "brand": null,
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 9264000,
-      "list_price": 9825000,
-      "discount_percent": 6,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 9825000,
+      "list_price": null,
+      "discount_percent": 0,
       "rating": 5,
       "rating_count": 1,
       "seller": "کاپری استور",
-      "rank": 16,
+      "rank": 17,
       "available": true,
       "badges": [
-        "فروش ویژه",
         "ارسال توسط فروشنده",
         "تنها 1 عدد در انبار باقی مانده"
       ],
@@ -94221,44 +94974,7 @@
       },
       "supplier": {},
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "592518",
-      "title": "اجاق گاز سفری مدل 202",
-      "url": "https://www.digikala.com/product/dkp-592518/اجاق-گاز-سفری-مدل-202",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/521192.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "travel",
-      "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 1014300,
-      "list_price": 1470000,
-      "discount_percent": 31,
-      "rating": 4.3,
-      "rating_count": 3963,
-      "seller": " برق مارکت",
-      "rank": 17,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "کمپینگ سفر"
-      },
-      "supplier": {
-        "name": "همای ایران",
-        "url": "https://www.digikala.com/seller/G4FYV/"
-      },
-      "signals": {
-        "price_change_pct": 4.57,
+        "price_change_pct": 6.06,
         "rank_change": -1,
         "is_new": false
       }
@@ -94374,34 +95090,36 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "22018760",
-      "title": "ساک مسافرتی مردانه 46 لیتری چرم کروکو مدل YB1006",
-      "url": "https://www.digikala.com/product/dkp-22018760/ساک-مسافرتی-مردانه-46-لیتری-چرم-کروکو-مدل-yb1006",
-      "image": "https://dkstatics-public.digikala.com/digikala-content-creation-requests/201cecc53ac1700d17380a18f2c38dab3f826ce9_1781446033.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "source_id": "592518",
+      "title": "اجاق گاز سفری مدل 202",
+      "url": "https://www.digikala.com/product/dkp-592518/اجاق-گاز-سفری-مدل-202",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/521192.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
       "category_key": "travel",
       "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 23145000,
-      "list_price": 46290000,
-      "discount_percent": 50,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "چرم کروکو",
-      "rank": 17,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 1040000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.3,
+      "rating_count": 3985,
+      "seller": "همای ایران",
+      "rank": 18,
       "available": true,
       "badges": [
-        "فروش ویژه",
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
+        "ارسال سریع دیجی‌کالا",
+        "ارسال توسط فروشنده"
       ],
       "raw_ref": {
-        "query": "کمپینگ"
+        "query": "کمپینگ سفر"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "همای ایران",
+        "url": "https://www.digikala.com/seller/G4FYV/"
+      },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
+        "price_change_pct": 2.53,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -94930,39 +95648,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "15893836",
-      "title": "کیف پول سفری هپی کمپ کد 46823",
-      "url": "https://www.digikala.com/product/dkp-15893836/کیف-پول-سفری-هپی-کمپ-کد-46823",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/4c59d510d4b5fcb1392c9c7c988ab9355b94737c_1719142754.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
-      "category_key": "travel",
-      "category_label": "سفر و کمپینگ",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 900000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.5,
-      "rating_count": 32,
-      "seller": "کوه مان",
-      "rank": 18,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "کمپینگ"
-      },
-      "supplier": {},
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "18741742",
       "title": "دفتر لیست خرید 50 برگ خندالو طرح کمپینگ (Camping) کد N5824",
       "url": "https://www.digikala.com/product/dkp-18741742/دفتر-لیست-خرید-50-برگ-خندالو-طرح-کمپینگ-camping-کد-n5824",
@@ -94994,6 +95679,110 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "19840653",
+      "title": "کوله پشتی پیل ارو مدل PBM1",
+      "url": "https://www.digikala.com/product/dkp-19840653/کوله-پشتی-پیل-آرو-مدل-pbm1",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/66aa991f711f51a8588ae67febffdc3f1afed7ec_1753465284.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 1799000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.4,
+      "rating_count": 72,
+      "seller": "پیلارو",
+      "rank": 18,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "20402200",
+      "title": "دفتر طراحی 50 برگ خندالو طرح کمپینگ (Camping) کد N5824",
+      "url": "https://www.digikala.com/product/dkp-20402200/دفتر-طراحی-50-برگ-خندالو-طرح-کمپینگ-camping-کد-n5824",
+      "image": "https://dkstatics-public.digikala.com/digikala-content-creation-requests/4a31dbb19d6962996f66cf052018bfb938989ce1_1757513345.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "خندالو",
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 359000,
+      "list_price": 450000,
+      "discount_percent": 20,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "خندالو",
+      "rank": 19,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ سفر"
+      },
+      "supplier": {
+        "name": "خندالو",
+        "url": "https://www.digikala.com/seller/5A9HF/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -8,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "22018760",
+      "title": "ساک مسافرتی مردانه 46 لیتری چرم کروکو مدل YB1006",
+      "url": "https://www.digikala.com/product/dkp-22018760/ساک-مسافرتی-مردانه-46-لیتری-چرم-کروکو-مدل-yb1006",
+      "image": "https://dkstatics-public.digikala.com/digikala-content-creation-requests/201cecc53ac1700d17380a18f2c38dab3f826ce9_1781446033.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 23145000,
+      "list_price": 46290000,
+      "discount_percent": 50,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "چرم کروکو",
+      "rank": 19,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -95592,6 +96381,39 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "15893836",
+      "title": "کیف پول سفری هپی کمپ کد 46823",
+      "url": "https://www.digikala.com/product/dkp-15893836/کیف-پول-سفری-هپی-کمپ-کد-46823",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/4c59d510d4b5fcb1392c9c7c988ab9355b94737c_1719142754.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 900000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.5,
+      "rating_count": 32,
+      "seller": "کوه مان",
+      "rank": 20,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -96249,6 +97071,39 @@
         "price_change_pct": 0,
         "rank_change": 0,
         "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "2070266",
+      "title": "افتابه مسافرتی کد 1001",
+      "url": "https://www.digikala.com/product/dkp-2070266/آفتابه-مسافرتی-کد-1001",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/113588937.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "travel",
+      "category_label": "سفر و کمپینگ",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 88000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.1,
+      "rating_count": 21322,
+      "seller": "لمیز کالا",
+      "rank": 20,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا"
+      ],
+      "raw_ref": {
+        "query": "کمپینگ سفر"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
       }
     },
     {
@@ -107639,43 +108494,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "126057",
-      "title": "عطر جیبی زنانه ژک ساف مدل 713 حجم 20 میلی لیتر",
-      "url": "https://www.digikala.com/product/dkp-126057/عطر-جیبی-زنانه-ژک-ساف-مدل-713-حجم-20-میلی-لیتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/bd952a2b8313ec29ba1842d0acf5e8b75de84c21_1788943380.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "ژک ساف",
-      "category_key": "perfume",
-      "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 584000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.2,
-      "rating_count": 2232,
-      "seller": "گالری کهن",
-      "rank": 1,
-      "available": true,
-      "badges": [
-        "ارسال سریع دیجی‌کالا",
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "عطر"
-      },
-      "supplier": {
-        "name": "گالری کهن",
-        "url": "https://www.digikala.com/seller/AATCE/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "4833434",
       "title": "عطر جیبی مردانه اسکلاره مدل CRD Aventus حجم 35 میلی لیتر به همراه عطر جیبی مردانه مدل Silver Scent",
       "url": "https://www.digikala.com/product/dkp-4833434/عطر-جیبی-مردانه-اسکلاره-مدل-crd-aventus-حجم-35-میلی-لیتر-به-همراه-عطر-جیبی-مردانه-مدل-silver-scent",
@@ -107683,19 +108501,19 @@
       "brand": "اسکلاره",
       "category_key": "perfume",
       "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 849300,
-      "list_price": 1817500,
-      "discount_percent": 53,
-      "rating": 4.2,
-      "rating_count": 2070,
-      "seller": "دیجی‌کالا",
-      "rank": 2,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 850000,
+      "list_price": 1378940,
+      "discount_percent": 38,
+      "rating": 4.1,
+      "rating_count": 2086,
+      "seller": "کانتینر",
+      "rank": 1,
       "available": true,
       "badges": [
-        "فروش ویژه",
         "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا"
+        "انبار دیجی‌کالا",
+        "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "عطر"
@@ -107705,8 +108523,46 @@
         "url": "https://www.digikala.com/seller/5A52N/"
       },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
+        "price_change_pct": 0.08,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "126057",
+      "title": "عطر جیبی زنانه ژک ساف مدل 713 حجم 20 میلی لیتر",
+      "url": "https://www.digikala.com/product/dkp-126057/عطر-جیبی-زنانه-ژک-ساف-مدل-713-حجم-20-میلی-لیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/bd952a2b8313ec29ba1842d0acf5e8b75de84c21_1788943380.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "ژک ساف",
+      "category_key": "perfume",
+      "category_label": "عطر و ادکلن",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 575900,
+      "list_price": 857400,
+      "discount_percent": 33,
+      "rating": 4.2,
+      "rating_count": 2243,
+      "seller": "دیجی‌کالا",
+      "rank": 2,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "عطر"
+      },
+      "supplier": {
+        "name": "گالری کهن",
+        "url": "https://www.digikala.com/seller/AATCE/"
+      },
+      "signals": {
+        "price_change_pct": -1.39,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -107738,43 +108594,6 @@
       "supplier": {
         "name": "گروه سادات ایران",
         "url": "https://www.digikala.com/seller/HCUH5/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "19060904",
-      "title": "ادوپرفیوم زنانه الحمبرا مدل یارا صورتی با رایحه شیرین حجم 35 میلی لیتر",
-      "url": "https://www.digikala.com/product/dkp-19060904/ادوپرفیوم-زنانه-الحمبرا-مدل-یارا-صورتی-با-رایحه-شیرین-حجم-35-میلی-لیتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/184bd17fbfa8d1a19a1e8ee918b67ac18b2f1b42_1788950149.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "الحمبرا",
-      "category_key": "perfume",
-      "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 104610,
-      "list_price": 125000,
-      "discount_percent": 16,
-      "rating": 3.7,
-      "rating_count": 323,
-      "seller": "ایران خاتون",
-      "rank": 3,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "عطر"
-      },
-      "supplier": {
-        "name": "ایران خاتون",
-        "url": "https://www.digikala.com/seller/DAEG2/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -107820,35 +108639,36 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "2076296",
-      "title": "ادکلن مردانه گلان مدل EAUDE COLOGNE حجم 90 میلی‌لیتر",
-      "url": "https://www.digikala.com/product/dkp-2076296/ادکلن-مردانه-گلان-مدل-eaude-cologne-حجم-90-میلیلیتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/eef0b38bae4b5e80bff6c2a78045e630d351881d_1788950559.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "گلان",
+      "source_id": "104532",
+      "title": "عطر جیبی مردانه ژک ساف مدل Victor حجم 22 میلی لیتر",
+      "url": "https://www.digikala.com/product/dkp-104532/عطر-جیبی-مردانه-ژک-ساف-مدل-victor-حجم-22-میلی-لیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/fb2a152e432a6b385b217eeca3235565a4282539_1788942513.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "ژک ساف",
       "category_key": "perfume",
       "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 472110,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 600000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.7,
-      "rating_count": 13189,
-      "seller": "کیامی شاپ",
-      "rank": 4,
+      "rating": 4.2,
+      "rating_count": 8325,
+      "seller": "حریق سبز",
+      "rank": 3,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده"
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا"
       ],
       "raw_ref": {
         "query": "عطر"
       },
       "supplier": {
-        "name": "کیامی شاپ",
-        "url": "https://www.digikala.com/seller/J2J59/"
+        "name": "پرشین سلکت",
+        "url": "https://www.digikala.com/seller/5AMPJ/"
       },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
+        "price_change_pct": -1.48,
+        "rank_change": 3,
         "is_new": false
       }
     },
@@ -107924,36 +108744,73 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "19547224",
-      "title": "ادوپرفیوم زنانه فراگرنس پرشیا 116 مدل اکلت با رایحه خنک حجم 35 میلی‌لیتر",
-      "url": "https://www.digikala.com/product/dkp-19547224/ادوپرفیوم-زنانه-فراگرنس-پرشیا-116-مدل-اکلت-با-رایحه-خنک-حجم-35-میلیلیتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/f8f4605f307aaaa4a2fb155a8897b6d3d3515af7_1788950223.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "فراگرنس پرشیا 116",
+      "source_id": "92209",
+      "title": "عطر جیبی زنانه ژک ساف مدل Sweet Love حجم 20 میلی لیتر",
+      "url": "https://www.digikala.com/product/dkp-92209/عطر-جیبی-زنانه-ژک-ساف-مدل-sweet-love-حجم-20-میلی-لیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/a41f7f05e190b56145d0756165ec7791061f7dd8_1788951852.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "ژک ساف",
       "category_key": "perfume",
       "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 435000,
-      "list_price": 564000,
-      "discount_percent": 23,
-      "rating": 3.7,
-      "rating_count": 217,
-      "seller": "عطر گلهای بهاری",
-      "rank": 5,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 536500,
+      "list_price": 857400,
+      "discount_percent": 37,
+      "rating": 4.2,
+      "rating_count": 6301,
+      "seller": "دیجی‌کالا",
+      "rank": 4,
       "available": true,
       "badges": [
         "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا"
+      ],
+      "raw_ref": {
+        "query": "عطر"
+      },
+      "supplier": {
+        "name": " ژینوس مارکت",
+        "url": "https://www.digikala.com/seller/GWVKN/"
+      },
+      "signals": {
+        "price_change_pct": 2.43,
+        "rank_change": 3,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "19060904",
+      "title": "ادوپرفیوم زنانه الحمبرا مدل یارا صورتی با رایحه شیرین حجم 35 میلی لیتر",
+      "url": "https://www.digikala.com/product/dkp-19060904/ادوپرفیوم-زنانه-الحمبرا-مدل-یارا-صورتی-با-رایحه-شیرین-حجم-35-میلی-لیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/184bd17fbfa8d1a19a1e8ee918b67ac18b2f1b42_1788950149.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "الحمبرا",
+      "category_key": "perfume",
+      "category_label": "عطر و ادکلن",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 231990,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.7,
+      "rating_count": 350,
+      "seller": "اوریفکده",
+      "rank": 5,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
         "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "عطر"
       },
       "supplier": {
-        "name": "عطر گلهای بهاری",
-        "url": "https://www.digikala.com/seller/D9CFE/"
+        "name": "ایران خاتون",
+        "url": "https://www.digikala.com/seller/DAEG2/"
       },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
+        "price_change_pct": 121.77,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -107993,76 +108850,35 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "104532",
-      "title": "عطر جیبی مردانه ژک ساف مدل Victor حجم 22 میلی لیتر",
-      "url": "https://www.digikala.com/product/dkp-104532/عطر-جیبی-مردانه-ژک-ساف-مدل-victor-حجم-22-میلی-لیتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/fb2a152e432a6b385b217eeca3235565a4282539_1788942513.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "ژک ساف",
+      "source_id": "2076296",
+      "title": "ادکلن مردانه گلان مدل EAUDE COLOGNE حجم 90 میلی‌لیتر",
+      "url": "https://www.digikala.com/product/dkp-2076296/ادکلن-مردانه-گلان-مدل-eaude-cologne-حجم-90-میلیلیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/eef0b38bae4b5e80bff6c2a78045e630d351881d_1788950559.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "گلان",
       "category_key": "perfume",
       "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 609000,
-      "list_price": 727400,
-      "discount_percent": 16,
-      "rating": 4.2,
-      "rating_count": 8309,
-      "seller": "دیجی‌کالا",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 460000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.7,
+      "rating_count": 13207,
+      "seller": "بازرگانی گلبهی",
       "rank": 6,
       "available": true,
       "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "تنها 1 عدد در انبار باقی مانده"
+        "ارسال توسط فروشنده"
       ],
       "raw_ref": {
         "query": "عطر"
       },
       "supplier": {
-        "name": "پرشین سلکت",
-        "url": "https://www.digikala.com/seller/5AMPJ/"
+        "name": "کیامی شاپ",
+        "url": "https://www.digikala.com/seller/J2J59/"
       },
       "signals": {
-        "price_change_pct": -0.24,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "92209",
-      "title": "عطر جیبی زنانه ژک ساف مدل Sweet Love حجم 20 میلی لیتر",
-      "url": "https://www.digikala.com/product/dkp-92209/عطر-جیبی-زنانه-ژک-ساف-مدل-sweet-love-حجم-20-میلی-لیتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/a41f7f05e190b56145d0756165ec7791061f7dd8_1788951852.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "ژک ساف",
-      "category_key": "perfume",
-      "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 523770,
-      "list_price": 727470,
-      "discount_percent": 28,
-      "rating": 4.2,
-      "rating_count": 6287,
-      "seller": "دیجی‌کالا",
-      "rank": 7,
-      "available": true,
-      "badges": [
-        "پیشنهاد شگفت انگیز",
-        "شگفت‌انگیز",
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا"
-      ],
-      "raw_ref": {
-        "query": "عطر"
-      },
-      "supplier": {
-        "name": " ژینوس مارکت",
-        "url": "https://www.digikala.com/seller/GWVKN/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
+        "price_change_pct": -2.57,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -108133,6 +108949,38 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "15661762",
+      "title": "ادوپرفیوم زنانه ارض الزعفران للتجاره مدل یارا حجم 50 میلی لیتر",
+      "url": "https://www.digikala.com/product/dkp-15661762/ادوپرفیوم-زنانه-ارض-الزعفران-للتجاره-مدل-یارا-حجم-50-میلی-لیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/5fffdbec82591549e384dd4e0a17df8ab65e122d_1717591788.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "perfume",
+      "category_label": "عطر و ادکلن",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 650000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.1,
+      "rating_count": 614,
+      "seller": "گالری آنجلز",
+      "rank": 7,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "عطر"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": -2.26,
+        "rank_change": 6,
         "is_new": false
       }
     },
@@ -108277,43 +109125,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "17870242",
-      "title": "ادوپرفیوم زنانه پینک ویژوال مدل ادوپرفیوم با رایحه معتدل حجم 100 میلی‌لیتر",
-      "url": "https://www.digikala.com/product/dkp-17870242/ادوپرفیوم-زنانه-پینک-ویژوآل-مدل-ادوپرفیوم-با-رایحه-معتدل-حجم-100-میلیلیتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/f0120e4288b365e9f6e7bca22c7da935b77915af_1737784719.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "پینک ویژوال",
-      "category_key": "perfume",
-      "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 1528000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4,
-      "rating_count": 481,
-      "seller": "کانتینر",
-      "rank": 8,
-      "available": true,
-      "badges": [
-        "ارسال سریع دیجی‌کالا",
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "عطر"
-      },
-      "supplier": {
-        "name": "دیجی‌کالا",
-        "url": "https://www.digikala.com/seller/5A52N/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 3,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "184971",
       "title": "ادو پرفیوم زنانه ژک‌ ساف مدل Sweet Love حجم 100 میلی لیتر",
       "url": "https://www.digikala.com/product/dkp-184971/ادو-پرفیوم-زنانه-ژک-ساف-مدل-sweet-love-حجم-100-میلی-لیتر",
@@ -108321,14 +109132,14 @@
       "brand": null,
       "category_key": "perfume",
       "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 2832990,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 2979140,
       "list_price": 3339600,
-      "discount_percent": 15,
+      "discount_percent": 10,
       "rating": 4.2,
-      "rating_count": 2387,
+      "rating_count": 2414,
       "seller": "پخش نیک آیین",
-      "rank": 9,
+      "rank": 8,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده",
@@ -108339,8 +109150,8 @@
       },
       "supplier": {},
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": -1,
+        "price_change_pct": 5.16,
+        "rank_change": 1,
         "is_new": false
       }
     },
@@ -108530,21 +109341,21 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "1947326",
-      "title": "عطر جیبی مردانه اسکلاره مدل Crd Aventus حجم 35 میلی لیتر",
-      "url": "https://www.digikala.com/product/dkp-1947326/عطر-جیبی-مردانه-اسکلاره-مدل-crd-aventus-حجم-35-میلی-لیتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/3583f170d5ad814f47acfcf996fb094060477369_1788950222.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "اسکلاره",
+      "source_id": "14238709",
+      "title": "عطر جیبی زنانه صندل مدل ECLAT حجم 25 میلی لیتر",
+      "url": "https://www.digikala.com/product/dkp-14238709/عطر-جیبی-زنانه-صندل-مدل-eclat-حجم-25-میلی-لیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/0806cf209132a0b6eafbc4f2c34ce46555e0c453_1788944529.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "صندل",
       "category_key": "perfume",
       "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 434500,
-      "list_price": 908700,
-      "discount_percent": 52,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 654100,
+      "list_price": 980000,
+      "discount_percent": 33,
       "rating": 4,
-      "rating_count": 6543,
+      "rating_count": 125,
       "seller": "دیجی‌کالا",
-      "rank": 10,
+      "rank": 9,
       "available": true,
       "badges": [
         "فروش ویژه",
@@ -108559,8 +109370,8 @@
         "url": "https://www.digikala.com/seller/5A52N/"
       },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": -1,
+        "price_change_pct": 2.68,
+        "rank_change": 8,
         "is_new": false
       }
     },
@@ -108682,14 +109493,14 @@
       "brand": null,
       "category_key": "perfume",
       "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 5000700,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 4816900,
       "list_price": null,
       "discount_percent": 0,
       "rating": 3.6,
-      "rating_count": 526,
+      "rating_count": 527,
       "seller": "پخش نیک آیین",
-      "rank": 11,
+      "rank": 10,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده",
@@ -108700,8 +109511,8 @@
       },
       "supplier": {},
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": -1,
+        "price_change_pct": -3.68,
+        "rank_change": 1,
         "is_new": false
       }
     },
@@ -108776,38 +109587,69 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "382890",
-      "title": "عطر جیبی مردانه ژک ساف مدل FF حجم 22 میلی لیتر",
-      "url": "https://www.digikala.com/product/dkp-382890/عطر-جیبی-مردانه-ژک-ساف-مدل-ff-حجم-22-میلی-لیتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/445072dc0a1129ed0c65903f5b75d9a7f23e498d_1788951245.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "ژک ساف",
+      "source_id": "1448570",
+      "title": "ادو پرفیوم زنانه سموا مدل Eaufum حجم 100 میلی لیتر",
+      "url": "https://www.digikala.com/product/dkp-1448570/ادو-پرفیوم-زنانه-سموا-مدل-eaufum-حجم-100-میلی-لیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/f1a6a52c353115624196940b1e00b0f8cfd6fa94_1663078237.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
       "category_key": "perfume",
       "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 591100,
-      "list_price": 727400,
-      "discount_percent": 19,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 2080000,
+      "list_price": 4224000,
+      "discount_percent": 50,
       "rating": 4.2,
-      "rating_count": 5112,
-      "seller": "دیجی‌کالا",
+      "rating_count": 2553,
+      "seller": "گالری کهن",
+      "rank": 11,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "عطر"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": 4,
+        "rank_change": 8,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "19547224",
+      "title": "ادوپرفیوم زنانه فراگرنس پرشیا 116 مدل اکلت با رایحه خنک حجم 35 میلی‌لیتر",
+      "url": "https://www.digikala.com/product/dkp-19547224/ادوپرفیوم-زنانه-فراگرنس-پرشیا-116-مدل-اکلت-با-رایحه-خنک-حجم-35-میلیلیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/f8f4605f307aaaa4a2fb155a8897b6d3d3515af7_1788950223.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "فراگرنس پرشیا 116",
+      "category_key": "perfume",
+      "category_label": "عطر و ادکلن",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 435000,
+      "list_price": 564000,
+      "discount_percent": 23,
+      "rating": 3.7,
+      "rating_count": 222,
+      "seller": "عطر گلهای بهاری",
       "rank": 12,
       "available": true,
       "badges": [
         "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "تنها 1 عدد در انبار باقی مانده"
+        "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "عطر"
       },
       "supplier": {
-        "name": "سی و هفت ده",
-        "url": "https://www.digikala.com/seller/DNR9T/"
+        "name": "عطر گلهای بهاری",
+        "url": "https://www.digikala.com/seller/D9CFE/"
       },
       "signals": {
-        "price_change_pct": 3.7,
-        "rank_change": 0,
+        "price_change_pct": 0,
+        "rank_change": -7,
         "is_new": false
       }
     },
@@ -108919,70 +109761,37 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "20394927",
-      "title": "عطر جیبی زنانه نایس پاپت مدل Scandal با رایحه شیرین حجم 30 میلی‌لیتر",
-      "url": "https://www.digikala.com/product/dkp-20394927/عطر-جیبی-زنانه-نایس-پاپت-مدل-scandal-با-رایحه-شیرین-حجم-30-میلیلیتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/20c271dbad5346022234f309f50a3214e26ad6da_1788950420.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "نایس پاپت",
+      "source_id": "17870242",
+      "title": "ادوپرفیوم زنانه پینک ویژوال مدل ادوپرفیوم با رایحه معتدل حجم 100 میلی‌لیتر",
+      "url": "https://www.digikala.com/product/dkp-17870242/ادوپرفیوم-زنانه-پینک-ویژوآل-مدل-ادوپرفیوم-با-رایحه-معتدل-حجم-100-میلیلیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/f0120e4288b365e9f6e7bca22c7da935b77915af_1737784719.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "پینک ویژوال",
       "category_key": "perfume",
       "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-03T11:19:25.632Z",
-      "price": 1090000,
-      "list_price": 1332750,
-      "discount_percent": 18,
-      "rating": 4.3,
-      "rating_count": 174,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 1558000,
+      "list_price": 3105620,
+      "discount_percent": 49,
+      "rating": 4,
+      "rating_count": 491,
       "seller": "کانتینر",
-      "rank": 12,
+      "rank": 13,
       "available": true,
       "badges": [
         "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
+        "ارسال توسط فروشنده",
         "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "عطر"
       },
       "supplier": {
-        "name": "کانتینر",
-        "url": "https://www.digikala.com/seller/AVRZR/"
+        "name": "دیجی‌کالا",
+        "url": "https://www.digikala.com/seller/5A52N/"
       },
       "signals": {
-        "price_change_pct": 10.1,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "15661762",
-      "title": "ادوپرفیوم زنانه ارض الزعفران للتجاره مدل یارا حجم 50 میلی لیتر",
-      "url": "https://www.digikala.com/product/dkp-15661762/ادوپرفیوم-زنانه-ارض-الزعفران-للتجاره-مدل-یارا-حجم-50-میلی-لیتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/026a7f184975d2e669fac0bf96e5d8dbb129a3cd_1788945384.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
-      "category_key": "perfume",
-      "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 665000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4,
-      "rating_count": 609,
-      "seller": "دبیک",
-      "rank": 13,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 3 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "عطر"
-      },
-      "supplier": {},
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
+        "price_change_pct": 1.96,
+        "rank_change": -5,
         "is_new": false
       }
     },
@@ -109161,6 +109970,43 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "1947326",
+      "title": "عطر جیبی مردانه اسکلاره مدل Crd Aventus حجم 35 میلی لیتر",
+      "url": "https://www.digikala.com/product/dkp-1947326/عطر-جیبی-مردانه-اسکلاره-مدل-crd-aventus-حجم-35-میلی-لیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/3583f170d5ad814f47acfcf996fb094060477369_1788950222.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "اسکلاره",
+      "category_key": "perfume",
+      "category_label": "عطر و ادکلن",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 434400,
+      "list_price": 908750,
+      "discount_percent": 52,
+      "rating": 4,
+      "rating_count": 6560,
+      "seller": "دیجی‌کالا",
+      "rank": 14,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا"
+      ],
+      "raw_ref": {
+        "query": "عطر"
+      },
+      "supplier": {
+        "name": "دیجی‌کالا",
+        "url": "https://www.digikala.com/seller/5A52N/"
+      },
+      "signals": {
+        "price_change_pct": -0.02,
+        "rank_change": -4,
         "is_new": false
       }
     },
@@ -109386,33 +110232,37 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "132696",
-      "title": "ادو پرفیوم زنانه ژک ساف مدل F713 حجم 100 میلی لیتر",
-      "url": "https://www.digikala.com/product/dkp-132696/ادو-پرفیوم-زنانه-ژک-ساف-مدل-f713-حجم-100-میلی-لیتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/161f3554f48da986ae63779372f06ae5caa7044f_1788943517.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "source_id": "20394927",
+      "title": "عطر جیبی زنانه نایس پاپت مدل Scandal با رایحه شیرین حجم 30 میلی‌لیتر",
+      "url": "https://www.digikala.com/product/dkp-20394927/عطر-جیبی-زنانه-نایس-پاپت-مدل-scandal-با-رایحه-شیرین-حجم-30-میلیلیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/20c271dbad5346022234f309f50a3214e26ad6da_1788950420.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "نایس پاپت",
       "category_key": "perfume",
       "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 2592010,
-      "list_price": 3339600,
-      "discount_percent": 22,
-      "rating": 4.2,
-      "rating_count": 955,
-      "seller": "پخش نیک آیین",
-      "rank": 14,
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 754140,
+      "list_price": 1332750,
+      "discount_percent": 43,
+      "rating": 4.3,
+      "rating_count": 188,
+      "seller": "سوییت سنس",
+      "rank": 15,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
         "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "عطر"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "کانتینر",
+        "url": "https://www.digikala.com/seller/AVRZR/"
+      },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": 2,
+        "price_change_pct": -30.81,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -109589,6 +110439,42 @@
       "signals": {
         "price_change_pct": 0.56,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "382890",
+      "title": "عطر جیبی مردانه ژک ساف مدل FF حجم 22 میلی لیتر",
+      "url": "https://www.digikala.com/product/dkp-382890/عطر-جیبی-مردانه-ژک-ساف-مدل-ff-حجم-22-میلی-لیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/445072dc0a1129ed0c65903f5b75d9a7f23e498d_1788951245.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "ژک ساف",
+      "category_key": "perfume",
+      "category_label": "عطر و ادکلن",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 589000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.3,
+      "rating_count": 5123,
+      "seller": "حریق سبز",
+      "rank": 16,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "عطر"
+      },
+      "supplier": {
+        "name": "سی و هفت ده",
+        "url": "https://www.digikala.com/seller/DNR9T/"
+      },
+      "signals": {
+        "price_change_pct": -0.36,
+        "rank_change": -4,
         "is_new": false
       }
     },
@@ -109843,40 +110729,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "17037238",
-      "title": "ادو پرفیوم زنانه الحمبرا مدل یارا حجم 35 میلی لیتر",
-      "url": "https://www.digikala.com/product/dkp-17037238/ادو-پرفیوم-زنانه-الحمبرا-مدل-یارا-حجم-35-میلی-لیتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/be506d533fe174c46010bc3bc1d94d87f003b481_1788945729.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
-      "category_key": "perfume",
-      "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 135000,
-      "list_price": 171390,
-      "discount_percent": 21,
-      "rating": 3.4,
-      "rating_count": 176,
-      "seller": "ایران خاتون",
-      "rank": 16,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "عطر"
-      },
-      "supplier": {},
-      "signals": {
-        "price_change_pct": 7.14,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "564855",
       "title": "ادوتویلت مردانه لومانی مدل Best با رایحه گرم و تند حجم 100 میلی لیتر",
       "url": "https://www.digikala.com/product/dkp-564855/ادوتویلت-مردانه-لومانی-مدل-best-حجم-100-میلی-لیتر",
@@ -110088,35 +110940,68 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "14238709",
-      "title": "عطر جیبی زنانه صندل مدل ECLAT حجم 25 میلی لیتر",
-      "url": "https://www.digikala.com/product/dkp-14238709/عطر-جیبی-زنانه-صندل-مدل-eclat-حجم-25-میلی-لیتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/0806cf209132a0b6eafbc4f2c34ce46555e0c453_1788944529.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "صندل",
+      "source_id": "9851361",
+      "title": "عطر جیبی زنانه صندل مدل Good girl Fantastic pink حجم 25 میلی لیتر",
+      "url": "https://www.digikala.com/product/dkp-9851361/عطر-جیبی-زنانه-صندل-مدل-good-girl-fantastic-pink-حجم-25-میلی-لیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/984f338924a27a7e12e5ce8ebf515673dd3c9f22_1788951871.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
       "category_key": "perfume",
       "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-06T09:22:10.962Z",
-      "price": 637000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.9,
-      "rating_count": 114,
-      "seller": "گرند طلایی",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 169500,
+      "list_price": 980000,
+      "discount_percent": 83,
+      "rating": 4.2,
+      "rating_count": 432,
+      "seller": "دیجی‌کالا",
       "rank": 17,
       "available": true,
       "badges": [
-        "تنها 2 عدد در انبار باقی مانده"
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا"
       ],
       "raw_ref": {
         "query": "عطر"
       },
-      "supplier": {
-        "name": "دیجی‌کالا",
-        "url": "https://www.digikala.com/seller/5A52N/"
-      },
+      "supplier": {},
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": 1,
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "17037238",
+      "title": "ادو پرفیوم زنانه الحمبرا مدل یارا حجم 35 میلی لیتر",
+      "url": "https://www.digikala.com/product/dkp-17037238/ادو-پرفیوم-زنانه-الحمبرا-مدل-یارا-حجم-35-میلی-لیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/be506d533fe174c46010bc3bc1d94d87f003b481_1788945729.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "perfume",
+      "category_label": "عطر و ادکلن",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 140000,
+      "list_price": 171390,
+      "discount_percent": 18,
+      "rating": 3.4,
+      "rating_count": 186,
+      "seller": "ایران خاتون",
+      "rank": 18,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "عطر"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": 3.7,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -110481,6 +111366,39 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "132696",
+      "title": "ادو پرفیوم زنانه ژک ساف مدل F713 حجم 100 میلی لیتر",
+      "url": "https://www.digikala.com/product/dkp-132696/ادو-پرفیوم-زنانه-ژک-ساف-مدل-f713-حجم-100-میلی-لیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/161f3554f48da986ae63779372f06ae5caa7044f_1788943517.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "perfume",
+      "category_label": "عطر و ادکلن",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 2581490,
+      "list_price": 3339600,
+      "discount_percent": 22,
+      "rating": 4.2,
+      "rating_count": 958,
+      "seller": "پخش نیک آیین",
+      "rank": 19,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "عطر"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": -0.41,
+        "rank_change": -5,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "10799611",
       "title": "ادو پرفیوم زنانه ژک سافت مدل sweet love حجم 100 میلی لیتر",
       "url": "https://www.digikala.com/product/dkp-10799611/ادو-پرفیوم-زنانه-ژک-سافت-مدل-sweet-love-حجم-100-میلی-لیتر",
@@ -110725,39 +111643,6 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "1448570",
-      "title": "ادو پرفیوم زنانه سموا مدل Eaufum حجم 100 میلی لیتر",
-      "url": "https://www.digikala.com/product/dkp-1448570/ادو-پرفیوم-زنانه-سموا-مدل-eaufum-حجم-100-میلی-لیتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/f1a6a52c353115624196940b1e00b0f8cfd6fa94_1663078237.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
-      "category_key": "perfume",
-      "category_label": "عطر و ادکلن",
-      "observed_at": "2026-12-03T11:19:25.632Z",
-      "price": 2000000,
-      "list_price": 4224000,
-      "discount_percent": 52,
-      "rating": 4.2,
-      "rating_count": 2522,
-      "seller": "گالری کهن",
-      "rank": 19,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "عطر"
-      },
-      "supplier": {},
-      "signals": {
-        "price_change_pct": 5.26,
         "rank_change": 0,
         "is_new": false
       }
@@ -111355,6 +112240,41 @@
       ],
       "raw_ref": {
         "query": "عطر و ادکلن"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": null,
+        "rank_change": null,
+        "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "21942857",
+      "title": "عطر جیبی زنانه و مردانه مدل کپسولی با رایحه خنک و طبیعت حجم 0.3 میلی‌لیتر مجموعه 3 عددی",
+      "url": "https://www.digikala.com/product/dkp-21942857/عطر-جیبی-زنانه-و-مردانه-مدل-کپسولی-با-رایحه-خنک-و-طبیعت-حجم-03-میلیلیتر-مجموعه-3-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/a417b2a92eb4c7b0f2b6a45e94d071090c156cc3_1788951102.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "perfume",
+      "category_label": "عطر و ادکلن",
+      "observed_at": "2026-12-14T07:41:48.762Z",
+      "price": 30000,
+      "list_price": 135000,
+      "discount_percent": 78,
+      "rating": 3.1,
+      "rating_count": 1252,
+      "seller": "نوید پاسارگاد",
+      "rank": 20,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "ارسال توسط فروشنده",
+        "بهترین قیمت در ۳۰ روز گذشته"
+      ],
+      "raw_ref": {
+        "query": "عطر"
       },
       "supplier": {},
       "signals": {
