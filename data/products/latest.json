@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T18:16:33.681Z",
+  "generated_at": "2026-12-19T18:42:13.117Z",
   "count": 6027,
   "collection": {
     "mode": "rotating",
@@ -11381,12 +11381,12 @@
       "brand": "متفرقه",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1390000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.3,
-      "rating_count": 409,
+      "rating_count": 410,
       "seller": "نوآور سلوک",
       "rank": 1,
       "available": true,
@@ -11525,7 +11525,7 @@
       "brand": "شیائومی",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 69472000,
       "list_price": 84766400,
       "discount_percent": 18,
@@ -11661,6 +11661,80 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "18556678",
+      "title": "تبلت 11 اینچ اپل مدل iPad 2025 Wi-Fi ظرفیت 128 گیگابایت و رم 6 گیگابایت",
+      "url": "https://www.digikala.com/product/dkp-18556678/تبلت-11-اینچ-اپل-مدل-ipad-2025-wi-fi-ظرفیت-128-گیگابایت-و-رم-6-گیگابایت",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/2e5b159e9c889a7e1f92e6f39406c2cfe0ef297b_1787918314.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "اپل",
+      "category_key": "tablet",
+      "category_label": "تبلت و کتاب‌خوان",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 137900000,
+      "list_price": 139990000,
+      "discount_percent": 1,
+      "rating": 4.6,
+      "rating_count": 721,
+      "seller": "تامین کالای آرتین همتا",
+      "rank": 2,
+      "available": true,
+      "badges": [
+        "پیشنهاد شگفت انگیز",
+        "شگفت‌انگیز",
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "تبلت"
+      },
+      "supplier": {
+        "name": "فروشگاه جمهوری دیجی‌کالا",
+        "url": "https://www.digikala.com/seller/HXU26/"
+      },
+      "signals": {
+        "price_change_pct": -1.49,
+        "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "17485126",
+      "title": "کتاب خوان امازون مدل Kindle 11th gen 2024",
+      "url": "https://www.digikala.com/product/dkp-17485126/کتاب-خوان-آمازون-مدل-kindle-11th-gen-2024",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/ed6e9952e2830e6701d9d359f9a0c80388fb0f73_1786539440.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "امازون",
+      "category_key": "tablet",
+      "category_label": "تبلت و کتاب‌خوان",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 44700000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.6,
+      "rating_count": 25,
+      "seller": "سـایـلیـن",
+      "rank": 2,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "تبلت و کتاب‌خوان"
+      },
+      "supplier": {
+        "name": "آوانی",
+        "url": "https://www.digikala.com/seller/5AP2E/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "719224",
       "title": "تبلت گرافیکی هوئیون مدل H950P به همراه قلم نوری",
       "url": "https://www.digikala.com/product/dkp-719224/تبلت-گرافیکی-هوئیون-مدل-h950p-به-همراه-قلم-نوری",
@@ -11668,14 +11742,14 @@
       "brand": "هوئیون",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 19760000,
       "list_price": 20842730,
       "discount_percent": 5,
       "rating": 4.5,
       "rating_count": 281,
       "seller": "رایان شبکه",
-      "rank": 2,
+      "rank": 3,
       "available": true,
       "badges": [
         "فروش ویژه",
@@ -11690,78 +11764,6 @@
       "supplier": {
         "name": "رایان شبکه",
         "url": "https://www.digikala.com/seller/ASGUY/"
-      },
-      "signals": {
-        "price_change_pct": 4.94,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "18556678",
-      "title": "تبلت 11 اینچ اپل مدل iPad 2025 Wi-Fi ظرفیت 128 گیگابایت و رم 6 گیگابایت",
-      "url": "https://www.digikala.com/product/dkp-18556678/تبلت-11-اینچ-اپل-مدل-ipad-2025-wi-fi-ظرفیت-128-گیگابایت-و-رم-6-گیگابایت",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/2e5b159e9c889a7e1f92e6f39406c2cfe0ef297b_1787918314.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "اپل",
-      "category_key": "tablet",
-      "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 139980000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.6,
-      "rating_count": 721,
-      "seller": "ری فون",
-      "rank": 2,
-      "available": true,
-      "badges": [
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا"
-      ],
-      "raw_ref": {
-        "query": "تبلت"
-      },
-      "supplier": {
-        "name": "فروشگاه جمهوری دیجی‌کالا",
-        "url": "https://www.digikala.com/seller/HXU26/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "17485126",
-      "title": "کتاب خوان امازون مدل Kindle 11th gen 2024",
-      "url": "https://www.digikala.com/product/dkp-17485126/کتاب-خوان-آمازون-مدل-kindle-11th-gen-2024",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/ed6e9952e2830e6701d9d359f9a0c80388fb0f73_1786539440.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "امازون",
-      "category_key": "tablet",
-      "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 44700000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.6,
-      "rating_count": 25,
-      "seller": "سـایـلیـن",
-      "rank": 3,
-      "available": true,
-      "badges": [
-        "ارسال سریع دیجی‌کالا",
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "تبلت و کتاب‌خوان"
-      },
-      "supplier": {
-        "name": "آوانی",
-        "url": "https://www.digikala.com/seller/5AP2E/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -11848,8 +11850,8 @@
       "brand": "شیائومی",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 52540000,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 53470000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.3,
@@ -11870,8 +11872,8 @@
         "url": "https://www.digikala.com/seller/5A52N/"
       },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": 1,
+        "price_change_pct": 1.77,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -11885,12 +11887,12 @@
       "brand": "شیائومی",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 99450000,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 100480000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.6,
-      "rating_count": 301,
+      "rating_count": 302,
       "seller": "پایاگستر شهر",
       "rank": 4,
       "available": true,
@@ -11907,86 +11909,41 @@
         "url": "https://www.digikala.com/seller/5A52N/"
       },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": -2,
+        "price_change_pct": 1.04,
+        "rank_change": 0,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "19985829",
-      "title": "کتاب خوان بوکس مدل (Boox Go Color 7 (Gen 2",
-      "url": "https://www.digikala.com/product/dkp-19985829/کتاب-خوان-بوکس-مدل-boox-go-color-7-gen-2",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/4eb2381f981c3509018a74d549ef61a5245396c4_1786539440.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "بوکس",
+      "source_id": "10609190",
+      "title": "کاغذ دیجیتالی مدل تبلت جادویی کد 12",
+      "url": "https://www.digikala.com/product/dkp-10609190/کاغذ-دیجیتالی-مدل-تبلت-جادویی-12-اینچ",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/1ab65b10c59d378d3050914cdf386fb35593e5b0_1675505966.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 94280000,
-      "list_price": 101750000,
-      "discount_percent": 7,
-      "rating": 3.8,
-      "rating_count": 8,
-      "seller": "رایان شبکه",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 730000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.1,
+      "rating_count": 346,
+      "seller": "بازرگانی مدرسی",
       "rank": 4,
       "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "فروشنده معتبر",
-        "تنها 3 عدد در انبار باقی مانده"
-      ],
+      "badges": [],
       "raw_ref": {
         "query": "تبلت و کتاب‌خوان"
       },
       "supplier": {
-        "name": "رایان شبکه",
-        "url": "https://www.digikala.com/seller/ASGUY/"
+        "name": "اریو سنتر",
+        "url": "https://www.digikala.com/seller/FRPKA/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 9,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "19505990",
-      "title": "کتاب خوان بوکس مدل Go 6",
-      "url": "https://www.digikala.com/product/dkp-19505990/کتاب-خوان-بوکس-مدل-go-6",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/d66f2607ca68d045acf0b7b0307801053bae2f37_1786539440.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "بوکس",
-      "category_key": "tablet",
-      "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 64760000,
-      "list_price": 75220000,
-      "discount_percent": 14,
-      "rating": 4.9,
-      "rating_count": 11,
-      "seller": "رایان شبکه",
-      "rank": 5,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "فروشنده معتبر",
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "تبلت و کتاب‌خوان"
-      },
-      "supplier": {
-        "name": "رایان شبکه",
-        "url": "https://www.digikala.com/seller/ASGUY/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": 7,
         "is_new": false
       }
     },
@@ -12100,43 +12057,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "21053619",
-      "title": "تبلت 8.7 اینچ سامسونگ مدل Galaxy Tab A11 Wi-Fi، ظرفیت 64 گیگابایت و رم 4 گیگابایت، رزولوشن دوربین 8 مگاپیکسل",
-      "url": "https://www.digikala.com/product/dkp-21053619/تبلت-87-اینچ-سامسونگ-مدل-galaxy-tab-a11-wi-fi-ظرفیت-64-گیگابایت-و-رم-4-گیگابایت-رزولوشن-دوربین-8-مگاپیکسل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/2639b4ea9af8aae408729b84ad5d7bc199f987c7_1787918317.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "سامسونگ",
-      "category_key": "tablet",
-      "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 40450000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.1,
-      "rating_count": 161,
-      "seller": "اسمارت تکنولوژی قشم",
-      "rank": 5,
-      "available": true,
-      "badges": [
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "تبلت"
-      },
-      "supplier": {
-        "name": "تامین کالای آرتین همتا",
-        "url": "https://www.digikala.com/seller/F7WEF/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "21807204",
       "title": "تبلت 8.7 اینچ انر مدل Pad X7 Wi-Fi ظرفیت 128 گیگابایت و رم 4 گیگابایت، رزولوشن دوربین 8 مگاپیکسل - نسخه به همراه کاور",
       "url": "https://www.digikala.com/product/dkp-21807204/تبلت-۸۷-اینچ-آنر-مدل-pad-x7-wi-fi-ظرفیت-128-گیگابایت-و-رم-4-گیگابایت-رزولوشن-دوربین-8-مگاپیکسل-نسخه-به-همراه-کاور",
@@ -12144,14 +12064,14 @@
       "brand": "انر",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 40550000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.2,
-      "rating_count": 54,
+      "rating_count": 55,
       "seller": "پایاگستر شهر",
-      "rank": 6,
+      "rank": 5,
       "available": true,
       "badges": [
         "ارسال سریع دیجی‌کالا",
@@ -12167,7 +12087,120 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "16858252",
+      "title": "کتاب خوان بوکس مدل Go 10.3",
+      "url": "https://www.digikala.com/product/dkp-16858252/کتاب-خوان-بوکس-مدل-go-103",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b1fffa16122b2fa4bc0719610904e6716751ea18_1786539440.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "بوکس",
+      "category_key": "tablet",
+      "category_label": "تبلت و کتاب‌خوان",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 159700000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 5,
+      "rating_count": 7,
+      "seller": "جزیره رایانه",
+      "rank": 5,
+      "available": true,
+      "badges": [
+        "فروشنده معتبر",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "تبلت و کتاب‌خوان"
+      },
+      "supplier": {
+        "name": "چاپگر تهران",
+        "url": "https://www.digikala.com/seller/GKMSY/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 5,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "19985829",
+      "title": "کتاب خوان بوکس مدل (Boox Go Color 7 (Gen 2",
+      "url": "https://www.digikala.com/product/dkp-19985829/کتاب-خوان-بوکس-مدل-boox-go-color-7-gen-2",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/4eb2381f981c3509018a74d549ef61a5245396c4_1786539440.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "بوکس",
+      "category_key": "tablet",
+      "category_label": "تبلت و کتاب‌خوان",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 94280000,
+      "list_price": 101750000,
+      "discount_percent": 7,
+      "rating": 3.8,
+      "rating_count": 8,
+      "seller": "رایان شبکه",
+      "rank": 6,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "فروشنده معتبر",
+        "تنها 3 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "تبلت و کتاب‌خوان"
+      },
+      "supplier": {
+        "name": "رایان شبکه",
+        "url": "https://www.digikala.com/seller/ASGUY/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "21053619",
+      "title": "تبلت 8.7 اینچ سامسونگ مدل Galaxy Tab A11 Wi-Fi، ظرفیت 64 گیگابایت و رم 4 گیگابایت، رزولوشن دوربین 8 مگاپیکسل",
+      "url": "https://www.digikala.com/product/dkp-21053619/تبلت-87-اینچ-سامسونگ-مدل-galaxy-tab-a11-wi-fi-ظرفیت-64-گیگابایت-و-رم-4-گیگابایت-رزولوشن-دوربین-8-مگاپیکسل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/2639b4ea9af8aae408729b84ad5d7bc199f987c7_1787918317.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "سامسونگ",
+      "category_key": "tablet",
+      "category_label": "تبلت و کتاب‌خوان",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 39490000,
+      "list_price": 41390000,
+      "discount_percent": 5,
+      "rating": 4.1,
+      "rating_count": 162,
+      "seller": "تامین کالای آرتین همتا",
+      "rank": 6,
+      "available": true,
+      "badges": [
+        "پیشنهاد شگفت انگیز",
+        "شگفت‌انگیز",
+        "ارسال توسط فروشنده",
+        "تنها 3 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "تبلت"
+      },
+      "supplier": {
+        "name": "تامین کالای آرتین همتا",
+        "url": "https://www.digikala.com/seller/F7WEF/"
+      },
+      "signals": {
+        "price_change_pct": -2.37,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -12281,36 +12314,39 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "2421112",
-      "title": "کاغذ دیجیتال شیائومی مدل XMXHB02WC",
-      "url": "https://www.digikala.com/product/dkp-2421112/کاغذ-دیجیتال-شیائومی-مدل-xmxhb02wc",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b0d86da829149f5b47d50787b44ba6fbc5998ee4_1786539442.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "شیائومی",
+      "source_id": "19505990",
+      "title": "کتاب خوان بوکس مدل Go 6",
+      "url": "https://www.digikala.com/product/dkp-19505990/کتاب-خوان-بوکس-مدل-go-6",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d66f2607ca68d045acf0b7b0307801053bae2f37_1786539440.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "بوکس",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 8780000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.3,
-      "rating_count": 1572,
-      "seller": "اورجینالت",
-      "rank": 6,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 64760000,
+      "list_price": 75220000,
+      "discount_percent": 14,
+      "rating": 4.9,
+      "rating_count": 11,
+      "seller": "رایان شبکه",
+      "rank": 7,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده",
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "فروشنده معتبر",
         "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "تبلت و کتاب‌خوان"
       },
       "supplier": {
-        "name": "پارمیس و پرنیان",
-        "url": "https://www.digikala.com/seller/AMZHR/"
+        "name": "رایان شبکه",
+        "url": "https://www.digikala.com/seller/ASGUY/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 2,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -12535,17 +12571,17 @@
       "brand": "سامسونگ",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 129230000,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 130990000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.7,
       "rating_count": 130,
-      "seller": "مک سنتر",
+      "seller": "تامین کالای آرتین همتا",
       "rank": 7,
       "available": true,
       "badges": [
-        "تنها 2 عدد در انبار باقی مانده"
+        "ارسال توسط فروشنده"
       ],
       "raw_ref": {
         "query": "تبلت"
@@ -12555,8 +12591,45 @@
         "url": "https://www.digikala.com/seller/HDHX9/"
       },
       "signals": {
-        "price_change_pct": 0,
+        "price_change_pct": 1.36,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "2421112",
+      "title": "کاغذ دیجیتال شیائومی مدل XMXHB02WC",
+      "url": "https://www.digikala.com/product/dkp-2421112/کاغذ-دیجیتال-شیائومی-مدل-xmxhb02wc",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b0d86da829149f5b47d50787b44ba6fbc5998ee4_1786539442.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "شیائومی",
+      "category_key": "tablet",
+      "category_label": "تبلت و کتاب‌خوان",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 8780000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.3,
+      "rating_count": 1572,
+      "seller": "اورجینالت",
+      "rank": 8,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "تبلت و کتاب‌خوان"
+      },
+      "supplier": {
+        "name": "پارمیس و پرنیان",
+        "url": "https://www.digikala.com/seller/AMZHR/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -12781,8 +12854,8 @@
       "brand": "شیائومی",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 116490000,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 119490000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.5,
@@ -12793,7 +12866,6 @@
       "badges": [
         "ارسال سریع دیجی‌کالا",
         "انبار دیجی‌کالا",
-        "فروشنده معتبر",
         "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
@@ -12804,8 +12876,8 @@
         "url": "https://www.digikala.com/seller/HDHX9/"
       },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": 3,
+        "price_change_pct": 2.58,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -12959,7 +13031,7 @@
       "brand": "سامسونگ",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 58299900,
       "list_price": null,
       "discount_percent": 0,
@@ -12989,35 +13061,38 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "16858252",
-      "title": "کتاب خوان بوکس مدل Go 10.3",
-      "url": "https://www.digikala.com/product/dkp-16858252/کتاب-خوان-بوکس-مدل-go-103",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b1fffa16122b2fa4bc0719610904e6716751ea18_1786539440.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "بوکس",
+      "source_id": "16653689",
+      "title": "کاغذ دیجیتالی مدل LCD Writing Tab",
+      "url": "https://www.digikala.com/product/dkp-16653689/کاغذ-دیجیتالی-مدل-lcd-writing-tab",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/eaae43c6ebac34c2196f19b1241a0d288fe2a98d_1786539440.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 159700000,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 410000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 5,
-      "rating_count": 7,
-      "seller": "جزیره رایانه",
-      "rank": 10,
+      "rating": 4.1,
+      "rating_count": 113,
+      "seller": "نیک خواهان",
+      "rank": 9,
       "available": true,
       "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "فروشنده معتبر",
         "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "تبلت و کتاب‌خوان"
       },
       "supplier": {
-        "name": "چاپگر تهران",
-        "url": "https://www.digikala.com/seller/GKMSY/"
+        "name": "نیک خواهان",
+        "url": "https://www.digikala.com/seller/FWZZG/"
       },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": -6,
+        "price_change_pct": -13.86,
+        "rank_change": 9,
         "is_new": false
       }
     },
@@ -13031,19 +13106,20 @@
       "brand": "شیائومی",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 68604600,
-      "list_price": 80911600,
-      "discount_percent": 15,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 66490000,
+      "list_price": 71990000,
+      "discount_percent": 8,
       "rating": 4.5,
-      "rating_count": 553,
-      "seller": "فروشگاه رویال مال",
+      "rating_count": 554,
+      "seller": "تامین کالای آرتین همتا",
       "rank": 10,
       "available": true,
       "badges": [
-        "فروش ویژه",
+        "پیشنهاد شگفت انگیز",
+        "شگفت‌انگیز",
         "ارسال توسط فروشنده",
-        "تنها 1 عدد در انبار باقی مانده"
+        "تنها 3 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "تبلت"
@@ -13053,8 +13129,8 @@
         "url": "https://www.digikala.com/seller/HXU26/"
       },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": -2,
+        "price_change_pct": -3.08,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -13171,71 +13247,38 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "10609190",
-      "title": "کاغذ دیجیتالی مدل تبلت جادویی کد 12",
-      "url": "https://www.digikala.com/product/dkp-10609190/کاغذ-دیجیتالی-مدل-تبلت-جادویی-12-اینچ",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/1ab65b10c59d378d3050914cdf386fb35593e5b0_1675505966.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "18780681",
+      "title": "تابلو خندالو مدل دختر کتابخوان کد F10976",
+      "url": "https://www.digikala.com/product/dkp-18780681/تابلو-خندالو-مدل-دختر-کتابخوان-کد-f10976",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/3c31e63b9e6238c1bde8c48b6f7f64c1a88410a0_1743602183.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "خندالو",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 730000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.1,
-      "rating_count": 346,
-      "seller": "بازرگانی مدرسی",
-      "rank": 11,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 379000,
+      "list_price": 450000,
+      "discount_percent": 16,
+      "rating": 1,
+      "rating_count": 1,
+      "seller": "خندالو",
+      "rank": 10,
       "available": true,
-      "badges": [],
+      "badges": [
+        "بلک فرایدی",
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر",
+        "بهترین قیمت در ۳۰ روز گذشته"
+      ],
       "raw_ref": {
         "query": "تبلت و کتاب‌خوان"
       },
       "supplier": {
-        "name": "اریو سنتر",
-        "url": "https://www.digikala.com/seller/FRPKA/"
+        "name": "خندالو",
+        "url": "https://www.digikala.com/seller/5A9HF/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "21046789",
-      "title": "تبلت 12.1 اینچ شیائومی مدل Redmi Pad 2 Pro Wi-Fi، ظرفیت 256 گیگابایت و رم 8 گیگابایت، رزولوشن دوربین 8 مگاپیکسل، پشتیبانی از قلم و کیبورد",
-      "url": "https://www.digikala.com/product/dkp-21046789/تبلت-121-اینچ-شیائومی-مدل-redmi-pad-2-pro-wi-fi-ظرفیت-256-گیگابایت-و-رم-8-گیگابایت-رزولوشن-دوربین-8-مگاپیکسل-پشتیبانی-از-قلم-و-کیبورد",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/39aaf321b92c950fc9b5a0bfdbdfb783460c2714_1771426159.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "شیائومی",
-      "category_key": "tablet",
-      "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 93019900,
-      "list_price": 124842200,
-      "discount_percent": 25,
-      "rating": 4.5,
-      "rating_count": 122,
-      "seller": "دیجی‌کالا",
-      "rank": 11,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "تبلت"
-      },
-      "supplier": {
-        "name": "رایاتک استور",
-        "url": "https://www.digikala.com/seller/GZRGK/"
-      },
-      "signals": {
-        "price_change_pct": 2.56,
-        "rank_change": -1,
+        "rank_change": 1,
         "is_new": false
       }
     },
@@ -13279,44 +13322,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "18780681",
-      "title": "تابلو خندالو مدل دختر کتابخوان کد F10976",
-      "url": "https://www.digikala.com/product/dkp-18780681/تابلو-خندالو-مدل-دختر-کتابخوان-کد-f10976",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/3c31e63b9e6238c1bde8c48b6f7f64c1a88410a0_1743602183.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "خندالو",
-      "category_key": "tablet",
-      "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-17T16:50:31.685Z",
-      "price": 379000,
-      "list_price": 450000,
-      "discount_percent": 16,
-      "rating": 1,
-      "rating_count": 1,
-      "seller": "خندالو",
-      "rank": 11,
-      "available": true,
-      "badges": [
-        "بلک فرایدی",
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر",
-        "بهترین قیمت در ۳۰ روز گذشته"
-      ],
-      "raw_ref": {
-        "query": "تبلت و کتاب‌خوان"
-      },
-      "supplier": {
-        "name": "خندالو",
-        "url": "https://www.digikala.com/seller/5A9HF/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "18963763",
       "title": "تابلو خندالو مدل دختر کتابخوان کد F10976",
       "url": "https://www.digikala.com/product/dkp-18963763/تابلو-خندالو-مدل-دختر-کتابخوان-کد-f10976",
@@ -13324,14 +13329,14 @@
       "brand": "خندالو",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 479000,
       "list_price": 550000,
       "discount_percent": 13,
       "rating": null,
       "rating_count": 0,
       "seller": "خندالو",
-      "rank": 12,
+      "rank": 11,
       "available": true,
       "badges": [
         "فروش ویژه",
@@ -13348,7 +13353,42 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -2,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "20361833",
+      "title": "تبلت 10.9 اینچ سامسونگ مدل Galaxy Tab S10 Lite Wi-Fi با ظرفیت 128 گیگابایت و رم 6 گیگابایت، رزولوشن دوربین اصلی 8 مگاپیکسل، پشتیبانی از قلم",
+      "url": "https://www.digikala.com/product/dkp-20361833/تبلت-109-اینچ-سامسونگ-مدل-galaxy-tab-s10-lite-wi-fi-با-ظرفیت-128-گیگابایت-و-رم-6-گیگابایت-رزولوشن-دوربین-اصلی-۸-مگاپیکسل-پشتیبانی-از-قلم",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/4b09b5bc5ab4fb5959bff40051454db01e41ccca_1771426149.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "سامسونگ",
+      "category_key": "tablet",
+      "category_label": "تبلت و کتاب‌خوان",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 104490000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.5,
+      "rating_count": 117,
+      "seller": "تامین کالای آرتین همتا",
+      "rank": 11,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "تبلت"
+      },
+      "supplier": {
+        "name": "رایاتک استور",
+        "url": "https://www.digikala.com/seller/GZRGK/"
+      },
+      "signals": {
+        "price_change_pct": 0.97,
+        "rank_change": 1,
         "is_new": false
       }
     },
@@ -13459,42 +13499,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "20361833",
-      "title": "تبلت 10.9 اینچ سامسونگ مدل Galaxy Tab S10 Lite Wi-Fi با ظرفیت 128 گیگابایت و رم 6 گیگابایت، رزولوشن دوربین اصلی 8 مگاپیکسل، پشتیبانی از قلم",
-      "url": "https://www.digikala.com/product/dkp-20361833/تبلت-109-اینچ-سامسونگ-مدل-galaxy-tab-s10-lite-wi-fi-با-ظرفیت-128-گیگابایت-و-رم-6-گیگابایت-رزولوشن-دوربین-اصلی-۸-مگاپیکسل-پشتیبانی-از-قلم",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/4b09b5bc5ab4fb5959bff40051454db01e41ccca_1771426149.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "سامسونگ",
-      "category_key": "tablet",
-      "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 103490000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.5,
-      "rating_count": 117,
-      "seller": "تامین کالای آرتین همتا",
-      "rank": 12,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "تبلت"
-      },
-      "supplier": {
-        "name": "رایاتک استور",
-        "url": "https://www.digikala.com/seller/GZRGK/"
-      },
-      "signals": {
-        "price_change_pct": 0.98,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "19064240",
       "title": "تابلو خندالو مدل دختر کتابخوان کد F10976",
       "url": "https://www.digikala.com/product/dkp-19064240/تابلو-خندالو-مدل-دختر-کتابخوان-کد-f10976",
@@ -13502,14 +13506,14 @@
       "brand": "خندالو",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 479000,
       "list_price": 550000,
       "discount_percent": 13,
       "rating": null,
       "rating_count": 0,
       "seller": "خندالو",
-      "rank": 13,
+      "rank": 12,
       "available": true,
       "badges": [
         "فروش ویژه",
@@ -13526,7 +13530,82 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -3,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "21641775",
+      "title": "تبلت 11 اینچ اپل مدل iPad Air 2026 M4 Wi-Fi ظرفیت 128 گیگابایت و رم 12 گیگابایت، رزولوشن دوربین اصلی 12 مگاپیکسل، پشتیبانی از قلم و کیبورد",
+      "url": "https://www.digikala.com/product/dkp-21641775/تبلت-11-اینچ-اپل-مدل-ipad-air-2026-m4-wi-fi-ظرفیت-128-گیگابایت-و-رم-12-گیگابایت-رزولوشن-دوربین-اصلی-۱۲-مگاپیکسل-پشتیبانی-از-قلم-و-کیبورد",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/5d77907196fe8c584a199f35e463e9c60e721f60_1776068403.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "اپل",
+      "category_key": "tablet",
+      "category_label": "تبلت و کتاب‌خوان",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 239900000,
+      "list_price": 242990000,
+      "discount_percent": 1,
+      "rating": 4.7,
+      "rating_count": 68,
+      "seller": "تامین کالای آرتین همتا",
+      "rank": 12,
+      "available": true,
+      "badges": [
+        "پیشنهاد شگفت انگیز",
+        "شگفت‌انگیز",
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "تبلت"
+      },
+      "supplier": {
+        "name": "رایاتک استور",
+        "url": "https://www.digikala.com/seller/GZRGK/"
+      },
+      "signals": {
+        "price_change_pct": -1.27,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "21046789",
+      "title": "تبلت 12.1 اینچ شیائومی مدل Redmi Pad 2 Pro Wi-Fi، ظرفیت 256 گیگابایت و رم 8 گیگابایت، رزولوشن دوربین 8 مگاپیکسل، پشتیبانی از قلم و کیبورد",
+      "url": "https://www.digikala.com/product/dkp-21046789/تبلت-121-اینچ-شیائومی-مدل-redmi-pad-2-pro-wi-fi-ظرفیت-256-گیگابایت-و-رم-8-گیگابایت-رزولوشن-دوربین-8-مگاپیکسل-پشتیبانی-از-قلم-و-کیبورد",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/39aaf321b92c950fc9b5a0bfdbdfb783460c2714_1771426159.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "شیائومی",
+      "category_key": "tablet",
+      "category_label": "تبلت و کتاب‌خوان",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 91616800,
+      "list_price": 124842200,
+      "discount_percent": 27,
+      "rating": 4.5,
+      "rating_count": 122,
+      "seller": "دیجی‌کالا",
+      "rank": 13,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "تبلت"
+      },
+      "supplier": {
+        "name": "رایاتک استور",
+        "url": "https://www.digikala.com/seller/GZRGK/"
+      },
+      "signals": {
+        "price_change_pct": -1.51,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -13721,7 +13800,7 @@
       "brand": "خندالو",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-17T16:50:31.685Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 379000,
       "list_price": 450000,
       "discount_percent": 16,
@@ -13745,43 +13824,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 3,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "21641775",
-      "title": "تبلت 11 اینچ اپل مدل iPad Air 2026 M4 Wi-Fi ظرفیت 128 گیگابایت و رم 12 گیگابایت، رزولوشن دوربین اصلی 12 مگاپیکسل، پشتیبانی از قلم و کیبورد",
-      "url": "https://www.digikala.com/product/dkp-21641775/تبلت-11-اینچ-اپل-مدل-ipad-air-2026-m4-wi-fi-ظرفیت-128-گیگابایت-و-رم-12-گیگابایت-رزولوشن-دوربین-اصلی-۱۲-مگاپیکسل-پشتیبانی-از-قلم-و-کیبورد",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/5d77907196fe8c584a199f35e463e9c60e721f60_1776068403.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "اپل",
-      "category_key": "tablet",
-      "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 242990000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.7,
-      "rating_count": 68,
-      "seller": "رایاتک استور",
-      "rank": 13,
-      "available": true,
-      "badges": [
-        "ارسال سریع دیجی‌کالا",
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "تبلت"
-      },
-      "supplier": {
-        "name": "رایاتک استور",
-        "url": "https://www.digikala.com/seller/GZRGK/"
-      },
-      "signals": {
-        "price_change_pct": -0.82,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -13795,7 +13838,7 @@
       "brand": "بوکس",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 288950000,
       "list_price": 340950000,
       "discount_percent": 15,
@@ -13820,7 +13863,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -11,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -13834,19 +13877,18 @@
       "brand": "سامسونگ",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 87190000,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 87690000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.5,
-      "rating_count": 118,
+      "rating_count": 119,
       "seller": "تامین کالای آرتین همتا",
       "rank": 14,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده",
-        "فروشنده معتبر",
-        "تنها 3 عدد در انبار باقی مانده"
+        "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "تبلت"
@@ -13856,8 +13898,8 @@
         "url": "https://www.digikala.com/seller/F7WEF/"
       },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": -1,
+        "price_change_pct": 0.57,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -13969,44 +14011,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "19559784",
-      "title": "تابلو خندالو طرح دختر کتابخوان کد F10976",
-      "url": "https://www.digikala.com/product/dkp-19559784/تابلو-خندالو-طرح-دختر-کتابخوان-کد-f10976",
-      "image": "https://dkstatics-public.digikala.com/digikala-content-creation-requests/cbc59e1b06bff90ac66322970bbc26dff17f1f99_1749954430.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "خندالو",
-      "category_key": "tablet",
-      "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-18T22:59:55.985Z",
-      "price": 479000,
-      "list_price": 550000,
-      "discount_percent": 13,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "خندالو",
-      "rank": 14,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر",
-        "بهترین قیمت در ۳۰ روز گذشته"
-      ],
-      "raw_ref": {
-        "query": "تبلت و کتاب‌خوان"
-      },
-      "supplier": {
-        "name": "خندالو",
-        "url": "https://www.digikala.com/seller/5A9HF/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "18963758",
       "title": "تابلو خندالو مدل دختر کتابخوان کد F10975",
       "url": "https://www.digikala.com/product/dkp-18963758/تابلو-خندالو-مدل-دختر-کتابخوان-کد-f10975",
@@ -14039,44 +14043,6 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": -5,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "19625010",
-      "title": "تابلو خندالو طرح دختر کتابخوان کد F10976",
-      "url": "https://www.digikala.com/product/dkp-19625010/تابلو-خندالو-طرح-دختر-کتابخوان-کد-f10976",
-      "image": "https://dkstatics-public.digikala.com/digikala-content-creation-requests/757aa43e1b9d688fecbfe12673534fb092cab1e2_1750719335.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "خندالو",
-      "category_key": "tablet",
-      "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-14T08:10:44.088Z",
-      "price": 479000,
-      "list_price": 500000,
-      "discount_percent": 4,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "خندالو",
-      "rank": 15,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر",
-        "بهترین قیمت در ۳۰ روز گذشته"
-      ],
-      "raw_ref": {
-        "query": "تبلت و کتاب‌خوان"
-      },
-      "supplier": {
-        "name": "خندالو",
-        "url": "https://www.digikala.com/seller/5A9HF/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -3,
         "is_new": false
       }
     },
@@ -14235,10 +14201,10 @@
       "brand": "شیائومی",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 84835600,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 85641800,
       "list_price": 101748100,
-      "discount_percent": 17,
+      "discount_percent": 16,
       "rating": 4.5,
       "rating_count": 126,
       "seller": "دیجی‌کالا",
@@ -14257,7 +14223,7 @@
         "url": "https://www.digikala.com/seller/FJ2A4/"
       },
       "signals": {
-        "price_change_pct": 0.16,
+        "price_change_pct": 0.95,
         "rank_change": 0,
         "is_new": false
       }
@@ -14303,6 +14269,42 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "21788221",
+      "title": "کتاب خوان الکترونیک بوکس مدل Go 10.3 Gen2 Lumi",
+      "url": "https://www.digikala.com/product/dkp-21788221/کتاب-خوان-الکترونیک-بوکس-مدل-go-103-gen2-lumi",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/f4c989f9a40e491795e3a65d1e19908e134ebb29_1780322449.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "بوکس",
+      "category_key": "tablet",
+      "category_label": "تبلت و کتاب‌خوان",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 189300000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "جزیره رایانه",
+      "rank": 15,
+      "available": true,
+      "badges": [
+        "فروشنده معتبر",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "تبلت و کتاب‌خوان"
+      },
+      "supplier": {
+        "name": "آن تکنولوژی",
+        "url": "https://www.digikala.com/seller/FVRHW/"
+      },
+      "signals": {
+        "price_change_pct": -0.11,
+        "rank_change": 3,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "19468039",
       "title": "تابلو خندالو طرح دختر کتابخوان کد F10976",
       "url": "https://www.digikala.com/product/dkp-19468039/تابلو-خندالو-طرح-دختر-کتابخوان-کد-f10976",
@@ -14310,14 +14312,14 @@
       "brand": "خندالو",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-18T22:59:55.985Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 479000,
       "list_price": 550000,
       "discount_percent": 13,
       "rating": null,
       "rating_count": 0,
       "seller": "خندالو",
-      "rank": 15,
+      "rank": 16,
       "available": true,
       "badges": [
         "فروش ویژه",
@@ -14334,7 +14336,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -14603,19 +14605,19 @@
       "brand": "سامسونگ",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 73499000,
-      "list_price": null,
-      "discount_percent": 0,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 71490000,
+      "list_price": 75000000,
+      "discount_percent": 5,
       "rating": 4.4,
       "rating_count": 94,
-      "seller": "اسمارت تکنولوژی قشم",
+      "seller": "تامین کالای آرتین همتا",
       "rank": 16,
       "available": true,
       "badges": [
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "فروشنده معتبر",
+        "پیشنهاد شگفت انگیز",
+        "شگفت‌انگیز",
+        "ارسال توسط فروشنده",
         "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
@@ -14626,8 +14628,46 @@
         "url": "https://www.digikala.com/seller/F7WEF/"
       },
       "signals": {
+        "price_change_pct": -2.73,
+        "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "19625010",
+      "title": "تابلو خندالو طرح دختر کتابخوان کد F10976",
+      "url": "https://www.digikala.com/product/dkp-19625010/تابلو-خندالو-طرح-دختر-کتابخوان-کد-f10976",
+      "image": "https://dkstatics-public.digikala.com/digikala-content-creation-requests/757aa43e1b9d688fecbfe12673534fb092cab1e2_1750719335.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "خندالو",
+      "category_key": "tablet",
+      "category_label": "تبلت و کتاب‌خوان",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 479000,
+      "list_price": 500000,
+      "discount_percent": 4,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "خندالو",
+      "rank": 17,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر",
+        "بهترین قیمت در ۳۰ روز گذشته"
+      ],
+      "raw_ref": {
+        "query": "تبلت و کتاب‌خوان"
+      },
+      "supplier": {
+        "name": "خندالو",
+        "url": "https://www.digikala.com/seller/5A9HF/"
+      },
+      "signals": {
         "price_change_pct": 0,
-        "rank_change": 2,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -14953,7 +14993,7 @@
       "brand": "سامسونگ",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 101000000,
       "list_price": null,
       "discount_percent": 0,
@@ -15021,6 +15061,44 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "19559784",
+      "title": "تابلو خندالو طرح دختر کتابخوان کد F10976",
+      "url": "https://www.digikala.com/product/dkp-19559784/تابلو-خندالو-طرح-دختر-کتابخوان-کد-f10976",
+      "image": "https://dkstatics-public.digikala.com/digikala-content-creation-requests/cbc59e1b06bff90ac66322970bbc26dff17f1f99_1749954430.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "خندالو",
+      "category_key": "tablet",
+      "category_label": "تبلت و کتاب‌خوان",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 479000,
+      "list_price": 550000,
+      "discount_percent": 13,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "خندالو",
+      "rank": 18,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر",
+        "بهترین قیمت در ۳۰ روز گذشته"
+      ],
+      "raw_ref": {
+        "query": "تبلت و کتاب‌خوان"
+      },
+      "supplier": {
+        "name": "خندالو",
+        "url": "https://www.digikala.com/seller/5A9HF/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -4,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "18556688",
       "title": "تبلت 11 اینچ اپل مدل iPad 2025 Wi-Fi ظرفیت 256 گیگابایت و رم 6 گیگابایت",
       "url": "https://www.digikala.com/product/dkp-18556688/تبلت-11-اینچ-اپل-مدل-ipad-2025-wi-fi-ظرفیت-256-گیگابایت-و-رم-6-گیگابایت",
@@ -15028,8 +15106,8 @@
       "brand": "اپل",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 173900000,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 175190000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.4,
@@ -15039,7 +15117,6 @@
       "available": true,
       "badges": [
         "ارسال توسط فروشنده",
-        "فروشنده معتبر",
         "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
@@ -15050,79 +15127,8 @@
         "url": "https://www.digikala.com/seller/F7WEF/"
       },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": -2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "16653689",
-      "title": "کاغذ دیجیتالی مدل LCD Writing Tab",
-      "url": "https://www.digikala.com/product/dkp-16653689/کاغذ-دیجیتالی-مدل-lcd-writing-tab",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/eaae43c6ebac34c2196f19b1241a0d288fe2a98d_1786539440.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "tablet",
-      "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 475950,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.1,
-      "rating_count": 113,
-      "seller": "آسا خانگی تهران",
-      "rank": 18,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "تبلت و کتاب‌خوان"
-      },
-      "supplier": {
-        "name": "نیک خواهان",
-        "url": "https://www.digikala.com/seller/FWZZG/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "21788221",
-      "title": "کتاب خوان الکترونیک بوکس مدل Go 10.3 Gen2 Lumi",
-      "url": "https://www.digikala.com/product/dkp-21788221/کتاب-خوان-الکترونیک-بوکس-مدل-go-103-gen2-lumi",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/f4c989f9a40e491795e3a65d1e19908e134ebb29_1780322449.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "بوکس",
-      "category_key": "tablet",
-      "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-14T08:10:44.088Z",
-      "price": 189500000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "جزیره رایانه",
-      "rank": 18,
-      "available": true,
-      "badges": [
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "تبلت و کتاب‌خوان"
-      },
-      "supplier": {
-        "name": "آن تکنولوژی",
-        "url": "https://www.digikala.com/seller/FVRHW/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -4,
+        "price_change_pct": 0.74,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -15918,7 +15924,7 @@
       "brand": "سامسونگ",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 107990000,
       "list_price": null,
       "discount_percent": 0,
@@ -15930,7 +15936,6 @@
       "badges": [
         "ارسال سریع دیجی‌کالا",
         "ارسال توسط فروشنده",
-        "فروشنده معتبر",
         "تنها 3 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
@@ -15942,7 +15947,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -15956,14 +15961,14 @@
       "brand": "بوکس",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 204500000,
       "list_price": 214650000,
       "discount_percent": 5,
       "rating": 2.3,
       "rating_count": 4,
       "seller": "رایان شبکه",
-      "rank": 20,
+      "rank": 19,
       "available": true,
       "badges": [
         "فروش ویژه",
@@ -15981,7 +15986,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -2,
+        "rank_change": 1,
         "is_new": false
       }
     },
@@ -15995,7 +16000,7 @@
       "brand": "شیائومی",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-19T08:25:22.287Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 67190000,
       "list_price": null,
       "discount_percent": 0,
@@ -16006,7 +16011,8 @@
       "available": true,
       "badges": [
         "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا"
+        "انبار دیجی‌کالا",
+        "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "تبلت"
@@ -16353,7 +16359,7 @@
       "brand": "خندالو",
       "category_key": "tablet",
       "category_label": "تبلت و کتاب‌خوان",
-      "observed_at": "2026-12-18T22:59:55.985Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 479000,
       "list_price": 550000,
       "discount_percent": 13,
@@ -123748,6 +123754,43 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "10711755",
+      "title": "کتاب گتسبی بزرگ اثر اسکات فیتز جرالد انتشارات ایین محمود",
+      "url": "https://www.digikala.com/product/dkp-10711755/کتاب-گتسبی-بزرگ-اثر-اسکات-فیتز-جرالد-انتشارات-آیین-محمود",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/4a194ce69249df634143c6ac44a5495e6535aee3_1676805406.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "انتشارات ایین محمود",
+      "category_key": "books",
+      "category_label": "کتاب",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 186000,
+      "list_price": 408000,
+      "discount_percent": 54,
+      "rating": 4.5,
+      "rating_count": 375,
+      "seller": "کتاب گارسه",
+      "rank": 1,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "کتاب"
+      },
+      "supplier": {
+        "name": "کتاب گارسه",
+        "url": "https://www.digikala.com/seller/CA76G/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "5449423",
       "title": "کتاب انتخاب جلد یک اثر کایرا کاس نشر باژ",
       "url": "https://www.digikala.com/product/dkp-5449423/کتاب-انتخاب-جلد-یک-اثر-کایرا-کاس-نشر-باژ",
@@ -123755,14 +123798,14 @@
       "brand": "نشر باژ",
       "category_key": "books",
       "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1036150,
       "list_price": 1219000,
       "discount_percent": 15,
       "rating": 4.6,
       "rating_count": 115,
       "seller": "کتاب لاکپشت",
-      "rank": 1,
+      "rank": 2,
       "available": true,
       "badges": [
         "فروش ویژه",
@@ -123778,7 +123821,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -123792,14 +123835,14 @@
       "brand": "نشر اذرگون",
       "category_key": "books",
       "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 499000,
       "list_price": 948000,
       "discount_percent": 47,
       "rating": 4.7,
       "rating_count": 2431,
       "seller": "وستا بوک",
-      "rank": 2,
+      "rank": 3,
       "available": true,
       "badges": [
         "فروش ویژه",
@@ -123813,43 +123856,6 @@
       "supplier": {
         "name": "وستا بوک",
         "url": "https://www.digikala.com/seller/C5DRZ/"
-      },
-      "signals": {
-        "price_change_pct": -47.36,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "10711755",
-      "title": "کتاب گتسبی بزرگ اثر اسکات فیتز جرالد انتشارات ایین محمود",
-      "url": "https://www.digikala.com/product/dkp-10711755/کتاب-گتسبی-بزرگ-اثر-اسکات-فیتز-جرالد-انتشارات-آیین-محمود",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/4a194ce69249df634143c6ac44a5495e6535aee3_1676805406.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "انتشارات ایین محمود",
-      "category_key": "books",
-      "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 186000,
-      "list_price": 408000,
-      "discount_percent": 54,
-      "rating": 4.5,
-      "rating_count": 375,
-      "seller": "کتاب گارسه",
-      "rank": 3,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "کتاب"
-      },
-      "supplier": {
-        "name": "کتاب گارسه",
-        "url": "https://www.digikala.com/seller/CA76G/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -123905,7 +123911,7 @@
       "brand": "انتشارات مجید",
       "category_key": "books",
       "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1398660,
       "list_price": null,
       "discount_percent": 0,
@@ -123926,7 +123932,7 @@
         "url": "https://www.digikala.com/seller/DSDJH/"
       },
       "signals": {
-        "price_change_pct": 0.02,
+        "price_change_pct": 0,
         "rank_change": 0,
         "is_new": false
       }
@@ -123941,7 +123947,7 @@
       "brand": "انتشارات اوای زرین کلک",
       "category_key": "books",
       "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 290000,
       "list_price": 800000,
       "discount_percent": 64,
@@ -123977,7 +123983,7 @@
       "brand": "نشر اذرگون",
       "category_key": "books",
       "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 499000,
       "list_price": 1160000,
       "discount_percent": 57,
@@ -123998,44 +124004,6 @@
       "supplier": {
         "name": "وستا بوک",
         "url": "https://www.digikala.com/seller/C5DRZ/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "243973",
-      "title": "کتاب انسان در جستجوی معنا اثر ویکتور فرانکل انتشارات جامیفرهنگ برتر",
-      "url": "https://www.digikala.com/product/dkp-243973/کتاب-انسان-در-جستجوی-معنا-اثر-ویکتور-فرانکل-انتشارات-جامیفرهنگ-برتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/5a0de4a8e5b7c5e7ba535a81264ef20ed625ffa6_1658561373.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "انتشارات جامی فرهنگ برتر",
-      "category_key": "books",
-      "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 339500,
-      "list_price": 450000,
-      "discount_percent": 25,
-      "rating": 4.4,
-      "rating_count": 2176,
-      "seller": "مصی بوک",
-      "rank": 7,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "کتاب"
-      },
-      "supplier": {
-        "name": "کتابسرای فرهنگ",
-        "url": "https://www.digikala.com/seller/FTDWR/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -124078,6 +124046,83 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "13368139",
+      "title": "کتاب یاد او اثر کالین هوور نشر اذرگون",
+      "url": "https://www.digikala.com/product/dkp-13368139/کتاب-یاد-او-اثر-کالین-هوور-نشر-آذرگون",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/fbe1aafca71954918cdfd22958472ea9752b554a_1700053390.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "نشر اذرگون",
+      "category_key": "books",
+      "category_label": "کتاب",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 550000,
+      "list_price": 1500000,
+      "discount_percent": 63,
+      "rating": 4.6,
+      "rating_count": 1193,
+      "seller": "وستا بوک",
+      "rank": 7,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "فروشنده معتبر",
+        "تنها 3 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "کتاب"
+      },
+      "supplier": {
+        "name": "وستا بوک",
+        "url": "https://www.digikala.com/seller/C5DRZ/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "243973",
+      "title": "کتاب انسان در جستجوی معنا اثر ویکتور فرانکل انتشارات جامیفرهنگ برتر",
+      "url": "https://www.digikala.com/product/dkp-243973/کتاب-انسان-در-جستجوی-معنا-اثر-ویکتور-فرانکل-انتشارات-جامیفرهنگ-برتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/5a0de4a8e5b7c5e7ba535a81264ef20ed625ffa6_1658561373.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "انتشارات جامی فرهنگ برتر",
+      "category_key": "books",
+      "category_label": "کتاب",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 339500,
+      "list_price": 450000,
+      "discount_percent": 25,
+      "rating": 4.4,
+      "rating_count": 2176,
+      "seller": "مصی بوک",
+      "rank": 8,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "کتاب"
+      },
+      "supplier": {
+        "name": "کتابسرای فرهنگ",
+        "url": "https://www.digikala.com/seller/FTDWR/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -124159,84 +124204,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "13368139",
-      "title": "کتاب یاد او اثر کالین هوور نشر اذرگون",
-      "url": "https://www.digikala.com/product/dkp-13368139/کتاب-یاد-او-اثر-کالین-هوور-نشر-آذرگون",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/fbe1aafca71954918cdfd22958472ea9752b554a_1700053390.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "نشر اذرگون",
-      "category_key": "books",
-      "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 550000,
-      "list_price": 1500000,
-      "discount_percent": 63,
-      "rating": 4.6,
-      "rating_count": 1193,
-      "seller": "وستا بوک",
-      "rank": 8,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "فروشنده معتبر",
-        "تنها 3 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "کتاب"
-      },
-      "supplier": {
-        "name": "وستا بوک",
-        "url": "https://www.digikala.com/seller/C5DRZ/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "14928173",
-      "title": "کتاب 48 قانون قدرت اثر رابرت گرین انتشارات هیتا",
-      "url": "https://www.digikala.com/product/dkp-14928173/کتاب-48-قانون-قدرت-اثر-رابرت-گرین-انتشارات-هیتا",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/8035657f6cd1195151b387b1a118b04c00770d22_1711558021.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "انتشارات هیتا",
-      "category_key": "books",
-      "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 880000,
-      "list_price": 2498000,
-      "discount_percent": 65,
-      "rating": 4.5,
-      "rating_count": 5249,
-      "seller": "جناب کتاب",
-      "rank": 9,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "فروشنده معتبر",
-        "بهترین قیمت در ۳۰ روز گذشته"
-      ],
-      "raw_ref": {
-        "query": "کتاب"
-      },
-      "supplier": {
-        "name": "جناب کتاب",
-        "url": "https://www.digikala.com/seller/EHEKW/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "13868081",
       "title": "کتاب چگونه با هر کسی صحبت کنیم اثر لیل لوندز نشر اذرگون",
       "url": "https://www.digikala.com/product/dkp-13868081/کتاب-چگونه-با-هر-کسی-صحبت-کنیم-اثر-لیل-لوندز-نشر-آذرگون",
@@ -124269,6 +124236,81 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "41456",
+      "title": "کتاب ارزوهای بزرگ اثر چارلز دیکنز",
+      "url": "https://www.digikala.com/product/dkp-41456/کتاب-آرزوهای-بزرگ-اثر-چارلز-دیکنز",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/f3782112f8213342fd6ff69c9163fbbe3a9728d3_1593854822.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "نشر افق",
+      "category_key": "books",
+      "category_label": "کتاب",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 624160,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.5,
+      "rating_count": 218,
+      "seller": "بوک باکس",
+      "rank": 9,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا"
+      ],
+      "raw_ref": {
+        "query": "کتاب"
+      },
+      "supplier": {
+        "name": "بوک باکس",
+        "url": "https://www.digikala.com/seller/DVJTS/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 3,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "14928173",
+      "title": "کتاب 48 قانون قدرت اثر رابرت گرین انتشارات هیتا",
+      "url": "https://www.digikala.com/product/dkp-14928173/کتاب-48-قانون-قدرت-اثر-رابرت-گرین-انتشارات-هیتا",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/8035657f6cd1195151b387b1a118b04c00770d22_1711558021.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "انتشارات هیتا",
+      "category_key": "books",
+      "category_label": "کتاب",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 880000,
+      "list_price": 2498000,
+      "discount_percent": 65,
+      "rating": 4.5,
+      "rating_count": 5249,
+      "seller": "جناب کتاب",
+      "rank": 10,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "فروشنده معتبر",
+        "بهترین قیمت در ۳۰ روز گذشته"
+      ],
+      "raw_ref": {
+        "query": "کتاب"
+      },
+      "supplier": {
+        "name": "جناب کتاب",
+        "url": "https://www.digikala.com/seller/EHEKW/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -124351,39 +124393,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "12943738",
-      "title": "کتاب بخش دی اثر فریدا مک فادن نشر نون",
-      "url": "https://www.digikala.com/product/dkp-12943738/کتاب-بخش-دی-اثر-فریدا-مک-فادن-نشر-نون",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/4f342e654985afd7459c6d1d4e58e6e780d5971e_1696928565.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "نشر نون",
-      "category_key": "books",
-      "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 705610,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.7,
-      "rating_count": 903,
-      "seller": "بوک باکس",
-      "rank": 10,
-      "available": true,
-      "badges": [],
-      "raw_ref": {
-        "query": "کتاب"
-      },
-      "supplier": {
-        "name": "بوک باکس",
-        "url": "https://www.digikala.com/seller/DVJTS/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "16858457",
       "title": "کتاب زبان بدن انچه بدن می‌گوید اثر جو ناوارو ترجمۀ نجمه حافظی نشر اذرگون",
       "url": "https://www.digikala.com/product/dkp-16858457/کتاب-زبان-بدن-آنچه-بدن-میگوید-اثر-جو-ناوارو-ترجمۀ-نجمه-حافظی-نشر-آذرگون",
@@ -124391,7 +124400,7 @@
       "brand": "نشر اذرگون",
       "category_key": "books",
       "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 545000,
       "list_price": 980000,
       "discount_percent": 44,
@@ -124415,7 +124424,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -124489,42 +124498,6 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "41456",
-      "title": "کتاب ارزوهای بزرگ اثر چارلز دیکنز",
-      "url": "https://www.digikala.com/product/dkp-41456/کتاب-آرزوهای-بزرگ-اثر-چارلز-دیکنز",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/f3782112f8213342fd6ff69c9163fbbe3a9728d3_1593854822.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "نشر افق",
-      "category_key": "books",
-      "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 624160,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.5,
-      "rating_count": 218,
-      "seller": "بوک باکس",
-      "rank": 12,
-      "available": true,
-      "badges": [
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا"
-      ],
-      "raw_ref": {
-        "query": "کتاب"
-      },
-      "supplier": {
-        "name": "بوک باکس",
-        "url": "https://www.digikala.com/seller/DVJTS/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -3,
         "is_new": false
       }
     },
@@ -124614,14 +124587,14 @@
       "brand": "انتشارات نگاه اشنا",
       "category_key": "books",
       "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 388190,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.4,
       "rating_count": 1371,
       "seller": "بالهای کاغذی",
-      "rank": 13,
+      "rank": 12,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده",
@@ -124636,7 +124609,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -3,
+        "rank_change": 1,
         "is_new": false
       }
     },
@@ -124718,42 +124691,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "2527383",
-      "title": "کتاب گتسبی بزرگ اثر فرانسیس اسکات فیتس جرالد انتشارات علمی و فرهنگی",
-      "url": "https://www.digikala.com/product/dkp-2527383/کتاب-گتسبی-بزرگ-اثر-فرانسیس-اسکات-فیتس-جرالد-انتشارات-علمی-و-فرهنگی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/119616120.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "نشر علمی فرهنگی",
-      "category_key": "books",
-      "category_label": "کتاب",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 258510,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.3,
-      "rating_count": 35,
-      "seller": "برکه کتاب",
-      "rank": 13,
-      "available": true,
-      "badges": [
-        "فروشنده معتبر",
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "کتاب"
-      },
-      "supplier": {
-        "name": "برکه کتاب",
-        "url": "https://www.digikala.com/seller/DRAYZ/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "242870",
       "title": "کتاب رمان هایی که باید خواند اثر کریستینه نوستلینگر",
       "url": "https://www.digikala.com/product/dkp-242870/کتاب-رمان-هایی-که-باید-خواند-اثر-کریستینه-نوستلینگر",
@@ -124761,14 +124698,14 @@
       "brand": "انتشارات پیدایش",
       "category_key": "books",
       "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1006050,
       "list_price": null,
       "discount_percent": 0,
       "rating": 5,
       "rating_count": 1,
       "seller": "بوک باکس",
-      "rank": 14,
+      "rank": 13,
       "available": true,
       "badges": [
         "ارسال سریع دیجی‌کالا",
@@ -124783,7 +124720,40 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -3,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "12943738",
+      "title": "کتاب بخش دی اثر فریدا مک فادن نشر نون",
+      "url": "https://www.digikala.com/product/dkp-12943738/کتاب-بخش-دی-اثر-فریدا-مک-فادن-نشر-نون",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/4f342e654985afd7459c6d1d4e58e6e780d5971e_1696928565.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "نشر نون",
+      "category_key": "books",
+      "category_label": "کتاب",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 705610,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.7,
+      "rating_count": 903,
+      "seller": "بوک باکس",
+      "rank": 14,
+      "available": true,
+      "badges": [],
+      "raw_ref": {
+        "query": "کتاب"
+      },
+      "supplier": {
+        "name": "بوک باکس",
+        "url": "https://www.digikala.com/seller/DVJTS/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -4,
         "is_new": false
       }
     },
@@ -125049,7 +125019,7 @@
       "brand": "انتشارات یوشیتا",
       "category_key": "books",
       "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 242000,
       "list_price": 550000,
       "discount_percent": 56,
@@ -125073,6 +125043,42 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "2527383",
+      "title": "کتاب گتسبی بزرگ اثر فرانسیس اسکات فیتس جرالد انتشارات علمی و فرهنگی",
+      "url": "https://www.digikala.com/product/dkp-2527383/کتاب-گتسبی-بزرگ-اثر-فرانسیس-اسکات-فیتس-جرالد-انتشارات-علمی-و-فرهنگی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/119616120.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "نشر علمی فرهنگی",
+      "category_key": "books",
+      "category_label": "کتاب",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 258510,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.3,
+      "rating_count": 35,
+      "seller": "برکه کتاب",
+      "rank": 16,
+      "available": true,
+      "badges": [
+        "فروشنده معتبر",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "کتاب"
+      },
+      "supplier": {
+        "name": "برکه کتاب",
+        "url": "https://www.digikala.com/seller/DRAYZ/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -125349,7 +125355,7 @@
       "brand": "انتشارات اذربیان",
       "category_key": "books",
       "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 539500,
       "list_price": 1490000,
       "discount_percent": 64,
@@ -125372,7 +125378,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 2,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -125456,8 +125462,8 @@
       "brand": "انتشارات مجید",
       "category_key": "books",
       "category_label": "کتاب",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 386750,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 388930,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.3,
@@ -125477,7 +125483,7 @@
         "url": "https://www.digikala.com/seller/DGJFE/"
       },
       "signals": {
-        "price_change_pct": 0,
+        "price_change_pct": 0.56,
         "rank_change": 0,
         "is_new": false
       }
@@ -125518,44 +125524,6 @@
         "price_change_pct": null,
         "rank_change": null,
         "is_new": true
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "14769247",
-      "title": "کتاب Reading Novels اثر George Hughes انتشارات Vanderbilt University Press",
-      "url": "https://www.digikala.com/product/dkp-14769247/کتاب-reading-novels-اثر-george-hughes-انتشارات-vanderbilt-university-press",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/92e02b1d684ae20ae2932c8edf0c1b592146cecc_1709999421.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "books",
-      "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 299000,
-      "list_price": 1039900,
-      "discount_percent": 71,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "بوکم",
-      "rank": 19,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "بهترین قیمت در ۳۰ روز گذشته"
-      ],
-      "raw_ref": {
-        "query": "کتاب"
-      },
-      "supplier": {
-        "name": "بوکم",
-        "url": "https://www.digikala.com/seller/DS6SF/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -2,
-        "is_new": false
       }
     },
     {
@@ -125713,14 +125681,14 @@
       "brand": "انتشارات دوستان",
       "category_key": "books",
       "category_label": "کتاب",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1360000,
       "list_price": 1600000,
       "discount_percent": 15,
       "rating": 4.4,
       "rating_count": 195,
       "seller": "کتاب لاکپشت",
-      "rank": 20,
+      "rank": 19,
       "available": true,
       "badges": [
         "فروش ویژه",
@@ -125735,7 +125703,45 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "14769247",
+      "title": "کتاب Reading Novels اثر George Hughes انتشارات Vanderbilt University Press",
+      "url": "https://www.digikala.com/product/dkp-14769247/کتاب-reading-novels-اثر-george-hughes-انتشارات-vanderbilt-university-press",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/92e02b1d684ae20ae2932c8edf0c1b592146cecc_1709999421.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "books",
+      "category_label": "کتاب",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 299000,
+      "list_price": 1039900,
+      "discount_percent": 71,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "بوکم",
+      "rank": 20,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "بهترین قیمت در ۳۰ روز گذشته"
+      ],
+      "raw_ref": {
+        "query": "کتاب"
+      },
+      "supplier": {
+        "name": "بوکم",
+        "url": "https://www.digikala.com/seller/DS6SF/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -163625,7 +163631,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 6980000,
       "list_price": null,
       "discount_percent": 0,
@@ -163661,7 +163667,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1391130,
       "list_price": 1599000,
       "discount_percent": 13,
@@ -163697,7 +163703,7 @@
       "brand": "ناربن",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1795600,
       "list_price": 4618800,
       "discount_percent": 61,
@@ -163735,7 +163741,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1045000,
       "list_price": 1100000,
       "discount_percent": 5,
@@ -163772,7 +163778,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1619100,
       "list_price": 1799000,
       "discount_percent": 10,
@@ -163808,7 +163814,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 8960000,
       "list_price": 14000000,
       "discount_percent": 36,
@@ -163846,7 +163852,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 2780000,
       "list_price": null,
       "discount_percent": 0,
@@ -164024,7 +164030,7 @@
       "brand": "دیجی استایل اسنشیال",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 2997300,
       "list_price": 7731800,
       "discount_percent": 61,
@@ -164061,7 +164067,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 659900,
       "list_price": 799000,
       "discount_percent": 17,
@@ -164167,7 +164173,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 4000000,
       "list_price": null,
       "discount_percent": 0,
@@ -164203,7 +164209,7 @@
       "brand": "شیرین جامه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 2800000,
       "list_price": null,
       "discount_percent": 0,
@@ -164239,7 +164245,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 4254490,
       "list_price": 6350000,
       "discount_percent": 33,
@@ -164268,43 +164274,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "23019198",
-      "title": "ست تاپ و شلوارک زنانه طرح میوه‌ای مد ctu120",
-      "url": "https://www.digikala.com/product/dkp-23019198/ست-تاپ-و-شلوارک-زنانه-طرح-میوهای-مد-ctu120-دو-تکه",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/c5d00bb9f55f67a0037c9aa542498008adad1a2d_1792504788.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "fashion-women",
-      "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 1430000,
-      "list_price": 1625000,
-      "discount_percent": 12,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "سی تو سنتر",
-      "rank": 5,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال توسط فروشنده",
-        "تنها 2 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "مد و پوشاک زنانه"
-      },
-      "supplier": {
-        "name": "سی تو سنتر",
-        "url": "https://www.digikala.com/seller/EXPXJ/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "22326054",
       "title": "شلوار مردانه پارچه ای کلاسیک مدل Mogh2026",
       "url": "https://www.digikala.com/product/dkp-22326054/شلوار-پارچه-ای-کلاسیک-مدل-mogh2026",
@@ -164312,7 +164281,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 3500000,
       "list_price": null,
       "discount_percent": 0,
@@ -164342,6 +164311,80 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "12519129",
+      "title": "ست 3 تکه لباس زنانه کوزا مدل 4601-003-2",
+      "url": "https://www.digikala.com/product/dkp-12519129/ست-3-تکه-لباس-زنانه-کوزا-مدل-4601-003-2",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/8c20f00ac0f09f6e9ceb97377710817572808b68_1779095808.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "کوزا",
+      "category_key": "fashion-women",
+      "category_label": "مد و پوشاک زنانه",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 3389000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.1,
+      "rating_count": 8,
+      "seller": "ماییلدا",
+      "rank": 5,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "مد و پوشاک زنانه"
+      },
+      "supplier": {
+        "name": "ماییلدا",
+        "url": "https://www.digikala.com/seller/9NT2X/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 3,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "23019198",
+      "title": "ست تاپ و شلوارک زنانه طرح میوه‌ای مد ctu120",
+      "url": "https://www.digikala.com/product/dkp-23019198/ست-تاپ-و-شلوارک-زنانه-طرح-میوهای-مد-ctu120-دو-تکه",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/c5d00bb9f55f67a0037c9aa542498008adad1a2d_1792504788.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "fashion-women",
+      "category_label": "مد و پوشاک زنانه",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 1430000,
+      "list_price": 1625000,
+      "discount_percent": 12,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "سی تو سنتر",
+      "rank": 6,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال توسط فروشنده",
+        "تنها 2 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "مد و پوشاک زنانه"
+      },
+      "supplier": {
+        "name": "سی تو سنتر",
+        "url": "https://www.digikala.com/seller/EXPXJ/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "15526051",
       "title": "تاپ زنانه مدل 902PLUX002",
       "url": "https://www.digikala.com/product/dkp-15526051/تاپ-زنانه-مدل-902plux002",
@@ -164349,7 +164392,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 6900000,
       "list_price": null,
       "discount_percent": 0,
@@ -164597,7 +164640,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1596000,
       "list_price": 3800000,
       "discount_percent": 58,
@@ -164636,14 +164679,14 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1700000,
       "list_price": 2500000,
       "discount_percent": 32,
       "rating": 3.9,
       "rating_count": 31,
       "seller": "آرا جی سی",
-      "rank": 6,
+      "rank": 7,
       "available": true,
       "badges": [
         "فروش ویژه",
@@ -164658,7 +164701,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -164878,7 +164921,7 @@
       "brand": "السانا",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 4578000,
       "list_price": 5268000,
       "discount_percent": 13,
@@ -164916,7 +164959,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1960000,
       "list_price": 4900000,
       "discount_percent": 60,
@@ -164955,14 +164998,14 @@
       "brand": "افراتین",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 2490000,
       "list_price": 4200000,
       "discount_percent": 41,
       "rating": 3,
       "rating_count": 2,
       "seller": "افراتین",
-      "rank": 7,
+      "rank": 8,
       "available": true,
       "badges": [
         "فروش ویژه",
@@ -164977,44 +165020,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "12519129",
-      "title": "ست 3 تکه لباس زنانه کوزا مدل 4601-003-2",
-      "url": "https://www.digikala.com/product/dkp-12519129/ست-3-تکه-لباس-زنانه-کوزا-مدل-4601-003-2",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/8c20f00ac0f09f6e9ceb97377710817572808b68_1779095808.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "کوزا",
-      "category_key": "fashion-women",
-      "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 3389000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.1,
-      "rating_count": 8,
-      "seller": "ماییلدا",
-      "rank": 8,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر",
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "مد و پوشاک زنانه"
-      },
-      "supplier": {
-        "name": "ماییلدا",
-        "url": "https://www.digikala.com/seller/9NT2X/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -3,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -165133,7 +165139,7 @@
       "brand": "اچ اند ام",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 3900000,
       "list_price": 10061000,
       "discount_percent": 61,
@@ -165170,7 +165176,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 2490000,
       "list_price": 4000000,
       "discount_percent": 38,
@@ -165278,7 +165284,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 780000,
       "list_price": null,
       "discount_percent": 0,
@@ -165314,7 +165320,7 @@
       "brand": "اسپلش",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 3290000,
       "list_price": null,
       "discount_percent": 0,
@@ -165350,7 +165356,7 @@
       "brand": "ناربن",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 836000,
       "list_price": 2142900,
       "discount_percent": 61,
@@ -165674,7 +165680,7 @@
       "brand": "لیورجی",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 3800000,
       "list_price": 5500000,
       "discount_percent": 31,
@@ -165711,7 +165717,7 @@
       "brand": "السانا",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 3818000,
       "list_price": null,
       "discount_percent": 0,
@@ -166033,7 +166039,7 @@
       "brand": "تی ست",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 8796000,
       "list_price": 21990000,
       "discount_percent": 60,
@@ -166069,7 +166075,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 5704000,
       "list_price": 6200000,
       "discount_percent": 8,
@@ -166099,6 +166105,42 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "22457032",
+      "title": "ست لباس راحتی زنانه مدل SB-SS-4108",
+      "url": "https://www.digikala.com/product/dkp-22457032/ست-لباس-راحتی-زنانه-مدل-sb-ss-4108",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b8db11f39e893eb97bc11285e9a525cf40426555_1786182785.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "fashion-women",
+      "category_label": "مد و پوشاک زنانه",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 9300000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "کالا سنتر",
+      "rank": 11,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "مد و پوشاک زنانه"
+      },
+      "supplier": {
+        "name": "کالا سنتر",
+        "url": "https://www.digikala.com/seller/DZ5NE/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "21678543",
       "title": "ست 3 تکه لباس رسمی زنانه السانا مدل پندار کد 1748",
       "url": "https://www.digikala.com/product/dkp-21678543/ست-3-تکه-لباس-رسمی-زنانه-السانا-مدل-پندار-کد-1748",
@@ -166106,14 +166148,14 @@
       "brand": "السانا",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 9178000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 5,
       "rating_count": 2,
       "seller": " السانا مانتو ولیعصر",
-      "rank": 11,
+      "rank": 12,
       "available": true,
       "badges": [
         "ارسال سریع دیجی‌کالا",
@@ -166128,7 +166170,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 3,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -166176,7 +166218,7 @@
       "brand": "سارزی",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 6999000,
       "list_price": 7700000,
       "discount_percent": 9,
@@ -166206,43 +166248,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "22457032",
-      "title": "ست لباس راحتی زنانه مدل SB-SS-4108",
-      "url": "https://www.digikala.com/product/dkp-22457032/ست-لباس-راحتی-زنانه-مدل-sb-ss-4108",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b8db11f39e893eb97bc11285e9a525cf40426555_1786182785.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "fashion-women",
-      "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 9300000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "کالا سنتر",
-      "rank": 12,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر",
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "مد و پوشاک زنانه"
-      },
-      "supplier": {
-        "name": "کالا سنتر",
-        "url": "https://www.digikala.com/seller/DZ5NE/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 3,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "6132615",
       "title": "ست 3 تکه لباس ورزشی زنانه مدل 1401-63",
       "url": "https://www.digikala.com/product/dkp-6132615/ست-3-تکه-لباس-ورزشی-زنانه-مدل-1401-63",
@@ -166250,14 +166255,14 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 4287990,
       "list_price": 6400000,
       "discount_percent": 33,
       "rating": 4.2,
       "rating_count": 178,
       "seller": "تام اسپرت",
-      "rank": 12,
+      "rank": 13,
       "available": true,
       "badges": [
         "فروش ویژه",
@@ -166273,7 +166278,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 3,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -166287,12 +166292,12 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 5700000,
       "list_price": 6000000,
       "discount_percent": 5,
       "rating": 4.3,
-      "rating_count": 241,
+      "rating_count": 242,
       "seller": "تولیدی کارتال",
       "rank": 13,
       "available": true,
@@ -166604,42 +166609,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "20812668",
-      "title": "ست 3 تکه لباس رسمی زنانه مدل 0040",
-      "url": "https://www.digikala.com/product/dkp-20812668/ست-3-تکه-لباس-رسمی-زنانه-مدل-0040",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/2da65460cacab95886df4f98f9cc0807e419dbbf_1762111479.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "fashion-women",
-      "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 3780000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3,
-      "rating_count": 6,
-      "seller": "شاپ شادیا",
-      "rank": 13,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 2 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "مد و پوشاک زنانه"
-      },
-      "supplier": {
-        "name": "شاپ شادیا",
-        "url": "https://www.digikala.com/seller/CXKES/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 3,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "14789502",
       "title": "ست تاپ و شلوارک راحتی زنانه ناتوسا مدل M1",
       "url": "https://www.digikala.com/product/dkp-14789502/ست-تاپ-و-شلوارک-راحتی-زنانه-ناتوسا-مدل-m1",
@@ -166647,7 +166616,7 @@
       "brand": "ناتوسا",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1200000,
       "list_price": null,
       "discount_percent": 0,
@@ -166669,7 +166638,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -166859,7 +166828,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 4275000,
       "list_price": 4500000,
       "discount_percent": 5,
@@ -166929,7 +166898,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 37100000,
       "list_price": null,
       "discount_percent": 0,
@@ -166959,35 +166928,36 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "3292196",
-      "title": "لباس خواب زنانه کد T-901-10",
-      "url": "https://www.digikala.com/product/dkp-3292196/لباس-خواب-زنانه-کد-t-901-10",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/3469f062b178968b63646ccafd3f489f52fe54e8_1788941349.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "20812668",
+      "title": "ست 3 تکه لباس رسمی زنانه مدل 0040",
+      "url": "https://www.digikala.com/product/dkp-20812668/ست-3-تکه-لباس-رسمی-زنانه-مدل-0040",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/2da65460cacab95886df4f98f9cc0807e419dbbf_1762111479.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 450000,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 3780000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 4,
-      "rating_count": 1519,
-      "seller": "تولیدی اسپیناس",
+      "rating": 3,
+      "rating_count": 6,
+      "seller": "شاپ شادیا",
       "rank": 15,
       "available": true,
       "badges": [
-        "فروشنده معتبر"
+        "ارسال توسط فروشنده",
+        "تنها 2 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "مد و پوشاک زنانه"
       },
       "supplier": {
-        "name": "تولیدی اسپیناس",
-        "url": "https://www.digikala.com/seller/FA7ZW/"
+        "name": "شاپ شادیا",
+        "url": "https://www.digikala.com/seller/CXKES/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -9,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -167001,7 +166971,7 @@
       "brand": "السانا",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 8898000,
       "list_price": null,
       "discount_percent": 0,
@@ -167179,7 +167149,7 @@
       "brand": "السانا",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 11348000,
       "list_price": 13957000,
       "discount_percent": 19,
@@ -167376,6 +167346,41 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "3292196",
+      "title": "لباس خواب زنانه کد T-901-10",
+      "url": "https://www.digikala.com/product/dkp-3292196/لباس-خواب-زنانه-کد-t-901-10",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/3469f062b178968b63646ccafd3f489f52fe54e8_1788941349.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "fashion-women",
+      "category_label": "مد و پوشاک زنانه",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 450000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4,
+      "rating_count": 1521,
+      "seller": "تولیدی اسپیناس",
+      "rank": 16,
+      "available": true,
+      "badges": [
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "مد و پوشاک زنانه"
+      },
+      "supplier": {
+        "name": "تولیدی اسپیناس",
+        "url": "https://www.digikala.com/seller/FA7ZW/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -167600,7 +167605,7 @@
       "brand": "السانا",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 4337000,
       "list_price": null,
       "discount_percent": 0,
@@ -167704,10 +167709,10 @@
       "title": "هودی مردانه مدل 01",
       "url": "https://www.digikala.com/product/dkp-2196871/هودی-مردانه-مدل-01",
       "image": "https://dkstatics-public.digikala.com/digikala-products/a18c869cc0bd9c002829c0aa73cab2eb7dcb2813_1795238577.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 590000,
       "list_price": 1000000,
       "discount_percent": 41,
@@ -167723,7 +167728,10 @@
       "raw_ref": {
         "query": "لباس"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "صحبا",
+        "url": "https://www.digikala.com/seller/CV2H5/"
+      },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
@@ -167740,14 +167748,14 @@
       "brand": "السانا",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 7998000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.6,
       "rating_count": 8,
       "seller": " السانا مانتو ولیعصر",
-      "rank": 16,
+      "rank": 17,
       "available": true,
       "badges": [
         "ارسال سریع دیجی‌کالا",
@@ -167763,7 +167771,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 2,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -168159,7 +168167,7 @@
       "brand": "السانا",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 4928000,
       "list_price": 5228000,
       "discount_percent": 6,
@@ -168234,7 +168242,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 590000,
       "list_price": 2200000,
       "discount_percent": 73,
@@ -168307,14 +168315,14 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 2850000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4,
       "rating_count": 3,
       "seller": "شاپ شادیا",
-      "rank": 17,
+      "rank": 18,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده"
@@ -168325,42 +168333,6 @@
       "supplier": {
         "name": "شاپ شادیا",
         "url": "https://www.digikala.com/seller/CXKES/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "21431674",
-      "title": "ست تاپ و شلوار راحتی زنانه شیرین جامه مدل شیرین 011",
-      "url": "https://www.digikala.com/product/dkp-21431674/ست-تاپ-و-شلوار-راحتی-زنانه-شیرین-جامه-مدل-شیرین-011",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/eb832cb328c42b2cf65a574aad5b64f199aebb3d_1770717155.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "شیرین جامه",
-      "category_key": "fashion-women",
-      "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 1858860,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.6,
-      "rating_count": 108,
-      "seller": "کالکشن شیرین",
-      "rank": 18,
-      "available": true,
-      "badges": [
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا"
-      ],
-      "raw_ref": {
-        "query": "مد و پوشاک زنانه"
-      },
-      "supplier": {
-        "name": "کالکشن شیرین",
-        "url": "https://www.digikala.com/seller/DRPNJ/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -168378,7 +168350,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 2700000,
       "list_price": null,
       "discount_percent": 0,
@@ -168866,7 +168838,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 11700000,
       "list_price": 18000000,
       "discount_percent": 35,
@@ -168938,7 +168910,7 @@
       "brand": "شیرین جامه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-18T22:59:55.985Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 2800000,
       "list_price": null,
       "discount_percent": 0,
@@ -168960,7 +168932,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -3,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -169643,7 +169615,7 @@
       "brand": "اسمارا",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 5700000,
       "list_price": null,
       "discount_percent": 0,
@@ -169712,7 +169684,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1580000,
       "list_price": null,
       "discount_percent": 0,
@@ -169734,6 +169706,42 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "21431674",
+      "title": "ست تاپ و شلوار راحتی زنانه شیرین جامه مدل شیرین 011",
+      "url": "https://www.digikala.com/product/dkp-21431674/ست-تاپ-و-شلوار-راحتی-زنانه-شیرین-جامه-مدل-شیرین-011",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/eb832cb328c42b2cf65a574aad5b64f199aebb3d_1770717155.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "شیرین جامه",
+      "category_key": "fashion-women",
+      "category_label": "مد و پوشاک زنانه",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 1858860,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.6,
+      "rating_count": 108,
+      "seller": "کالکشن شیرین",
+      "rank": 20,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا"
+      ],
+      "raw_ref": {
+        "query": "مد و پوشاک زنانه"
+      },
+      "supplier": {
+        "name": "کالکشن شیرین",
+        "url": "https://www.digikala.com/seller/DRPNJ/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -170265,7 +170273,7 @@
       "brand": "متفرقه",
       "category_key": "fashion-women",
       "category_label": "مد و پوشاک زنانه",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 2563200,
       "list_price": 3560000,
       "discount_percent": 28,
@@ -188385,7 +188393,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 190000,
       "list_price": null,
       "discount_percent": 0,
@@ -188420,7 +188428,7 @@
       "brand": "دومان",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 175000,
       "list_price": null,
       "discount_percent": 0,
@@ -188442,7 +188450,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -188456,7 +188464,7 @@
       "brand": "لیمون",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1785000,
       "list_price": 2100000,
       "discount_percent": 15,
@@ -188479,7 +188487,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -188529,7 +188537,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 170000,
       "list_price": null,
       "discount_percent": 0,
@@ -188564,7 +188572,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 288000,
       "list_price": 320000,
       "discount_percent": 10,
@@ -188587,7 +188595,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -188634,7 +188642,7 @@
       "brand": "مهسان",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 910000,
       "list_price": null,
       "discount_percent": 0,
@@ -188655,7 +188663,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -188669,7 +188677,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 800000,
       "list_price": null,
       "discount_percent": 0,
@@ -188691,7 +188699,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -188705,7 +188713,7 @@
       "brand": "استونیش",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 406030,
       "list_price": 427400,
       "discount_percent": 5,
@@ -188729,7 +188737,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -188812,7 +188820,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 199900,
       "list_price": null,
       "discount_percent": 0,
@@ -188833,7 +188841,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -188847,7 +188855,7 @@
       "brand": "مهسان",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 925000,
       "list_price": null,
       "discount_percent": 0,
@@ -188882,7 +188890,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 500000,
       "list_price": null,
       "discount_percent": 0,
@@ -188905,7 +188913,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -188990,7 +188998,7 @@
       "brand": "دومان",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 120000,
       "list_price": null,
       "discount_percent": 0,
@@ -189026,7 +189034,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 218000,
       "list_price": null,
       "discount_percent": 0,
@@ -189048,7 +189056,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -189062,7 +189070,7 @@
       "brand": "تاپکو",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1080000,
       "list_price": 1200000,
       "discount_percent": 10,
@@ -189237,7 +189245,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 170000,
       "list_price": null,
       "discount_percent": 0,
@@ -189257,8 +189265,8 @@
         "url": "https://www.digikala.com/seller/GJ7ZR/"
       },
       "signals": {
-        "price_change_pct": -2.86,
-        "rank_change": -1,
+        "price_change_pct": 0,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -189345,7 +189353,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 151500,
       "list_price": null,
       "discount_percent": 0,
@@ -189355,6 +189363,8 @@
       "rank": 8,
       "available": true,
       "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
         "فروشنده معتبر"
       ],
       "raw_ref": {
@@ -189366,7 +189376,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -189380,7 +189390,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 165000,
       "list_price": null,
       "discount_percent": 0,
@@ -189403,7 +189413,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -189528,12 +189538,12 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 45000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.1,
-      "rating_count": 3112,
+      "rating_count": 3113,
       "seller": "جادو کالا",
       "rank": 9,
       "available": true,
@@ -189551,7 +189561,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -189565,7 +189575,7 @@
       "brand": "لیمون",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 2206970,
       "list_price": 2431760,
       "discount_percent": 9,
@@ -189587,8 +189597,8 @@
         "url": "https://www.digikala.com/seller/5A52N/"
       },
       "signals": {
-        "price_change_pct": -0.84,
-        "rank_change": -2,
+        "price_change_pct": 0,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -189602,7 +189612,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 99000,
       "list_price": null,
       "discount_percent": 0,
@@ -189625,7 +189635,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -189711,7 +189721,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 599000,
       "list_price": null,
       "discount_percent": 0,
@@ -189734,7 +189744,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -189748,7 +189758,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 428000,
       "list_price": null,
       "discount_percent": 0,
@@ -189889,7 +189899,7 @@
       "brand": "مهسان",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 740000,
       "list_price": null,
       "discount_percent": 0,
@@ -189911,7 +189921,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -189925,7 +189935,7 @@
       "brand": "لیمون",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1700000,
       "list_price": null,
       "discount_percent": 0,
@@ -190027,7 +190037,7 @@
       "brand": "مهسان",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 364740,
       "list_price": null,
       "discount_percent": 0,
@@ -190047,7 +190057,7 @@
         "url": "https://www.digikala.com/seller/FVRRN/"
       },
       "signals": {
-        "price_change_pct": 0.73,
+        "price_change_pct": 0,
         "rank_change": 0,
         "is_new": false
       }
@@ -190062,7 +190072,7 @@
       "brand": "لیمون",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 625380,
       "list_price": null,
       "discount_percent": 0,
@@ -190086,7 +190096,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -190100,7 +190110,7 @@
       "brand": "زیبا سازان",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 197440,
       "list_price": null,
       "discount_percent": 0,
@@ -190124,7 +190134,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -2,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -190273,43 +190283,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "265267",
-      "title": "یدک جارو مهسان کد 20014",
-      "url": "https://www.digikala.com/product/dkp-265267/یدک-جارو-مهسان-کد-20014",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e5bfb91b7c8facfd3a4589b2bbc76a08f00d10e9_1782129942.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "مهسان",
-      "category_key": "cleaning",
-      "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 305740,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.9,
-      "rating_count": 812,
-      "seller": "استارنت",
-      "rank": 13,
-      "available": true,
-      "badges": [
-        "انبار دیجی‌کالا",
-        "فروشنده معتبر",
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "جارو"
-      },
-      "supplier": {
-        "name": "سرزمین ابزار پارس",
-        "url": "https://www.digikala.com/seller/G7D36/"
-      },
-      "signals": {
-        "price_change_pct": -0.08,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "21031364",
       "title": "جارو و خاک انداز لیمون مدل دستی کد HS1102",
       "url": "https://www.digikala.com/product/dkp-21031364/جارو-و-خاک-انداز-لیمون-مدل-دستی-کد-hs1102",
@@ -190317,7 +190290,7 @@
       "brand": "لیمون",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 1037740,
       "list_price": null,
       "discount_percent": 0,
@@ -190339,7 +190312,80 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 2,
+        "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "15591577",
+      "title": "جارو دستی مدل نپتون کد 122003",
+      "url": "https://www.digikala.com/product/dkp-15591577/جارو-دستی-مدل-نپتون-کد-122003",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/68eb8c00f1f1c8ab2281191b2d7441a028c2af24_1782129553.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "cleaning",
+      "category_label": "نظافت و شست‌وشو",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 330000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.1,
+      "rating_count": 411,
+      "seller": "خانه ابزارتک",
+      "rank": 13,
+      "available": true,
+      "badges": [
+        "فروشنده معتبر",
+        "تنها 1 عدد در انبار باقی مانده",
+        "بهترین قیمت در ۳۰ روز گذشته"
+      ],
+      "raw_ref": {
+        "query": "جارو"
+      },
+      "supplier": {
+        "name": "میلان هوم",
+        "url": "https://www.digikala.com/seller/DKYEW/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "265267",
+      "title": "یدک جارو مهسان کد 20014",
+      "url": "https://www.digikala.com/product/dkp-265267/یدک-جارو-مهسان-کد-20014",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e5bfb91b7c8facfd3a4589b2bbc76a08f00d10e9_1782129942.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "مهسان",
+      "category_key": "cleaning",
+      "category_label": "نظافت و شست‌وشو",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 306000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.9,
+      "rating_count": 812,
+      "seller": "سرزمین ابزار پارس",
+      "rank": 14,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "جارو"
+      },
+      "supplier": {
+        "name": "سرزمین ابزار پارس",
+        "url": "https://www.digikala.com/seller/G7D36/"
+      },
+      "signals": {
+        "price_change_pct": 0.09,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -190353,7 +190399,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 612000,
       "list_price": null,
       "discount_percent": 0,
@@ -190373,43 +190419,6 @@
       "supplier": {
         "name": "استور شاپ",
         "url": "https://www.digikala.com/seller/CAFR6/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "15591577",
-      "title": "جارو دستی مدل نپتون کد 122003",
-      "url": "https://www.digikala.com/product/dkp-15591577/جارو-دستی-مدل-نپتون-کد-122003",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/68eb8c00f1f1c8ab2281191b2d7441a028c2af24_1782129553.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "cleaning",
-      "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 330000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.1,
-      "rating_count": 411,
-      "seller": "خانه ابزارتک",
-      "rank": 14,
-      "available": true,
-      "badges": [
-        "فروشنده معتبر",
-        "تنها 1 عدد در انبار باقی مانده",
-        "بهترین قیمت در ۳۰ روز گذشته"
-      ],
-      "raw_ref": {
-        "query": "جارو"
-      },
-      "supplier": {
-        "name": "میلان هوم",
-        "url": "https://www.digikala.com/seller/DKYEW/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -190672,37 +190681,36 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "7023924",
-      "title": "مایع شیشه شوی تیزرو صنعت مدل Echohome40 حجم 4 لیتر",
-      "url": "https://www.digikala.com/product/dkp-7023924/مایع-شیشه-شوی-تیزرو-صنعت-مدل-echohome40-حجم-4-لیتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/04cc3c2f8411bc2bf64441cedd46ae0d3d5005ef_1652287302.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "تیزرو صنعت",
+      "source_id": "59380",
+      "title": "جارو کارواشی بدون دسته مهسان مدل 20112",
+      "url": "https://www.digikala.com/product/dkp-59380/جارو-کارواشی-بدون-دسته-مهسان-مدل-20112",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e8fd12b156dd95edffe1b650e6a304580fcf903d_1782129556.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "مهسان",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 360000,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 505000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 4.1,
-      "rating_count": 930,
-      "seller": "تیزرو صنعت آذر",
+      "rating": 3.9,
+      "rating_count": 291,
+      "seller": "پلاسکو عدالت",
       "rank": 14,
       "available": true,
       "badges": [
         "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "فروشنده معتبر"
+        "ارسال توسط فروشنده"
       ],
       "raw_ref": {
-        "query": "نظافت و شست‌وشو"
+        "query": "جارو شوینده"
       },
       "supplier": {
-        "name": "تیزرو صنعت آذر",
-        "url": "https://www.digikala.com/seller/CE3WN/"
+        "name": "سرزمین ابزار پارس",
+        "url": "https://www.digikala.com/seller/G7D36/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": 1,
         "is_new": false
       }
     },
@@ -190716,14 +190724,14 @@
       "brand": "لیمون",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 190540,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.5,
       "rating_count": 88,
       "seller": "الماسه پارس",
-      "rank": 14,
+      "rank": 15,
       "available": true,
       "badges": [],
       "raw_ref": {
@@ -190735,7 +190743,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -190749,7 +190757,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 545000,
       "list_price": null,
       "discount_percent": 0,
@@ -190964,7 +190972,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 347750,
       "list_price": null,
       "discount_percent": 0,
@@ -190986,79 +190994,44 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "59380",
-      "title": "جارو کارواشی بدون دسته مهسان مدل 20112",
-      "url": "https://www.digikala.com/product/dkp-59380/جارو-کارواشی-بدون-دسته-مهسان-مدل-20112",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e8fd12b156dd95edffe1b650e6a304580fcf903d_1782129556.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "مهسان",
+      "source_id": "7023924",
+      "title": "مایع شیشه شوی تیزرو صنعت مدل Echohome40 حجم 4 لیتر",
+      "url": "https://www.digikala.com/product/dkp-7023924/مایع-شیشه-شوی-تیزرو-صنعت-مدل-echohome40-حجم-4-لیتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/04cc3c2f8411bc2bf64441cedd46ae0d3d5005ef_1652287302.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "تیزرو صنعت",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 505000,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 360000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.9,
-      "rating_count": 291,
-      "seller": "پلاسکو عدالت",
-      "rank": 15,
-      "available": true,
-      "badges": [
-        "ارسال سریع دیجی‌کالا",
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "جارو شوینده"
-      },
-      "supplier": {
-        "name": "سرزمین ابزار پارس",
-        "url": "https://www.digikala.com/seller/G7D36/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "6524605",
-      "title": "برس شستشو مهسان مدل تن شوی",
-      "url": "https://www.digikala.com/product/dkp-6524605/برس-شستشو-مهسان-مدل-تن-شوی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/925cb349ea055253346fcc092904487c44634810_1632343302.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "مهسان",
-      "category_key": "cleaning",
-      "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 462210,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.9,
-      "rating_count": 106,
-      "seller": "ونیز هوم",
+      "rating": 4.1,
+      "rating_count": 932,
+      "seller": "تیزرو صنعت آذر",
       "rank": 16,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 1 عدد در انبار باقی مانده"
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "نظافت و شست‌وشو"
       },
       "supplier": {
-        "name": "ونیز هوم",
-        "url": "https://www.digikala.com/seller/J6Z3S/"
+        "name": "تیزرو صنعت آذر",
+        "url": "https://www.digikala.com/seller/CE3WN/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -191177,7 +191150,7 @@
       "brand": "لیمون",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 2112380,
       "list_price": null,
       "discount_percent": 0,
@@ -191207,42 +191180,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "21824299",
-      "title": "ست جارو و خاک انداز کارین مدل مینی",
-      "url": "https://www.digikala.com/product/dkp-21824299/ست-جارو-و-خاک-انداز-کارین-مدل-مینی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/8b29cfcf44c9279452b26ad79a6860d4a72ac6fb_1788772255.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "cleaning",
-      "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 419000,
-      "list_price": 500000,
-      "discount_percent": 16,
-      "rating": 3.7,
-      "rating_count": 37,
-      "seller": "لوازم آرکان",
-      "rank": 16,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "بهترین قیمت در ۳۰ روز گذشته"
-      ],
-      "raw_ref": {
-        "query": "جارو"
-      },
-      "supplier": {
-        "name": "پلاست برتر جلیل",
-        "url": "https://www.digikala.com/seller/HXMJ2/"
-      },
-      "signals": {
-        "price_change_pct": -15.86,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "262884",
       "title": "ست جارو و خاک انداز مهسان مدل Delta",
       "url": "https://www.digikala.com/product/dkp-262884/ست-جارو-و-خاک-انداز-مهسان-مدل-delta",
@@ -191250,14 +191187,14 @@
       "brand": "مهسان",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 910000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 3.8,
       "rating_count": 139,
       "seller": "هادی پلاسکو",
-      "rank": 17,
+      "rank": 16,
       "available": true,
       "badges": [
         "فروشنده معتبر",
@@ -191272,7 +191209,79 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "6524605",
+      "title": "برس شستشو مهسان مدل تن شوی",
+      "url": "https://www.digikala.com/product/dkp-6524605/برس-شستشو-مهسان-مدل-تن-شوی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/925cb349ea055253346fcc092904487c44634810_1632343302.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "مهسان",
+      "category_key": "cleaning",
+      "category_label": "نظافت و شست‌وشو",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 462210,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.9,
+      "rating_count": 106,
+      "seller": "ونیز هوم",
+      "rank": 17,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "نظافت و شست‌وشو"
+      },
+      "supplier": {
+        "name": "ونیز هوم",
+        "url": "https://www.digikala.com/seller/J6Z3S/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "21824299",
+      "title": "ست جارو و خاک انداز کارین مدل مینی",
+      "url": "https://www.digikala.com/product/dkp-21824299/ست-جارو-و-خاک-انداز-کارین-مدل-مینی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/8b29cfcf44c9279452b26ad79a6860d4a72ac6fb_1788772255.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "cleaning",
+      "category_label": "نظافت و شست‌وشو",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 419000,
+      "list_price": 500000,
+      "discount_percent": 16,
+      "rating": 3.7,
+      "rating_count": 37,
+      "seller": "لوازم آرکان",
+      "rank": 17,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "بهترین قیمت در ۳۰ روز گذشته"
+      ],
+      "raw_ref": {
+        "query": "جارو"
+      },
+      "supplier": {
+        "name": "پلاست برتر جلیل",
+        "url": "https://www.digikala.com/seller/HXMJ2/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -191387,43 +191396,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "14243972",
-      "title": "کیت نظافت خودرو نورامکس کد CWP026 حجم 750 میلی لیتر بسته 13 عددی",
-      "url": "https://www.digikala.com/product/dkp-14243972/کیت-نظافت-خودرو-نورامکس-کد-cwp026-حجم-750-میلی-لیتر-بسته-13-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/d8643f6a53acf53def6fd817f2a202f597f79784_1707714705.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "نورامکس",
-      "category_key": "cleaning",
-      "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 4600000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.4,
-      "rating_count": 148,
-      "seller": "نورامکس",
-      "rank": 17,
-      "available": true,
-      "badges": [
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "نظافت و شست‌وشو"
-      },
-      "supplier": {
-        "name": "نورامکس",
-        "url": "https://www.digikala.com/seller/FPERN/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "1882943",
       "title": "برس جارو دستی کد F3 بسته 2 عددی",
       "url": "https://www.digikala.com/product/dkp-1882943/برس-جارو-دستی-کد-f3-بسته-2-عددی",
@@ -191431,7 +191403,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 56000,
       "list_price": null,
       "discount_percent": 0,
@@ -191452,43 +191424,44 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 3,
+        "rank_change": 0,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "14419050",
-      "title": "فرچه شستشو کد 841",
-      "url": "https://www.digikala.com/product/dkp-14419050/فرچه-شستشو-مدل-کد-841",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/eea069ebf1ef73555906afdad29cd3cc0d9a4b11_1786453813.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "14243972",
+      "title": "کیت نظافت خودرو نورامکس کد CWP026 حجم 750 میلی لیتر بسته 13 عددی",
+      "url": "https://www.digikala.com/product/dkp-14243972/کیت-نظافت-خودرو-نورامکس-کد-cwp026-حجم-750-میلی-لیتر-بسته-13-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d8643f6a53acf53def6fd817f2a202f597f79784_1707714705.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "نورامکس",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 190000,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 4600000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.7,
-      "rating_count": 135,
-      "seller": "بازرگانی برادران امیر",
+      "rating": 4.4,
+      "rating_count": 148,
+      "seller": "نورامکس",
       "rank": 18,
       "available": true,
       "badges": [
-        "فروشنده معتبر",
-        "بهترین قیمت در ۳۰ روز گذشته"
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "نظافت و شست‌وشو"
       },
       "supplier": {
-        "name": "بازرگانی برادران امیر",
-        "url": "https://www.digikala.com/seller/F7RRV/"
+        "name": "نورامکس",
+        "url": "https://www.digikala.com/seller/FPERN/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -191668,42 +191641,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "4965597",
-      "title": "ست جارو خاک انداز لیمون مدل دسته بلند کد IL1240",
-      "url": "https://www.digikala.com/product/dkp-4965597/ست-جارو-خاک-انداز-لیمون-مدل-دسته-بلند-کد-il1240",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/3e9665fbc93c46b725b59b6159fde927bd130928_1782129742.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "لیمون",
-      "category_key": "cleaning",
-      "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 1732200,
-      "list_price": 1971500,
-      "discount_percent": 12,
-      "rating": 4.4,
-      "rating_count": 139,
-      "seller": "دیجی‌کالا",
-      "rank": 18,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "انبار دیجی‌کالا"
-      ],
-      "raw_ref": {
-        "query": "جارو"
-      },
-      "supplier": {
-        "name": "پخش کلاسیک",
-        "url": "https://www.digikala.com/seller/AWSGZ/"
-      },
-      "signals": {
-        "price_change_pct": 7.26,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "4261738",
       "title": "جارو دستی مدل نظیف به همراه سری یدک",
       "url": "https://www.digikala.com/product/dkp-4261738/جارو-مدل-نپتون-به-همراه-2-عدد-برس-یدک",
@@ -191711,7 +191648,7 @@
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 159200,
       "list_price": 199000,
       "discount_percent": 20,
@@ -191734,79 +191671,114 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 2,
+        "rank_change": 0,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "870636",
-      "title": "جارو دستی تک محور ارج مدل 204",
-      "url": "https://www.digikala.com/product/dkp-870636/جارو-دستی-تک-محور-ارج-مدل-204",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/867585e270613b691d3a86967e78d498665a16b5_1782129418.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "ارج پلاستیک",
+      "source_id": "7502610",
+      "title": "ست جارو و خاک انداز مهسان مدل کلاسیک",
+      "url": "https://www.digikala.com/product/dkp-7502610/ست-جارو-و-خاک-انداز-مهسان-مدل-کلاسیک",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6a6c56788de88b7189ac4045611475f95b4f7317_1782129558.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "مهسان",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T08:25:22.287Z",
-      "price": 104660,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 920000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 4,
-      "rating_count": 636,
-      "seller": "فروشگاه ایرسا",
-      "rank": 19,
+      "rating": 3.8,
+      "rating_count": 96,
+      "seller": "سید صابر",
+      "rank": 18,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده"
       ],
       "raw_ref": {
-        "query": "جارو شوینده"
+        "query": "جارو"
       },
       "supplier": {
-        "name": "فروشگاه ایرسا",
-        "url": "https://www.digikala.com/seller/5A7HA/"
+        "name": "عمارت ملورا",
+        "url": "https://www.digikala.com/seller/H5UHZ/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -3,
+        "rank_change": 1,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "21137163",
-      "title": "فرچه شستشو مدل L40",
-      "url": "https://www.digikala.com/product/dkp-21137163/فرچه-شستشو-مدل-l40",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/7414daa876193dfbce55353cdb5a15c731811c79_1786453816.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "14419050",
+      "title": "فرچه شستشو کد 841",
+      "url": "https://www.digikala.com/product/dkp-14419050/فرچه-شستشو-مدل-کد-841",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/eea069ebf1ef73555906afdad29cd3cc0d9a4b11_1786453813.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 169000,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 190000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 4,
-      "rating_count": 59,
-      "seller": "بازرگانی حانیه",
+      "rating": 3.7,
+      "rating_count": 135,
+      "seller": "بازرگانی برادران امیر",
       "rank": 19,
       "available": true,
       "badges": [
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "فروشنده معتبر"
+        "فروشنده معتبر",
+        "بهترین قیمت در ۳۰ روز گذشته"
       ],
       "raw_ref": {
         "query": "نظافت و شست‌وشو"
       },
       "supplier": {
-        "name": "بازرگانی حانیه",
-        "url": "https://www.digikala.com/seller/CX9JZ/"
+        "name": "بازرگانی برادران امیر",
+        "url": "https://www.digikala.com/seller/F7RRV/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "4965597",
+      "title": "ست جارو خاک انداز لیمون مدل دسته بلند کد IL1240",
+      "url": "https://www.digikala.com/product/dkp-4965597/ست-جارو-خاک-انداز-لیمون-مدل-دسته-بلند-کد-il1240",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/3e9665fbc93c46b725b59b6159fde927bd130928_1782129742.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "لیمون",
+      "category_key": "cleaning",
+      "category_label": "نظافت و شست‌وشو",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 1732200,
+      "list_price": 1971500,
+      "discount_percent": 12,
+      "rating": 4.4,
+      "rating_count": 139,
+      "seller": "دیجی‌کالا",
+      "rank": 19,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "انبار دیجی‌کالا"
+      ],
+      "raw_ref": {
+        "query": "جارو"
+      },
+      "supplier": {
+        "name": "پخش کلاسیک",
+        "url": "https://www.digikala.com/seller/AWSGZ/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -192128,35 +192100,73 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "7502610",
-      "title": "ست جارو و خاک انداز مهسان مدل کلاسیک",
-      "url": "https://www.digikala.com/product/dkp-7502610/ست-جارو-و-خاک-انداز-مهسان-مدل-کلاسیک",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6a6c56788de88b7189ac4045611475f95b4f7317_1782129558.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "مهسان",
+      "source_id": "870636",
+      "title": "جارو دستی تک محور ارج مدل 204",
+      "url": "https://www.digikala.com/product/dkp-870636/جارو-دستی-تک-محور-ارج-مدل-204",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/867585e270613b691d3a86967e78d498665a16b5_1782129418.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "ارج پلاستیک",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
-      "price": 920000,
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 104660,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.8,
-      "rating_count": 96,
-      "seller": "سید صابر",
-      "rank": 19,
+      "rating": 4,
+      "rating_count": 636,
+      "seller": "فروشگاه ایرسا",
+      "rank": 20,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده"
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
       ],
       "raw_ref": {
-        "query": "جارو"
+        "query": "جارو شوینده"
       },
       "supplier": {
-        "name": "عمارت ملورا",
-        "url": "https://www.digikala.com/seller/H5UHZ/"
+        "name": "فروشگاه ایرسا",
+        "url": "https://www.digikala.com/seller/5A7HA/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "21137163",
+      "title": "فرچه شستشو مدل L40",
+      "url": "https://www.digikala.com/product/dkp-21137163/فرچه-شستشو-مدل-l40",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/7414daa876193dfbce55353cdb5a15c731811c79_1786453816.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "cleaning",
+      "category_label": "نظافت و شست‌وشو",
+      "observed_at": "2026-12-19T18:42:13.117Z",
+      "price": 169000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4,
+      "rating_count": 59,
+      "seller": "بازرگانی حانیه",
+      "rank": 20,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "نظافت و شست‌وشو"
+      },
+      "supplier": {
+        "name": "بازرگانی حانیه",
+        "url": "https://www.digikala.com/seller/CX9JZ/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -192170,7 +192180,7 @@
       "brand": "ارج پلاستیک",
       "category_key": "cleaning",
       "category_label": "نظافت و شست‌وشو",
-      "observed_at": "2026-12-19T18:16:33.681Z",
+      "observed_at": "2026-12-19T18:42:13.117Z",
       "price": 429000,
       "list_price": null,
       "discount_percent": 0,
