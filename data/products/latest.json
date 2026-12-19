@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T14:01:26.847Z",
+  "generated_at": "2026-12-19T14:30:06.961Z",
   "count": 6026,
   "collection": {
     "mode": "rotating",
@@ -1476,42 +1476,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "10843251",
-      "title": "مجموعه 4 عددی ابزار مدل STKH 01",
-      "url": "https://www.digikala.com/product/dkp-10843251/مجموعه-4-عددی-ابزار-مدل-stkh-01",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/7f7c9801b43b3414f0a6bec070ae5b050cf2a23c_1678568412.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "tools",
-      "category_label": "ابزار و تجهیزات",
-      "observed_at": "2026-12-17T09:37:19.483Z",
-      "price": 239000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.6,
-      "rating_count": 11,
-      "seller": "آنامهرفر",
-      "rank": 15,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "ابزار و تجهیزات"
-      },
-      "supplier": {
-        "name": "آنامهرفر",
-        "url": "https://www.digikala.com/seller/DWUHE/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -5,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "21981595",
       "title": "مجموعه 28 عددی ابزار دستی مدل M28",
       "url": "https://www.digikala.com/product/dkp-21981595/مجموعه-28-عددی-ابزار-دستی-مدل-m28",
@@ -2872,10 +2836,10 @@
       "title": "کالسکه اسباب بازی کودک مدل GHASHANGE کد 1318",
       "url": "https://www.digikala.com/product/dkp-657259/کالسکه-اسباب-بازی-کودک-مدل-ghashange-کد-1318",
       "image": "https://dkstatics-public.digikala.com/digikala-products/2852254.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 599000,
       "list_price": null,
       "discount_percent": 0,
@@ -2890,7 +2854,10 @@
       "raw_ref": {
         "query": "اسباب"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "گلچینه",
+        "url": "https://www.digikala.com/seller/AXP34/"
+      },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
@@ -3005,7 +2972,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 450000,
       "list_price": null,
       "discount_percent": 0,
@@ -3014,7 +2981,9 @@
       "seller": "سایبک",
       "rank": 1,
       "available": true,
-      "badges": [],
+      "badges": [
+        "فروشنده معتبر"
+      ],
       "raw_ref": {
         "query": "اسباب‌بازی"
       },
@@ -3133,7 +3102,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 1360970,
       "list_price": null,
       "discount_percent": 0,
@@ -3170,7 +3139,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 271000,
       "list_price": null,
       "discount_percent": 0,
@@ -3277,7 +3246,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 1089070,
       "list_price": null,
       "discount_percent": 0,
@@ -3312,7 +3281,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 490870,
       "list_price": null,
       "discount_percent": 0,
@@ -3477,7 +3446,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 350000,
       "list_price": null,
       "discount_percent": 0,
@@ -3505,6 +3474,41 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "631385",
+      "title": "ست اشپزخانه اسباب بازی مدل سبد دار",
+      "url": "https://www.digikala.com/product/dkp-631385/ست-آشپزخانه-اسباب-بازی-مدل-سبد-دار",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/2702484.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "toys",
+      "category_label": "اسباب‌بازی",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 515830,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.2,
+      "rating_count": 1663,
+      "seller": "افی تویز",
+      "rank": 4,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "اسباب"
+      },
+      "supplier": {
+        "name": "اسباب بازی نیما",
+        "url": "https://www.digikala.com/seller/AHM55/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "12004169",
       "title": "اسباب بازی مدل مدل میوه برشی cutting funny کد z123",
       "url": "https://www.digikala.com/product/dkp-12004169/اسباب-بازی-مدل-مدل-میوه-برشی-cutting-funny-کد-z123",
@@ -3512,14 +3516,14 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 489000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.5,
       "rating_count": 4378,
       "seller": "پوشاک اروپایی",
-      "rank": 4,
+      "rank": 5,
       "available": true,
       "badges": [
         "ارسال سریع دیجی‌کالا",
@@ -3535,7 +3539,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -3618,7 +3622,7 @@
       "brand": "بیبی فور لایف",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 350000,
       "list_price": null,
       "discount_percent": 0,
@@ -3655,14 +3659,14 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 175000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4,
       "rating_count": 1875,
       "seller": "الدورادو شاپ برتر",
-      "rank": 5,
+      "rank": 6,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده"
@@ -3675,42 +3679,7 @@
         "url": "https://www.digikala.com/seller/HPS2F/"
       },
       "signals": {
-        "price_change_pct": 2.94,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "631385",
-      "title": "ست اشپزخانه اسباب بازی مدل سبد دار",
-      "url": "https://www.digikala.com/product/dkp-631385/ست-آشپزخانه-اسباب-بازی-مدل-سبد-دار",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/2702484.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "toys",
-      "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 515830,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.2,
-      "rating_count": 1663,
-      "seller": "افی تویز",
-      "rank": 6,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "اسباب"
-      },
-      "supplier": {
-        "name": "اسباب بازی نیما",
-        "url": "https://www.digikala.com/seller/AHM55/"
-      },
-      "signals": {
-        "price_change_pct": 0.62,
+        "price_change_pct": 0,
         "rank_change": -1,
         "is_new": false
       }
@@ -3794,7 +3763,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 4418350,
       "list_price": 4555000,
       "discount_percent": 3,
@@ -3971,7 +3940,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 784000,
       "list_price": 840000,
       "discount_percent": 7,
@@ -3992,8 +3961,8 @@
         "url": "https://www.digikala.com/seller/J3MCM/"
       },
       "signals": {
-        "price_change_pct": -2.24,
-        "rank_change": 1,
+        "price_change_pct": 0,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -4007,7 +3976,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 3749560,
       "list_price": null,
       "discount_percent": 0,
@@ -4027,8 +3996,8 @@
         "url": "https://www.digikala.com/seller/C2RST/"
       },
       "signals": {
-        "price_change_pct": 25.4,
-        "rank_change": -1,
+        "price_change_pct": 0,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -4042,7 +4011,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 310000,
       "list_price": null,
       "discount_percent": 0,
@@ -4078,7 +4047,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 675000,
       "list_price": null,
       "discount_percent": 0,
@@ -4101,7 +4070,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -4115,7 +4084,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 270000,
       "list_price": null,
       "discount_percent": 0,
@@ -4145,21 +4114,56 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "2837281",
+      "title": "اسباب بازی ابزار مدل ABA2020",
+      "url": "https://www.digikala.com/product/dkp-2837281/اسباب-بازی-ابزار-مدل-aba2020",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/121335847.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "toys",
+      "category_label": "اسباب‌بازی",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 162600,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4,
+      "rating_count": 5815,
+      "seller": "افی تویز",
+      "rank": 9,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "اسباب"
+      },
+      "supplier": {
+        "name": "افی تویز",
+        "url": "https://www.digikala.com/seller/HA2V6/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "1005162",
       "title": "توپ اسباب بازی بتا مدل Sport Ball مجموعه 4 عددی",
       "url": "https://www.digikala.com/product/dkp-1005162/توپ-اسباب-بازی-بتا-مدل-sport-ball-مجموعه-4-عددی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/4720231.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "بتا",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 149000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 3.9,
       "rating_count": 949,
       "seller": "اسپورتینو",
-      "rank": 9,
+      "rank": 10,
       "available": true,
       "badges": [
         "فروشنده معتبر"
@@ -4167,10 +4171,13 @@
       "raw_ref": {
         "query": "اسباب"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "اسپورتینو",
+        "url": "https://www.digikala.com/seller/FMRZ5/"
+      },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -4184,7 +4191,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 699000,
       "list_price": null,
       "discount_percent": 0,
@@ -4194,6 +4201,7 @@
       "rank": 10,
       "available": true,
       "badges": [
+        "انبار دیجی‌کالا",
         "تنها 2 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
@@ -4204,43 +4212,8 @@
         "url": "https://www.digikala.com/seller/AJHE5/"
       },
       "signals": {
-        "price_change_pct": 4.39,
+        "price_change_pct": 0,
         "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "2837281",
-      "title": "اسباب بازی ابزار مدل ABA2020",
-      "url": "https://www.digikala.com/product/dkp-2837281/اسباب-بازی-ابزار-مدل-aba2020",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/121335847.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "toys",
-      "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 162600,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4,
-      "rating_count": 5815,
-      "seller": "افی تویز",
-      "rank": 10,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "اسباب"
-      },
-      "supplier": {
-        "name": "افی تویز",
-        "url": "https://www.digikala.com/seller/HA2V6/"
-      },
-      "signals": {
-        "price_change_pct": -0.67,
-        "rank_change": 1,
         "is_new": false
       }
     },
@@ -4254,7 +4227,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 485000,
       "list_price": null,
       "discount_percent": 0,
@@ -4275,7 +4248,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -4,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -4462,7 +4435,7 @@
       "brand": "گلدن گان",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 149000,
       "list_price": null,
       "discount_percent": 0,
@@ -4567,7 +4540,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 6750000,
       "list_price": null,
       "discount_percent": 0,
@@ -4587,7 +4560,7 @@
         "url": "https://www.digikala.com/seller/G4GT5/"
       },
       "signals": {
-        "price_change_pct": 1.5,
+        "price_change_pct": 0,
         "rank_change": 0,
         "is_new": false
       }
@@ -4602,7 +4575,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 612750,
       "list_price": 645000,
       "discount_percent": 5,
@@ -4638,7 +4611,7 @@
       "brand": null,
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 320000,
       "list_price": null,
       "discount_percent": 0,
@@ -4656,7 +4629,7 @@
       },
       "supplier": {},
       "signals": {
-        "price_change_pct": 3.23,
+        "price_change_pct": 0,
         "rank_change": 0,
         "is_new": false
       }
@@ -4779,7 +4752,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 1850000,
       "list_price": null,
       "discount_percent": 0,
@@ -4802,39 +4775,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -9,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "440183",
-      "title": "چرخ خیاطی اسباب بازی مدل Beauty 2030",
-      "url": "https://www.digikala.com/product/dkp-440183/چرخ-خیاطی-اسباب-بازی-مدل-beauty-2030",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/2453411.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
-      "category_key": "toys",
-      "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-17T02:43:10.410Z",
-      "price": 990000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.7,
-      "rating_count": 449,
-      "seller": "اسباب بازی آقای کرگدن",
-      "rank": 14,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "اسباب"
-      },
-      "supplier": {},
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -2,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -4921,7 +4862,7 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 227000,
       "list_price": null,
       "discount_percent": 0,
@@ -4955,10 +4896,10 @@
       "title": "اسباب بازی سمید مدل چراغ قوه پروژکتوری",
       "url": "https://www.digikala.com/product/dkp-21498785/اسباب-بازی-سمید-مدل-چراغ-قوه-پروژکتوری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/60f2f21a4b1810f32ea558ff4d1a85877783066b_1771582234.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 699900,
       "list_price": 848000,
       "discount_percent": 17,
@@ -4976,10 +4917,13 @@
       "raw_ref": {
         "query": "اسباب"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "سمید تویز",
+        "url": "https://www.digikala.com/seller/FK3FE/"
+      },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 2,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -4993,7 +4937,7 @@
       "brand": null,
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 527000,
       "list_price": null,
       "discount_percent": 0,
@@ -5129,26 +5073,32 @@
       "title": "بازی سفیر عشق این یک هیجان تکرار نشدنی است مخصوص PC",
       "url": "https://www.digikala.com/product/dkp-4097627/بازی-سفیر-عشق-این-یک-هیجان-تکرار-نشدنی-است-مخصوص-pc",
       "image": "https://dkstatics-public.digikala.com/digikala-products/feff3b0b245abd3103ae5af3c987fbf61dcc73bb_1609151639.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 130000,
-      "list_price": null,
-      "discount_percent": 0,
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 129000,
+      "list_price": 155670,
+      "discount_percent": 17,
       "rating": 3.8,
       "rating_count": 776,
-      "seller": "اصفهان اسمارت",
+      "seller": "موسسه فرهنگی کوثر",
       "rank": 15,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده"
+        "فروش ویژه",
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "اسباب‌بازی"
       },
+      "supplier": {
+        "name": "موسسه فرهنگی کوثر",
+        "url": "https://www.digikala.com/seller/AHAGR/"
+      },
       "signals": {
-        "price_change_pct": -1.52,
+        "price_change_pct": -0.77,
         "rank_change": 0,
         "is_new": false
       }
@@ -5163,7 +5113,7 @@
       "brand": null,
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 602000,
       "list_price": 945000,
       "discount_percent": 36,
@@ -5184,7 +5134,7 @@
       "supplier": {},
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -2,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -5298,10 +5248,10 @@
       "title": "تخته وایت برد مدل کودکانه سایز 34 × 24 سانتی‌متر",
       "url": "https://www.digikala.com/product/dkp-22792026/تخته-وایت-برد-مدل-کودکانه-سایز-۳۴-۲۴-سانتیمتر",
       "image": "https://dkstatics-public.digikala.com/digikala-products/de908baebb4dbc5203aab08db84ecddbcb530ac7_1790002347.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 599450,
       "list_price": 631000,
       "discount_percent": 5,
@@ -5317,7 +5267,10 @@
       "raw_ref": {
         "query": "اسباب‌بازی"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "لوکس تحریر مهدی",
+        "url": "https://www.digikala.com/seller/6YF5J/"
+      },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
@@ -5355,6 +5308,38 @@
         "price_change_pct": null,
         "rank_change": null,
         "is_new": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "440183",
+      "title": "چرخ خیاطی اسباب بازی مدل Beauty 2030",
+      "url": "https://www.digikala.com/product/dkp-440183/چرخ-خیاطی-اسباب-بازی-مدل-beauty-2030",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/2453411.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": null,
+      "category_key": "toys",
+      "category_label": "اسباب‌بازی",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 990000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.7,
+      "rating_count": 449,
+      "seller": "اسباب بازی آقای کرگدن",
+      "rank": 17,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "اسباب"
+      },
+      "supplier": {},
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -3,
+        "is_new": false
       }
     },
     {
@@ -5604,10 +5589,10 @@
       "title": "زیر انداز بازی مدل صفحه‌ی پارچه‌ای ماشین بازی طرح تهران زیبای من",
       "url": "https://www.digikala.com/product/dkp-22364077/زیر-انداز-بازی-مدل-صفحهی-پارچهای-ماشین-بازی-طرح-تهران-زیبای-من",
       "image": "https://dkstatics-public.digikala.com/digikala-products/277a7e6e4a476ce9d192f998f40672fbf9d0b671_1785151833.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 500000,
       "list_price": null,
       "discount_percent": 0,
@@ -5624,7 +5609,10 @@
       "raw_ref": {
         "query": "اسباب‌بازی"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "گالیله کوچولو",
+        "url": "https://www.digikala.com/seller/CVJYM/"
+      },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
@@ -5641,16 +5629,18 @@
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 629470,
       "list_price": null,
       "discount_percent": 0,
       "rating": 3.9,
       "rating_count": 1414,
       "seller": "پخش چیتگر",
-      "rank": 17,
+      "rank": 18,
       "available": true,
-      "badges": [],
+      "badges": [
+        "فروشنده معتبر"
+      ],
       "raw_ref": {
         "query": "اسباب"
       },
@@ -5658,36 +5648,6 @@
         "name": "افی تویز",
         "url": "https://www.digikala.com/seller/HA2V6/"
       },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "12018775",
-      "title": "اسباب بازی مدل سگ های نگهبان و مشاغل بسته 6 عددی",
-      "url": "https://www.digikala.com/product/dkp-12018775/اسباب-بازی-مدل-سگ-های-نگهبان-و-مشاغل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/d8ab49905e8562526abd7d68f00d9e29297ad3fa_1689166107.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
-      "category_key": "toys",
-      "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 1350000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.9,
-      "rating_count": 117,
-      "seller": "چایلد شاپ",
-      "rank": 18,
-      "available": true,
-      "badges": [],
-      "raw_ref": {
-        "query": "اسباب"
-      },
-      "supplier": {},
       "signals": {
         "price_change_pct": 0,
         "rank_change": -1,
@@ -5944,10 +5904,10 @@
       "title": "سرسره کودک مدل Pinky کد HAPPY2023",
       "url": "https://www.digikala.com/product/dkp-3488832/سرسره-کودک-مدل-pinky-کد-happy2023",
       "image": "https://dkstatics-public.digikala.com/digikala-products/cb581f35d7982caa8781f46c2b57d501aaccfa7c_1646323843.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 10900000,
       "list_price": null,
       "discount_percent": 0,
@@ -5962,7 +5922,10 @@
       "raw_ref": {
         "query": "اسباب‌بازی"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "صنعت ماندگار",
+        "url": "https://www.digikala.com/seller/C7P7W/"
+      },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
@@ -5972,33 +5935,29 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "16540620",
-      "title": "اسباب بازی مدل پیتزا برشی Z123",
-      "url": "https://www.digikala.com/product/dkp-16540620/اسباب-بازی-مدل-پیتزا-برشی-z123",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/8f9f2528f9afdc0ac5ca3fac1655d1a31f7d555e_1725182135.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "12018775",
+      "title": "اسباب بازی مدل سگ های نگهبان و مشاغل بسته 6 عددی",
+      "url": "https://www.digikala.com/product/dkp-12018775/اسباب-بازی-مدل-سگ-های-نگهبان-و-مشاغل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d8ab49905e8562526abd7d68f00d9e29297ad3fa_1689166107.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 435000,
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 1350000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 4.5,
-      "rating_count": 641,
-      "seller": "پوشاک اروپایی",
+      "rating": 3.9,
+      "rating_count": 117,
+      "seller": "چایلد شاپ",
       "rank": 19,
       "available": true,
-      "badges": [
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "فروشنده معتبر"
-      ],
+      "badges": [],
       "raw_ref": {
         "query": "اسباب"
       },
       "supplier": {
-        "name": "پوشاک اروپایی",
-        "url": "https://www.digikala.com/seller/DHCU5/"
+        "name": "چایلد شاپ",
+        "url": "https://www.digikala.com/seller/CVWXT/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -6221,10 +6180,10 @@
       "title": "هواپیما اسباب بازی مدل ایر باس کد 380",
       "url": "https://www.digikala.com/product/dkp-2187649/هواپیما-اسباب-بازی-مدل-ایر-باس-کد-380",
       "image": "https://dkstatics-public.digikala.com/digikala-products/114228838.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "متفرقه",
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 2890000,
       "list_price": 3400000,
       "discount_percent": 15,
@@ -6240,10 +6199,50 @@
       "raw_ref": {
         "query": "اسباب‌بازی"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "کیولند",
+        "url": "https://www.digikala.com/seller/JGSWA/"
+      },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "16540620",
+      "title": "اسباب بازی مدل پیتزا برشی Z123",
+      "url": "https://www.digikala.com/product/dkp-16540620/اسباب-بازی-مدل-پیتزا-برشی-z123",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/8f9f2528f9afdc0ac5ca3fac1655d1a31f7d555e_1725182135.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "toys",
+      "category_label": "اسباب‌بازی",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 435000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.5,
+      "rating_count": 641,
+      "seller": "پوشاک اروپایی",
+      "rank": 20,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "اسباب"
+      },
+      "supplier": {
+        "name": "پوشاک اروپایی",
+        "url": "https://www.digikala.com/seller/DHCU5/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -6455,7 +6454,7 @@
       "brand": null,
       "category_key": "toys",
       "category_label": "اسباب‌بازی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 608990,
       "list_price": null,
       "discount_percent": 0,
@@ -16392,7 +16391,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 8980000,
       "list_price": null,
       "discount_percent": 0,
@@ -16413,7 +16412,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 18,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -16532,7 +16531,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 2900000,
       "list_price": null,
       "discount_percent": 0,
@@ -16567,7 +16566,7 @@
       "brand": "شنگیا",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 680000,
       "list_price": null,
       "discount_percent": 0,
@@ -16603,7 +16602,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 152680,
       "list_price": null,
       "discount_percent": 0,
@@ -16623,7 +16622,7 @@
         "url": "https://www.digikala.com/seller/A3UM2/"
       },
       "signals": {
-        "price_change_pct": 0.51,
+        "price_change_pct": 0,
         "rank_change": 0,
         "is_new": false
       }
@@ -16674,7 +16673,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 4500000,
       "list_price": null,
       "discount_percent": 0,
@@ -16693,7 +16692,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -16707,7 +16706,7 @@
       "brand": "اپتیمم بایو سلامت",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 238000,
       "list_price": null,
       "discount_percent": 0,
@@ -16743,7 +16742,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 1374000,
       "list_price": 1500000,
       "discount_percent": 8,
@@ -16767,7 +16766,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -2,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -16781,7 +16780,7 @@
       "brand": "خندالو",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-13T18:18:10.855Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 329000,
       "list_price": 400000,
       "discount_percent": 18,
@@ -16954,7 +16953,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 4500000,
       "list_price": null,
       "discount_percent": 0,
@@ -16973,7 +16972,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -16987,7 +16986,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 1070000,
       "list_price": null,
       "discount_percent": 0,
@@ -17006,7 +17005,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -2,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -17020,7 +17019,7 @@
       "brand": "خضرا",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 570000,
       "list_price": null,
       "discount_percent": 0,
@@ -17129,7 +17128,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 395000,
       "list_price": null,
       "discount_percent": 0,
@@ -17150,8 +17149,8 @@
         "url": "https://www.digikala.com/seller/HCH7F/"
       },
       "signals": {
-        "price_change_pct": -1,
-        "rank_change": 2,
+        "price_change_pct": 0,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -17165,7 +17164,7 @@
       "brand": "سماتولز",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 250000,
       "list_price": null,
       "discount_percent": 0,
@@ -17187,7 +17186,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 4,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -17269,7 +17268,7 @@
       "brand": "شنگیا",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 575000,
       "list_price": null,
       "discount_percent": 0,
@@ -17304,7 +17303,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 660000,
       "list_price": null,
       "discount_percent": 0,
@@ -17323,7 +17322,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 2,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -17337,7 +17336,7 @@
       "brand": "بکلیت",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 6460000,
       "list_price": 6800000,
       "discount_percent": 5,
@@ -17572,7 +17571,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 4500000,
       "list_price": null,
       "discount_percent": 0,
@@ -17591,7 +17590,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -17605,7 +17604,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 1852500,
       "list_price": 1950000,
       "discount_percent": 5,
@@ -17628,7 +17627,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -17642,7 +17641,7 @@
       "brand": "بکلیت",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 6460000,
       "list_price": 6800000,
       "discount_percent": 5,
@@ -17782,7 +17781,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 1680000,
       "list_price": null,
       "discount_percent": 0,
@@ -17815,7 +17814,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 1469000,
       "list_price": 2200000,
       "discount_percent": 33,
@@ -17840,7 +17839,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -4,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -17854,7 +17853,7 @@
       "brand": "بکلیت",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 6460000,
       "list_price": 6800000,
       "discount_percent": 5,
@@ -18023,7 +18022,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 4200000,
       "list_price": null,
       "discount_percent": 0,
@@ -18044,7 +18043,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -18058,7 +18057,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 689000,
       "list_price": null,
       "discount_percent": 0,
@@ -18081,7 +18080,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -3,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -18095,7 +18094,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 2014000,
       "list_price": 2120000,
       "discount_percent": 5,
@@ -18118,7 +18117,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -18332,7 +18331,7 @@
       "brand": "بکلیت",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 6460000,
       "list_price": 6800000,
       "discount_percent": 5,
@@ -18496,42 +18495,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "16613594",
-      "title": "تابلو نوری بکلیت طرح رستورانی غذا و فست فود مدل B-bu1400",
-      "url": "https://www.digikala.com/product/dkp-16613594/تابلو-نوری-بکلیت-طرح-رستورانی-غذا-و-فست-فود-مدل-b-bu1400",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/8b00672e55f40a801c10bb13fa32f08d6687e048_1725582801.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "بکلیت",
-      "category_key": "restaurant",
-      "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 6460000,
-      "list_price": 6800000,
-      "discount_percent": 5,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "بی یو پروفیل",
-      "rank": 10,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "تجهیزات رستوران و غذا"
-      },
-      "supplier": {
-        "name": "بی یو پروفیل",
-        "url": "https://www.digikala.com/seller/GEADF/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "9243059",
       "title": "پیش بند اشپزخانه طرح سر اشپز شف مدل k1500",
       "url": "https://www.digikala.com/product/dkp-9243059/پیش-بند-آشپزخانه-طرح-سر-آشپز-شف-مدل-k1500",
@@ -18539,7 +18502,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 559000,
       "list_price": null,
       "discount_percent": 0,
@@ -18562,7 +18525,148 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 2,
+        "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "20368967",
+      "title": "تابلو نوری بکلیت طرح غذا و رستوران فست فود پیتزا مدل B-bu7536 فریم مشکی",
+      "url": "https://www.digikala.com/product/dkp-20368967/تابلو-نوری-بکلیت-طرح-غذا-و-رستوران-فست-فود-پیتزا-مدل-b-bu7536-فریم-مشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/314e43ab14991b3809047e4aafb4a113a8da6178_1757274472.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "بکلیت",
+      "category_key": "restaurant",
+      "category_label": "تجهیزات رستوران و غذا",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 6460000,
+      "list_price": 6800000,
+      "discount_percent": 5,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "تاپ پروفیل",
+      "rank": 10,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "تجهیزات رستوران و غذا"
+      },
+      "supplier": {
+        "name": "تاپ پروفیل",
+        "url": "https://www.digikala.com/seller/HJ337/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "2110404",
+      "title": "ست تجهیزات ایروبیک مدل IR-77",
+      "url": "https://www.digikala.com/product/dkp-2110404/ست-تجهیزات-ایروبیک-مدل-ir-77",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/113802811.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "کراس",
+      "category_key": "restaurant",
+      "category_label": "تجهیزات رستوران و غذا",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 9000000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "گروه صنعتی رسا مبین روناک",
+      "rank": 10,
+      "available": true,
+      "badges": [],
+      "raw_ref": {
+        "query": "تجهیزات"
+      },
+      "supplier": {
+        "name": "گروه صنعتی رسا مبین روناک",
+        "url": "https://www.digikala.com/seller/EWSNS/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "10843251",
+      "title": "مجموعه 4 عددی ابزار مدل STKH 01",
+      "url": "https://www.digikala.com/product/dkp-10843251/مجموعه-4-عددی-ابزار-مدل-stkh-01",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/7f7c9801b43b3414f0a6bec070ae5b050cf2a23c_1678568412.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "restaurant",
+      "category_label": "تجهیزات رستوران و غذا",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 239000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.6,
+      "rating_count": 11,
+      "seller": "آنامهرفر",
+      "rank": 11,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "تنها 2 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "تجهیزات"
+      },
+      "supplier": {
+        "name": "آنامهرفر",
+        "url": "https://www.digikala.com/seller/DWUHE/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 4,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "16613594",
+      "title": "تابلو نوری بکلیت طرح رستورانی غذا و فست فود مدل B-bu1400",
+      "url": "https://www.digikala.com/product/dkp-16613594/تابلو-نوری-بکلیت-طرح-رستورانی-غذا-و-فست-فود-مدل-b-bu1400",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/8b00672e55f40a801c10bb13fa32f08d6687e048_1725582801.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "بکلیت",
+      "category_key": "restaurant",
+      "category_label": "تجهیزات رستوران و غذا",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 6460000,
+      "list_price": 6800000,
+      "discount_percent": 5,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "بی یو پروفیل",
+      "rank": 11,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "تجهیزات رستوران و غذا"
+      },
+      "supplier": {
+        "name": "بی یو پروفیل",
+        "url": "https://www.digikala.com/seller/GEADF/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -18842,36 +18946,33 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "20368967",
-      "title": "تابلو نوری بکلیت طرح غذا و رستوران فست فود پیتزا مدل B-bu7536 فریم مشکی",
-      "url": "https://www.digikala.com/product/dkp-20368967/تابلو-نوری-بکلیت-طرح-غذا-و-رستوران-فست-فود-پیتزا-مدل-b-bu7536-فریم-مشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/314e43ab14991b3809047e4aafb4a113a8da6178_1757274472.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "بکلیت",
+      "source_id": "3194558",
+      "title": "سرویس 8 پارچه ابزار اشپزخانه کد 305",
+      "url": "https://www.digikala.com/product/dkp-3194558/سرویس-8-پارچه-ابزار-آشپزخانه-کد-305",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/933295755268d64f852f79f3cdd23cd397f0af7a_1782140001.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 6460000,
-      "list_price": 6800000,
-      "discount_percent": 5,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "تاپ پروفیل",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 4500000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.5,
+      "rating_count": 28,
+      "seller": "تکهوم",
       "rank": 11,
       "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال توسط فروشنده"
-      ],
+      "badges": [],
       "raw_ref": {
-        "query": "تجهیزات رستوران و غذا"
+        "query": "تجهیزات آشپزخانه صنعتی"
       },
       "supplier": {
-        "name": "تاپ پروفیل",
-        "url": "https://www.digikala.com/seller/HJ337/"
+        "name": "تکهوم",
+        "url": "https://www.digikala.com/seller/ANE47/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": 1,
         "is_new": false
       }
     },
@@ -18885,14 +18986,14 @@
       "brand": "باس",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 6598880,
       "list_price": null,
       "discount_percent": 0,
       "rating": 3.7,
       "rating_count": 58,
       "seller": "ایران باس",
-      "rank": 11,
+      "rank": 12,
       "available": true,
       "badges": [
         "تنها 2 عدد در انبار باقی مانده"
@@ -18906,39 +19007,6 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -8,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "2110404",
-      "title": "ست تجهیزات ایروبیک مدل IR-77",
-      "url": "https://www.digikala.com/product/dkp-2110404/ست-تجهیزات-ایروبیک-مدل-ir-77",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/113802811.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "کراس",
-      "category_key": "restaurant",
-      "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 9000000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "گروه صنعتی رسا مبین روناک",
-      "rank": 11,
-      "available": true,
-      "badges": [],
-      "raw_ref": {
-        "query": "تجهیزات"
-      },
-      "supplier": {
-        "name": "گروه صنعتی رسا مبین روناک",
-        "url": "https://www.digikala.com/seller/EWSNS/"
-      },
-      "signals": {
-        "price_change_pct": 5.02,
         "rank_change": -1,
         "is_new": false
       }
@@ -18953,7 +19021,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 291300,
       "list_price": null,
       "discount_percent": 0,
@@ -18974,40 +19042,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "3194558",
-      "title": "سرویس 8 پارچه ابزار اشپزخانه کد 305",
-      "url": "https://www.digikala.com/product/dkp-3194558/سرویس-8-پارچه-ابزار-آشپزخانه-کد-305",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/933295755268d64f852f79f3cdd23cd397f0af7a_1782140001.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "restaurant",
-      "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 4500000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.5,
-      "rating_count": 28,
-      "seller": "تکهوم",
-      "rank": 12,
-      "available": true,
-      "badges": [],
-      "raw_ref": {
-        "query": "تجهیزات آشپزخانه صنعتی"
-      },
-      "supplier": {
-        "name": "تکهوم",
-        "url": "https://www.digikala.com/seller/ANE47/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -2,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -19189,36 +19224,33 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "16613648",
-      "title": "تابلو نوری بکلیت طرح رستورانی غذا و فست فود مدل B-bu1423",
-      "url": "https://www.digikala.com/product/dkp-16613648/تابلو-نوری-بکلیت-طرح-رستورانی-غذا-و-فست-فود-مدل-b-bu1423",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/04109755a1f77069862ba0f448f8cf208cff0448_1725582340.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "بکلیت",
+      "source_id": "22119600",
+      "title": "روپوش کار مدل رستوران",
+      "url": "https://www.digikala.com/product/dkp-22119600/روپوش-کار-مدل-رستوران",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/bbeb3d585441cc9c1bc6fadebdf111c7ebe284e1_1782741613.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 6460000,
-      "list_price": 6800000,
-      "discount_percent": 5,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "بی یو پروفیل",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 1200000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.8,
+      "rating_count": 5,
+      "seller": "تولیدی پوشاک مهسان",
       "rank": 12,
       "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال توسط فروشنده"
-      ],
+      "badges": [],
       "raw_ref": {
         "query": "تجهیزات رستوران و غذا"
       },
       "supplier": {
-        "name": "بی یو پروفیل",
-        "url": "https://www.digikala.com/seller/GEADF/"
+        "name": "تولیدی پوشاک مهسان",
+        "url": "https://www.digikala.com/seller/HU2TR/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": 1,
         "is_new": false
       }
     },
@@ -19232,7 +19264,7 @@
       "brand": "تانوس",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 505000,
       "list_price": 560000,
       "discount_percent": 10,
@@ -19255,40 +19287,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "22119600",
-      "title": "روپوش کار مدل رستوران",
-      "url": "https://www.digikala.com/product/dkp-22119600/روپوش-کار-مدل-رستوران",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/bbeb3d585441cc9c1bc6fadebdf111c7ebe284e1_1782741613.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "restaurant",
-      "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-18T18:47:00.024Z",
-      "price": 1200000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.8,
-      "rating_count": 5,
-      "seller": "تولیدی پوشاک مهسان",
-      "rank": 13,
-      "available": true,
-      "badges": [],
-      "raw_ref": {
-        "query": "تجهیزات رستوران و غذا"
-      },
-      "supplier": {
-        "name": "تولیدی پوشاک مهسان",
-        "url": "https://www.digikala.com/seller/HU2TR/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -4,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -19537,7 +19536,7 @@
       "brand": "بکلیت",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 6460000,
       "list_price": 6800000,
       "discount_percent": 5,
@@ -19559,7 +19558,78 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "9992754",
+      "title": "سرتاس مدل صنعتی کد 40",
+      "url": "https://www.digikala.com/product/dkp-9992754/سرتاس-گالوانیزه-صنعتی-40",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/da8194a85d6121ea6a6ba5cf33d7ecad93360d5a_1686993542.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "restaurant",
+      "category_label": "تجهیزات رستوران و غذا",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 1200000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 5,
+      "rating_count": 1,
+      "seller": "تندیس رضوان",
+      "rank": 13,
+      "available": true,
+      "badges": [
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "تجهیزات آشپزخانه صنعتی"
+      },
+      "supplier": {
+        "name": "تندیس رضوان",
+        "url": "https://www.digikala.com/seller/CZP93/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 5,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "16613648",
+      "title": "تابلو نوری بکلیت طرح رستورانی غذا و فست فود مدل B-bu1423",
+      "url": "https://www.digikala.com/product/dkp-16613648/تابلو-نوری-بکلیت-طرح-رستورانی-غذا-و-فست-فود-مدل-b-bu1423",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/04109755a1f77069862ba0f448f8cf208cff0448_1725582340.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "بکلیت",
+      "category_key": "restaurant",
+      "category_label": "تجهیزات رستوران و غذا",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 6460000,
+      "list_price": 6800000,
+      "discount_percent": 5,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "بی یو پروفیل",
+      "rank": 14,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "تجهیزات رستوران و غذا"
+      },
+      "supplier": {
+        "name": "بی یو پروفیل",
+        "url": "https://www.digikala.com/seller/GEADF/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -19573,7 +19643,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 8499000,
       "list_price": null,
       "discount_percent": 0,
@@ -19594,7 +19664,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -9,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -19810,79 +19880,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "17119527",
-      "title": "تابلو نوری بکلیت طرح رستورانی غذا مدل B-bu2581",
-      "url": "https://www.digikala.com/product/dkp-17119527/تابلو-نوری-بکلیت-طرح-رستورانی-غذا-مدل-b-bu2581",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/138d5db6567a89ee4b60596aed1f5e42d87c1163_1729644739.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "بکلیت",
-      "category_key": "restaurant",
-      "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 6460000,
-      "list_price": 6800000,
-      "discount_percent": 5,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "تاپ پروفیل",
-      "rank": 14,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "تجهیزات رستوران و غذا"
-      },
-      "supplier": {
-        "name": "تاپ پروفیل",
-        "url": "https://www.digikala.com/seller/HJ337/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "9158938",
-      "title": "پوره ساز گروه صنعتی عادل مدل ماربل",
-      "url": "https://www.digikala.com/product/dkp-9158938/پوره-ساز-مدل-ماربل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/52541a763d5c58b136d966278f3b1d79fc5189b3_1660030222.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "restaurant",
-      "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 378000,
-      "list_price": 420000,
-      "discount_percent": 10,
-      "rating": 4.1,
-      "rating_count": 22,
-      "seller": "سی و سه پل",
-      "rank": 14,
-      "available": true,
-      "badges": [
-        "بلک فرایدی",
-        "فروشنده معتبر",
-        "تنها 2 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "تجهیزات آشپزخانه صنعتی"
-      },
-      "supplier": {
-        "name": "سی و سه پل",
-        "url": "https://www.digikala.com/seller/9NXJV/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "14805192",
       "title": "باربیکیو صنعتکاران مدل 80 B",
       "url": "https://www.digikala.com/product/dkp-14805192/باربیکیو-صنعتکاران-مدل-80-b",
@@ -19890,14 +19887,14 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 28700000,
       "list_price": null,
       "discount_percent": 0,
       "rating": null,
       "rating_count": 0,
       "seller": "مبین صنعت",
-      "rank": 15,
+      "rank": 14,
       "available": true,
       "badges": [
         "انبار دیجی‌کالا",
@@ -19912,7 +19909,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 1,
         "is_new": false
       }
     },
@@ -20063,7 +20060,7 @@
       "brand": "بکلیت",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 6460000,
       "list_price": 6800000,
       "discount_percent": 5,
@@ -20085,7 +20082,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 2,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -20099,7 +20096,7 @@
       "brand": "تروتک",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 1800000,
       "list_price": null,
       "discount_percent": 0,
@@ -20125,33 +20122,74 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "2225365",
-      "title": "قیچی اشپزخانه پارتنر مدل KP-1500S",
-      "url": "https://www.digikala.com/product/dkp-2225365/قیچی-آشپزخانه-پارتنر-مدل-kp-1500s",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/3c519740c3516ebb79575c0ef885717d2fe3a822_1786787646.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "1685659",
+      "title": "الک اشپزخانه کد 1008",
+      "url": "https://www.digikala.com/product/dkp-1685659/الک-آشپزخانه-کد-1008",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e8465720898542f7bb5683113544a32c74a87a3b_1782141158.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-11-28T18:50:50.195Z",
-      "price": 398000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.2,
-      "rating_count": 1838,
-      "seller": "مهان مارکت",
-      "rank": 16,
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 160000,
+      "list_price": 180000,
+      "discount_percent": 11,
+      "rating": 4,
+      "rating_count": 616,
+      "seller": "سی و سه پل",
+      "rank": 15,
       "available": true,
-      "badges": [],
+      "badges": [
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
+      ],
       "raw_ref": {
         "query": "تجهیزات آشپزخانه صنعتی"
       },
       "supplier": {
-        "name": "مهان مارکت",
-        "url": "https://www.digikala.com/seller/F7KKH/"
+        "name": "سی و سه پل",
+        "url": "https://www.digikala.com/seller/9NXJV/"
       },
       "signals": {
-        "price_change_pct": -0.5,
-        "rank_change": -5,
+        "price_change_pct": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "17119527",
+      "title": "تابلو نوری بکلیت طرح رستورانی غذا مدل B-bu2581",
+      "url": "https://www.digikala.com/product/dkp-17119527/تابلو-نوری-بکلیت-طرح-رستورانی-غذا-مدل-b-bu2581",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/138d5db6567a89ee4b60596aed1f5e42d87c1163_1729644739.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "بکلیت",
+      "category_key": "restaurant",
+      "category_label": "تجهیزات رستوران و غذا",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 6460000,
+      "list_price": 6800000,
+      "discount_percent": 5,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "تاپ پروفیل",
+      "rank": 16,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "تجهیزات رستوران و غذا"
+      },
+      "supplier": {
+        "name": "تاپ پروفیل",
+        "url": "https://www.digikala.com/seller/HJ337/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -20361,44 +20399,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "1685659",
-      "title": "الک اشپزخانه کد 1008",
-      "url": "https://www.digikala.com/product/dkp-1685659/الک-آشپزخانه-کد-1008",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e8465720898542f7bb5683113544a32c74a87a3b_1782141158.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "restaurant",
-      "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 160000,
-      "list_price": 180000,
-      "discount_percent": 11,
-      "rating": 4,
-      "rating_count": 616,
-      "seller": "سی و سه پل",
-      "rank": 16,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "تجهیزات آشپزخانه صنعتی"
-      },
-      "supplier": {
-        "name": "سی و سه پل",
-        "url": "https://www.digikala.com/seller/9NXJV/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "19802657",
       "title": "نظم دهنده خندالو مدل رستوران دار مملکت کد 4012 مجموعه 3 عددی",
       "url": "https://www.digikala.com/product/dkp-19802657/نظم-دهنده-خندالو-مدل-رستوران-دار-مملکت-کد-4012-مجموعه-3-عددی",
@@ -20442,7 +20442,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 1090000,
       "list_price": null,
       "discount_percent": 0,
@@ -20478,14 +20478,14 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 236000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.4,
       "rating_count": 105,
       "seller": "فروشگاه خواجو",
-      "rank": 17,
+      "rank": 16,
       "available": true,
       "badges": [
         "ارسال سریع دیجی‌کالا",
@@ -20501,7 +20501,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -2,
+        "rank_change": 1,
         "is_new": false
       }
     },
@@ -20753,7 +20753,7 @@
       "brand": "بکلیت",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 6460000,
       "list_price": 6800000,
       "discount_percent": 5,
@@ -20775,7 +20775,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -20789,7 +20789,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 1850000,
       "list_price": null,
       "discount_percent": 0,
@@ -20818,35 +20818,72 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "9992754",
-      "title": "سرتاس مدل صنعتی کد 40",
-      "url": "https://www.digikala.com/product/dkp-9992754/سرتاس-گالوانیزه-صنعتی-40",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/da8194a85d6121ea6a6ba5cf33d7ecad93360d5a_1686993542.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "17712357",
+      "title": "دستکش ایمنی استاد کار مدل ضد برش کد 57",
+      "url": "https://www.digikala.com/product/dkp-17712357/دستکش-ایمنی-استاد-کار-مدل-ضد-برش-کد-57",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/a01f99a8283e5a4cfe2a5edbe70b08e12a7a179c_1734195353.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "استاد",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 1200000,
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 220000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 5,
-      "rating_count": 1,
-      "seller": "تندیس رضوان",
-      "rank": 18,
+      "rating": 4.1,
+      "rating_count": 211,
+      "seller": "ابزار کاوس",
+      "rank": 17,
       "available": true,
       "badges": [
-        "تنها 1 عدد در انبار باقی مانده"
+        "ارسال توسط فروشنده"
       ],
       "raw_ref": {
         "query": "تجهیزات آشپزخانه صنعتی"
       },
       "supplier": {
-        "name": "تندیس رضوان",
-        "url": "https://www.digikala.com/seller/CZP93/"
+        "name": "آفتاب کاسپین",
+        "url": "https://www.digikala.com/seller/CNXEX/"
+      },
+      "signals": {
+        "price_change_pct": 0.8,
+        "rank_change": 2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "9158938",
+      "title": "پوره ساز گروه صنعتی عادل مدل ماربل",
+      "url": "https://www.digikala.com/product/dkp-9158938/پوره-ساز-مدل-ماربل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/52541a763d5c58b136d966278f3b1d79fc5189b3_1660030222.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "restaurant",
+      "category_label": "تجهیزات رستوران و غذا",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 378000,
+      "list_price": 420000,
+      "discount_percent": 10,
+      "rating": 4.1,
+      "rating_count": 22,
+      "seller": "سی و سه پل",
+      "rank": 18,
+      "available": true,
+      "badges": [
+        "بلک فرایدی",
+        "فروشنده معتبر",
+        "تنها 2 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "تجهیزات آشپزخانه صنعتی"
+      },
+      "supplier": {
+        "name": "سی و سه پل",
+        "url": "https://www.digikala.com/seller/9NXJV/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -5,
+        "rank_change": -4,
         "is_new": false
       }
     },
@@ -21169,42 +21206,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "21377370",
-      "title": "نظم دهنده خندالو مدل رستوران دار مملکت کد 4012-S",
-      "url": "https://www.digikala.com/product/dkp-21377370/نظم-دهنده-خندالو-مدل-رستوران-دار-مملکت-کد-4012-s",
-      "image": "https://dkstatics-public.digikala.com/digikala-content-creation-requests/8e1cf8e035b4f1807a9e21ccf66e1cfdbb3f3a92_1770098550.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "خندالو",
-      "category_key": "restaurant",
-      "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 229000,
-      "list_price": 300000,
-      "discount_percent": 24,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "خندالو",
-      "rank": 18,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "تجهیزات رستوران و غذا"
-      },
-      "supplier": {
-        "name": "خندالو",
-        "url": "https://www.digikala.com/seller/5A9HF/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "2435582",
       "title": "جعبه ابزار مدل A03",
       "url": "https://www.digikala.com/product/dkp-2435582/جعبه-ابزار-مدل-a03",
@@ -21212,7 +21213,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 640000,
       "list_price": null,
       "discount_percent": 0,
@@ -21236,6 +21237,115 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "19702869",
+      "title": "نظم دهنده خندالو مدل رستوران دار مملکت کد 4012",
+      "url": "https://www.digikala.com/product/dkp-19702869/نظم-دهنده-خندالو-مدل-رستوران-دار-مملکت-کد-4012",
+      "image": "https://dkstatics-public.digikala.com/digikala-content-creation-requests/702db725914bfb9b59972673c907ce138d19932a_1751590806.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "خندالو",
+      "category_key": "restaurant",
+      "category_label": "تجهیزات رستوران و غذا",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 329000,
+      "list_price": 400000,
+      "discount_percent": 18,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "خندالو",
+      "rank": 18,
+      "available": true,
+      "badges": [
+        "بلک فرایدی",
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "تجهیزات رستوران و غذا"
+      },
+      "supplier": {
+        "name": "خندالو",
+        "url": "https://www.digikala.com/seller/5A9HF/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "2225365",
+      "title": "قیچی اشپزخانه پارتنر مدل KP-1500S",
+      "url": "https://www.digikala.com/product/dkp-2225365/قیچی-آشپزخانه-پارتنر-مدل-kp-1500s",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/3c519740c3516ebb79575c0ef885717d2fe3a822_1786787646.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "restaurant",
+      "category_label": "تجهیزات رستوران و غذا",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 390000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.2,
+      "rating_count": 1852,
+      "seller": "مهان مارکت",
+      "rank": 19,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا"
+      ],
+      "raw_ref": {
+        "query": "تجهیزات آشپزخانه صنعتی"
+      },
+      "supplier": {
+        "name": "مهان مارکت",
+        "url": "https://www.digikala.com/seller/F7KKH/"
+      },
+      "signals": {
+        "price_change_pct": -2.01,
+        "rank_change": -3,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "21377370",
+      "title": "نظم دهنده خندالو مدل رستوران دار مملکت کد 4012-S",
+      "url": "https://www.digikala.com/product/dkp-21377370/نظم-دهنده-خندالو-مدل-رستوران-دار-مملکت-کد-4012-s",
+      "image": "https://dkstatics-public.digikala.com/digikala-content-creation-requests/8e1cf8e035b4f1807a9e21ccf66e1cfdbb3f3a92_1770098550.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "خندالو",
+      "category_key": "restaurant",
+      "category_label": "تجهیزات رستوران و غذا",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 229000,
+      "list_price": 300000,
+      "discount_percent": 24,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "خندالو",
+      "rank": 19,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "تجهیزات رستوران و غذا"
+      },
+      "supplier": {
+        "name": "خندالو",
+        "url": "https://www.digikala.com/seller/5A9HF/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -21700,42 +21810,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "17712357",
-      "title": "دستکش ایمنی استاد کار مدل ضد برش کد 57",
-      "url": "https://www.digikala.com/product/dkp-17712357/دستکش-ایمنی-استاد-کار-مدل-ضد-برش-کد-57",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/a01f99a8283e5a4cfe2a5edbe70b08e12a7a179c_1734195353.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "استاد",
-      "category_key": "restaurant",
-      "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 218250,
-      "list_price": 225000,
-      "discount_percent": 3,
-      "rating": 4.1,
-      "rating_count": 211,
-      "seller": "آفتاب کاسپین",
-      "rank": 19,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "تجهیزات آشپزخانه صنعتی"
-      },
-      "supplier": {
-        "name": "آفتاب کاسپین",
-        "url": "https://www.digikala.com/seller/CNXEX/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -15,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "21922040",
       "title": "کیف ابزار ایدی تولز مدل AYT-2101 سایز 50 سانتی متر",
       "url": "https://www.digikala.com/product/dkp-21922040/کیف-ابزار-آیدی-تولز-مدل-ayt-2101-سایز-50-سانتی-متر",
@@ -21743,7 +21817,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 2195000,
       "list_price": 3600000,
       "discount_percent": 39,
@@ -21778,7 +21852,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 68770,
       "list_price": null,
       "discount_percent": 0,
@@ -21796,8 +21870,8 @@
         "url": "https://www.digikala.com/seller/C2FWC/"
       },
       "signals": {
-        "price_change_pct": -1.97,
-        "rank_change": -3,
+        "price_change_pct": 0,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -21811,7 +21885,7 @@
       "brand": "ام بی",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 1850000,
       "list_price": null,
       "discount_percent": 0,
@@ -21830,44 +21904,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "19702869",
-      "title": "نظم دهنده خندالو مدل رستوران دار مملکت کد 4012",
-      "url": "https://www.digikala.com/product/dkp-19702869/نظم-دهنده-خندالو-مدل-رستوران-دار-مملکت-کد-4012",
-      "image": "https://dkstatics-public.digikala.com/digikala-content-creation-requests/702db725914bfb9b59972673c907ce138d19932a_1751590806.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "خندالو",
-      "category_key": "restaurant",
-      "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-18T18:47:00.024Z",
-      "price": 329000,
-      "list_price": 400000,
-      "discount_percent": 18,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "خندالو",
-      "rank": 20,
-      "available": true,
-      "badges": [
-        "بلک فرایدی",
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "تجهیزات رستوران و غذا"
-      },
-      "supplier": {
-        "name": "خندالو",
-        "url": "https://www.digikala.com/seller/5A9HF/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -2,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -22419,7 +22456,7 @@
       "brand": "متفرقه",
       "category_key": "restaurant",
       "category_label": "تجهیزات رستوران و غذا",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 125010,
       "list_price": null,
       "discount_percent": 0,
@@ -22442,9 +22479,9 @@
         "url": "https://www.digikala.com/seller/CD9CR/"
       },
       "signals": {
-        "price_change_pct": null,
-        "rank_change": null,
-        "is_new": true
+        "price_change_pct": 0,
+        "rank_change": 0,
+        "is_new": false
       }
     },
     {
@@ -37506,41 +37543,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "10822941",
-      "title": "فیگور مدل حیوانات اهلی مجموعه 5 عددی",
-      "url": "https://www.digikala.com/product/dkp-10822941/فیگور-مدل-حیوانات-اهلی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/5351fc3456ad15e6d57162bb048e2ffcd2a22bd7_1677935936.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "pets",
-      "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-18T18:47:00.024Z",
-      "price": 349000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4,
-      "rating_count": 111,
-      "seller": "جیوکو",
-      "rank": 1,
-      "available": true,
-      "badges": [
-        "تنها 3 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "حیوانات خانگی"
-      },
-      "supplier": {
-        "name": "پترو پارس",
-        "url": "https://www.digikala.com/seller/5ADVN/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "6243153",
       "title": "فیگور نیکی تویز مدل حیوانات اهلی و وحشی با پرندگان بسته 25 عددی",
       "url": "https://www.digikala.com/product/dkp-6243153/فیگور-نیکی-تویز-مدل-حیوانات-اهلی-و-وحشی-با-پرندگان-بسته-25-عددی",
@@ -37548,7 +37550,7 @@
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 1142000,
       "list_price": null,
       "discount_percent": 0,
@@ -37570,7 +37572,7 @@
         "url": "https://www.digikala.com/seller/AHM55/"
       },
       "signals": {
-        "price_change_pct": -2.39,
+        "price_change_pct": 0,
         "rank_change": 0,
         "is_new": false
       }
@@ -37585,7 +37587,7 @@
       "brand": null,
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 1800000,
       "list_price": null,
       "discount_percent": 0,
@@ -37617,7 +37619,7 @@
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 1040000,
       "list_price": null,
       "discount_percent": 0,
@@ -37645,37 +37647,35 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "13942857",
-      "title": "فیگور مدل حیوانات اهلی و وحشی و پرندگان بسته 25 عددی",
-      "url": "https://www.digikala.com/product/dkp-13942857/فیگور-مدل-حیوانات-اهلی-و-وحشی-و-پرندگان-بسته-25-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b8fc4be4a82520c8dcf18b88a08fd4ecb0c237fc_1703944857.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "10822941",
+      "title": "فیگور مدل حیوانات اهلی مجموعه 5 عددی",
+      "url": "https://www.digikala.com/product/dkp-10822941/فیگور-مدل-حیوانات-اهلی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/5351fc3456ad15e6d57162bb048e2ffcd2a22bd7_1677935936.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-18T18:47:00.024Z",
-      "price": 1178160,
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 349000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4,
-      "rating_count": 86,
-      "seller": "فکرچین",
+      "rating_count": 111,
+      "seller": "جیوکو",
       "rank": 2,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر",
-        "بهترین قیمت در ۳۰ روز گذشته"
+        "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "حیوانات خانگی"
       },
       "supplier": {
-        "name": "فکرچین",
-        "url": "https://www.digikala.com/seller/CCJYV/"
+        "name": "پترو پارس",
+        "url": "https://www.digikala.com/seller/5ADVN/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -37784,10 +37784,10 @@
       "title": "غذای خشک گربه وی پت مدل بالغ وزن 10 کیلوگرم",
       "url": "https://www.digikala.com/product/dkp-8995035/غذای-خشک-گربه-وی-پت-مدل-بالغ-وزن-10-کیلوگرم",
       "image": "https://dkstatics-public.digikala.com/digikala-products/1b6d50d5b01c1e3c021c6e5dedd79296220f39cb_1784553276.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "وی پت",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 4509110,
       "list_price": 5280000,
       "discount_percent": 14,
@@ -37802,43 +37802,9 @@
       "raw_ref": {
         "query": "لوازم حیوانات خانگی"
       },
-      "supplier": {},
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "7448081",
-      "title": "فیگور نیکی تویز طرح حیوانات اهلی مدل FARM ANIMALS بسته 14 عددی",
-      "url": "https://www.digikala.com/product/dkp-7448081/فیگور-نیکی-تویز-طرح-حیوانات-اهلی-مدل-farm-animals-بسته-14-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e988c409517f456083f98ea2ab2994a239bf0394_1641112435.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "pets",
-      "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 684000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.2,
-      "rating_count": 165,
-      "seller": "پترو پارس",
-      "rank": 2,
-      "available": true,
-      "badges": [
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "حیوانات خانگی"
-      },
       "supplier": {
-        "name": "تولیدی بازرگانی شگفت انگیز",
-        "url": "https://www.digikala.com/seller/J6XCD/"
+        "name": "باریزان پت",
+        "url": "https://www.digikala.com/seller/GJWX4/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -37856,7 +37822,7 @@
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 901900,
       "list_price": null,
       "discount_percent": 0,
@@ -37878,7 +37844,44 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "7448081",
+      "title": "فیگور نیکی تویز طرح حیوانات اهلی مدل FARM ANIMALS بسته 14 عددی",
+      "url": "https://www.digikala.com/product/dkp-7448081/فیگور-نیکی-تویز-طرح-حیوانات-اهلی-مدل-farm-animals-بسته-14-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e988c409517f456083f98ea2ab2994a239bf0394_1641112435.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "pets",
+      "category_label": "حیوانات خانگی",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 684000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.2,
+      "rating_count": 165,
+      "seller": "پترو پارس",
+      "rank": 3,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "حیوانات خانگی"
+      },
+      "supplier": {
+        "name": "تولیدی بازرگانی شگفت انگیز",
+        "url": "https://www.digikala.com/seller/J6XCD/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -37987,50 +37990,14 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "11736693",
-      "title": "فیگور مدل مجموعه حیوانات اهلی و وحشی مجموعه 21 عددی",
-      "url": "https://www.digikala.com/product/dkp-11736693/فیگور-مدل-مجموعه-حیوانات-اهلی-و-وحشی-مجموعه-21-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6cb9c17a2c7fc49ac2da36211dcf2d7689f1fe58_1688049763.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "pets",
-      "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 780000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.5,
-      "rating_count": 34,
-      "seller": "اسباب بازی نیما",
-      "rank": 3,
-      "available": true,
-      "badges": [
-        "فروشنده معتبر",
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "حیوانات خانگی"
-      },
-      "supplier": {
-        "name": "افی تویز",
-        "url": "https://www.digikala.com/seller/HA2V6/"
-      },
-      "signals": {
-        "price_change_pct": 3.88,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "19825351",
       "title": "کنسرو بچه گربه و توله سگ رویال کوکو با طعم مرغ و بره مدل پته وزن 380 گرم",
       "url": "https://www.digikala.com/product/dkp-19825351/کنسرو-بچه-گربه-و-توله-سگ-رویال-کوکو-با-طعم-مرغ-و-بره-مدل-پته-وزن-۳۸۰-گرم",
       "image": "https://dkstatics-public.digikala.com/digikala-products/a53d361b9c613cf188ad33dfbe345d0124aed52f_1752997246.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "رویال کوکو",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 203700,
       "list_price": 210000,
       "discount_percent": 3,
@@ -38047,7 +38014,10 @@
       "raw_ref": {
         "query": "لوازم حیوانات خانگی"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "ملودی مهربانی",
+        "url": "https://www.digikala.com/seller/DD4Z5/"
+      },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
@@ -38064,7 +38034,7 @@
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 871000,
       "list_price": null,
       "discount_percent": 0,
@@ -38086,41 +38056,39 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 0,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "6637409",
-      "title": "فیگور حیوانات جنگل جی اف ال مجموعه 12 عددی",
-      "url": "https://www.digikala.com/product/dkp-6637409/فیگور-حیوانات-جنگل-مدل-animal-kingdom-جی-اف-ال-مجموعه-12-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/f6977549369f5f9e5e2e118542655c860f94e4d6_1633433918.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "11736693",
+      "title": "فیگور مدل مجموعه حیوانات اهلی و وحشی مجموعه 21 عددی",
+      "url": "https://www.digikala.com/product/dkp-11736693/فیگور-مدل-مجموعه-حیوانات-اهلی-و-وحشی-مجموعه-21-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6cb9c17a2c7fc49ac2da36211dcf2d7689f1fe58_1688049763.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 2599900,
-      "list_price": 2998000,
-      "discount_percent": 13,
-      "rating": 4.4,
-      "rating_count": 89,
-      "seller": "سمید تویز",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 780000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.5,
+      "rating_count": 34,
+      "seller": "اسباب بازی نیما",
       "rank": 4,
       "available": true,
       "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
+        "فروشنده معتبر",
+        "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "حیوانات خانگی"
       },
       "supplier": {
-        "name": "سمید تویز",
-        "url": "https://www.digikala.com/seller/FK3FE/"
+        "name": "افی تویز",
+        "url": "https://www.digikala.com/seller/HA2V6/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -38279,10 +38247,10 @@
       "title": "تشویقی گربه مدل کت نیپ مدل موش پردار وزن 50 گرم",
       "url": "https://www.digikala.com/product/dkp-22159939/تشویقی-گربه-مدل-کت-نیپ-مدل-موش-پردار-وزن-50-گرم",
       "image": "https://dkstatics-public.digikala.com/digikala-products/62e60f1017cbd18cb51e5dd9269217a471d693ee_1783252802.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 197200,
       "list_price": 290000,
       "discount_percent": 32,
@@ -38300,7 +38268,10 @@
       "raw_ref": {
         "query": "لوازم حیوانات خانگی"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "پتی کتی",
+        "url": "https://www.digikala.com/seller/EED2N/"
+      },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
@@ -38317,7 +38288,7 @@
       "brand": "خونه خاص",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 869000,
       "list_price": null,
       "discount_percent": 0,
@@ -38345,37 +38316,37 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "2994346",
-      "title": "پارک حیوانات خانگی مدل 0100",
-      "url": "https://www.digikala.com/product/dkp-2994346/پارک-حیوانات-خانگی-مدل-0100",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/55b7a2ec0cf0fe8bb805faea1fd8ecc89cd53018_1789375218.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "13942857",
+      "title": "فیگور مدل حیوانات اهلی و وحشی و پرندگان بسته 25 عددی",
+      "url": "https://www.digikala.com/product/dkp-13942857/فیگور-مدل-حیوانات-اهلی-و-وحشی-و-پرندگان-بسته-25-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b8fc4be4a82520c8dcf18b88a08fd4ecb0c237fc_1703944857.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 2048830,
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 1178160,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4,
-      "rating_count": 62,
-      "seller": "بازرگانی کالادون",
+      "rating_count": 86,
+      "seller": "فکرچین",
       "rank": 5,
       "available": true,
       "badges": [
-        "انبار دیجی‌کالا",
+        "ارسال توسط فروشنده",
         "فروشنده معتبر",
-        "تنها 1 عدد در انبار باقی مانده"
+        "بهترین قیمت در ۳۰ روز گذشته"
       ],
       "raw_ref": {
         "query": "حیوانات خانگی"
       },
       "supplier": {
-        "name": "بازرگانی کالادون",
-        "url": "https://www.digikala.com/seller/CRPYG/"
+        "name": "فکرچین",
+        "url": "https://www.digikala.com/seller/CCJYV/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -38558,7 +38529,7 @@
       "brand": "دلی",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 599990,
       "list_price": 750000,
       "discount_percent": 20,
@@ -38592,10 +38563,10 @@
       "title": "مکمل غذای سگ و گربه بن زا پت مدل P1 وزن 12 گرم بسته 24 عددی",
       "url": "https://www.digikala.com/product/dkp-21971395/مکمل-غذای-سگ-و-گربه-بن-زا-پت-مدل-p1-وزن-12-گرم-بسته-24-عددی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/5da2f0b7719dae4db1ca78bb0a0ffd4f6f6714d0_1789380225.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "بن زا",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 2900000,
       "list_price": null,
       "discount_percent": 0,
@@ -38611,47 +38582,50 @@
       "raw_ref": {
         "query": "لوازم حیوانات خانگی"
       },
+      "supplier": {
+        "name": "صاشکو",
+        "url": "https://www.digikala.com/seller/ENAE6/"
+      },
       "signals": {
-        "price_change_pct": null,
-        "rank_change": null,
-        "is_new": true
+        "price_change_pct": 0,
+        "rank_change": 0,
+        "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "22178242",
-      "title": "فیگور طرح حیوانات اهلی و وحشی مدل سگ کد 1831 ارتفاع 8 سانتی‌متر",
-      "url": "https://www.digikala.com/product/dkp-22178242/فیگور-طرح-حیوانات-اهلی-و-وحشی-مدل-سگ-کد-1831-ارتفاع-8-سانتیمتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/4f849d69f778c88e64878f358935b054384bfee8_1783430394.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "2994346",
+      "title": "پارک حیوانات خانگی مدل 0100",
+      "url": "https://www.digikala.com/product/dkp-2994346/پارک-حیوانات-خانگی-مدل-0100",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/55b7a2ec0cf0fe8bb805faea1fd8ecc89cd53018_1789375218.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 330000,
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 2048830,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 5,
-      "rating_count": 2,
-      "seller": "تامین کالای ملودی",
+      "rating": 4,
+      "rating_count": 62,
+      "seller": "بازرگانی کالادون",
       "rank": 6,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده",
+        "انبار دیجی‌کالا",
         "فروشنده معتبر",
-        "تنها 1 عدد در انبار باقی مانده",
-        "بهترین قیمت در ۳۰ روز گذشته"
+        "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "حیوانات خانگی"
       },
       "supplier": {
-        "name": "تامین کالای ملودی",
-        "url": "https://www.digikala.com/seller/A2REW/"
+        "name": "بازرگانی کالادون",
+        "url": "https://www.digikala.com/seller/CRPYG/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -2,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -38870,7 +38844,7 @@
       "brand": null,
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 5499000,
       "list_price": 6200000,
       "discount_percent": 11,
@@ -38897,41 +38871,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "11475048",
-      "title": "فیگور مدل حیوانات Wild Animal بسته 9 عددی",
-      "url": "https://www.digikala.com/product/dkp-11475048/فیگور-مدل-حیوانات-wild-animal-بسته-9-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/12e34a4d208bb62c43b923a32bdc28a23cb7eff1_1685272145.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "pets",
-      "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-17T02:43:10.410Z",
-      "price": 474750,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4,
-      "rating_count": 8,
-      "seller": "شینکان",
-      "rank": 6,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "حیوانات خانگی"
-      },
-      "supplier": {
-        "name": "پکاوج",
-        "url": "https://www.digikala.com/seller/A7Z5J/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "86754",
       "title": "استند لوازم التحریر صدف 2 مدل St 2020",
       "url": "https://www.digikala.com/product/dkp-86754/استند-لوازم-التحریر-صدف-2-مدل-st-2020",
@@ -38939,7 +38878,7 @@
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 765000,
       "list_price": null,
       "discount_percent": 0,
@@ -38967,35 +38906,37 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "10620107",
-      "title": "فیگور مدل حیوانات مجموعه 5 عددی",
-      "url": "https://www.digikala.com/product/dkp-10620107/فیگور-مدل-حیوانات-مجموعه-5-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/65c1401ca11e4e691d1ba60cbc90b487e6dc7499_1675615817.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "6637409",
+      "title": "فیگور حیوانات جنگل جی اف ال مجموعه 12 عددی",
+      "url": "https://www.digikala.com/product/dkp-6637409/فیگور-حیوانات-جنگل-مدل-animal-kingdom-جی-اف-ال-مجموعه-12-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/f6977549369f5f9e5e2e118542655c860f94e4d6_1633433918.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 709990,
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 2343270,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 4.3,
-      "rating_count": 65,
-      "seller": "اسباب بازی نیما",
+      "rating": 4.4,
+      "rating_count": 89,
+      "seller": "بازی با کیدز",
       "rank": 7,
       "available": true,
       "badges": [
-        "فروشنده معتبر"
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر",
+        "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "حیوانات خانگی"
       },
       "supplier": {
-        "name": "پکاوج",
-        "url": "https://www.digikala.com/seller/A7Z5J/"
+        "name": "سمید تویز",
+        "url": "https://www.digikala.com/seller/FK3FE/"
       },
       "signals": {
-        "price_change_pct": 1.57,
-        "rank_change": -2,
+        "price_change_pct": -9.87,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -39276,10 +39217,10 @@
       "title": "تشویقی سگ تیدبیت مدل 001 با طعم گوشت گاو وزن 65 گرم بسته 10 عددی",
       "url": "https://www.digikala.com/product/dkp-6586129/تشویقی-سگ-تیدبیت-مدل-001-با-طعم-گوشت-گاو-وزن-65-گرم-بسته-10-عددی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/802a96e0d7be0b01c9624935ecaabb95b11503ed_1783323415.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "تیدبیت",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 225540,
       "list_price": null,
       "discount_percent": 0,
@@ -39296,7 +39237,10 @@
       "raw_ref": {
         "query": "لوازم حیوانات خانگی"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "بازرگانی کالادون",
+        "url": "https://www.digikala.com/seller/CRPYG/"
+      },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
@@ -39349,7 +39293,7 @@
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 290000,
       "list_price": null,
       "discount_percent": 0,
@@ -39380,33 +39324,31 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "22178166",
-      "title": "فیگور طرح حیوانات اهلی و وحشی مدل سگ کد 1825 ارتفاع 6 سانتی‌متر",
-      "url": "https://www.digikala.com/product/dkp-22178166/فیگور-طرح-حیوانات-اهلی-و-وحشی-مدل-سگ-کد-1825-ارتفاع-6-سانتیمتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/013ffe4bd0f35bf009f8094bb3e25cb385330ab8_1783429821.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "11475048",
+      "title": "فیگور مدل حیوانات Wild Animal بسته 9 عددی",
+      "url": "https://www.digikala.com/product/dkp-11475048/فیگور-مدل-حیوانات-wild-animal-بسته-9-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/12e34a4d208bb62c43b923a32bdc28a23cb7eff1_1685272145.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 432800,
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 474750,
       "list_price": null,
       "discount_percent": 0,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "اطلس تویز",
+      "rating": 4,
+      "rating_count": 8,
+      "seller": "شینکان",
       "rank": 8,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 1 عدد در انبار باقی مانده",
-        "بهترین قیمت در ۳۰ روز گذشته"
+        "ارسال توسط فروشنده"
       ],
       "raw_ref": {
         "query": "حیوانات خانگی"
       },
       "supplier": {
-        "name": "جستر",
-        "url": "https://www.digikala.com/seller/C3KWA/"
+        "name": "پکاوج",
+        "url": "https://www.digikala.com/seller/A7Z5J/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -39528,7 +39470,7 @@
       "brand": null,
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 2501180,
       "list_price": 2720000,
       "discount_percent": 8,
@@ -39545,6 +39487,7 @@
       "raw_ref": {
         "query": "لوازم حیوانات خانگی"
       },
+      "supplier": {},
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
@@ -39554,55 +39497,55 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "21980995",
-      "title": "استند لوازم اداری رومیزی مدل نگهدارنده ماژیک وایت برد",
-      "url": "https://www.digikala.com/product/dkp-21980995/استند-لوازم-اداری-رومیزی-مدل-نگهدارنده-ماژیک-وایت-برد",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e9f327db1197ce44e4c4add8d46af6c5cccfad7c_1781023514.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "14046174",
+      "title": "استند لوازم اداری رومیزی مدل CH06-4",
+      "url": "https://www.digikala.com/product/dkp-14046174/استند-لوازم-اداری-رومیزی-مدل-ch06-4",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/cef9b816c25eb36f304def172482369dc60087fc_1704871347.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 715000,
-      "list_price": 1100000,
-      "discount_percent": 35,
-      "rating": 4,
-      "rating_count": 8,
-      "seller": "لوازم تحریر سادات",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 8800000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.2,
+      "rating_count": 10,
+      "seller": "کایزالا هوم ",
       "rank": 8,
       "available": true,
       "badges": [
-        "فروش ویژه",
+        "ارسال توسط فروشنده",
         "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "لوازم"
       },
       "supplier": {
-        "name": "لوازم تحریر سادات",
-        "url": "https://www.digikala.com/seller/CVRKK/"
+        "name": "کایزالا هوم ",
+        "url": "https://www.digikala.com/seller/ERART/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": 1,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "22178203",
-      "title": "فیگور طرح حیوانات اهلی و وحشی مدل سگ کد 1828 ارتفاع 6 سانتی‌متر",
-      "url": "https://www.digikala.com/product/dkp-22178203/فیگور-طرح-حیوانات-اهلی-و-وحشی-مدل-سگ-کد-1828-ارتفاع-6-سانتیمتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/fa5b50ed88c96f01ff5110c0464e1f97dfa7016c_1783430113.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "22178242",
+      "title": "فیگور طرح حیوانات اهلی و وحشی مدل سگ کد 1831 ارتفاع 8 سانتی‌متر",
+      "url": "https://www.digikala.com/product/dkp-22178242/فیگور-طرح-حیوانات-اهلی-و-وحشی-مدل-سگ-کد-1831-ارتفاع-8-سانتیمتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/4f849d69f778c88e64878f358935b054384bfee8_1783430394.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 385000,
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 330000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": null,
-      "rating_count": 0,
+      "rating": 5,
+      "rating_count": 2,
       "seller": "تامین کالای ملودی",
       "rank": 9,
       "available": true,
@@ -39618,6 +39561,42 @@
       "supplier": {
         "name": "تامین کالای ملودی",
         "url": "https://www.digikala.com/seller/A2REW/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -3,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "21980995",
+      "title": "استند لوازم اداری رومیزی مدل نگهدارنده ماژیک وایت برد",
+      "url": "https://www.digikala.com/product/dkp-21980995/استند-لوازم-اداری-رومیزی-مدل-نگهدارنده-ماژیک-وایت-برد",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e9f327db1197ce44e4c4add8d46af6c5cccfad7c_1781023514.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "pets",
+      "category_label": "حیوانات خانگی",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 715000,
+      "list_price": 1100000,
+      "discount_percent": 35,
+      "rating": 4,
+      "rating_count": 8,
+      "seller": "لوازم تحریر سادات",
+      "rank": 9,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "لوازم"
+      },
+      "supplier": {
+        "name": "لوازم تحریر سادات",
+        "url": "https://www.digikala.com/seller/CVRKK/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -39834,10 +39813,10 @@
       "title": "غذای خشک کاسکو تاپ فید مدل Daily Pellet وزن 1 کیلوگرم",
       "url": "https://www.digikala.com/product/dkp-365463/غذای-خشک-کاسکو-تاپ-فید-مدل-daily-pellet-وزن-1-کیلوگرم",
       "image": "https://dkstatics-public.digikala.com/digikala-products/de8dcf0258c651602653d54707311eed902c473c_1786453187.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "تاپ فید",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 569000,
       "list_price": 660000,
       "discount_percent": 14,
@@ -39855,41 +39834,9 @@
       "raw_ref": {
         "query": "لوازم حیوانات خانگی"
       },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "14046174",
-      "title": "استند لوازم اداری رومیزی مدل CH06-4",
-      "url": "https://www.digikala.com/product/dkp-14046174/استند-لوازم-اداری-رومیزی-مدل-ch06-4",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/cef9b816c25eb36f304def172482369dc60087fc_1704871347.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "pets",
-      "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 8800000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.2,
-      "rating_count": 10,
-      "seller": "کایزالا هوم ",
-      "rank": 9,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "لوازم"
-      },
       "supplier": {
-        "name": "کایزالا هوم ",
-        "url": "https://www.digikala.com/seller/ERART/"
+        "name": "پت آباد",
+        "url": "https://www.digikala.com/seller/petabad/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -39900,36 +39847,35 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "22178228",
-      "title": "فیگور طرح حیوانات اهلی و وحشی مدل سگ کد 1830 ارتفاع 6 سانتی‌متر",
-      "url": "https://www.digikala.com/product/dkp-22178228/فیگور-طرح-حیوانات-اهلی-و-وحشی-مدل-سگ-کد-1830-ارتفاع-6-سانتیمتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/447e791e1f1c061b7db42afec1014c83e917c1c8_1783430291.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "10620107",
+      "title": "فیگور مدل حیوانات مجموعه 5 عددی",
+      "url": "https://www.digikala.com/product/dkp-10620107/فیگور-مدل-حیوانات-مجموعه-5-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/65c1401ca11e4e691d1ba60cbc90b487e6dc7499_1675615817.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 440000,
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 709990,
       "list_price": null,
       "discount_percent": 0,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "اطلس تویز",
+      "rating": 4.3,
+      "rating_count": 65,
+      "seller": "اسباب بازی نیما",
       "rank": 10,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 1 عدد در انبار باقی مانده"
+        "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "حیوانات خانگی"
       },
       "supplier": {
-        "name": "جستر",
-        "url": "https://www.digikala.com/seller/C3KWA/"
+        "name": "پکاوج",
+        "url": "https://www.digikala.com/seller/A7Z5J/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -40040,10 +39986,10 @@
       "title": "تشویقی پرندگان مدل My Bird وزن 60 گرم",
       "url": "https://www.digikala.com/product/dkp-10299574/تشویقی-پرندگان-مدل-my-bird-وزن-60-گرم",
       "image": "https://dkstatics-public.digikala.com/digikala-products/bf9fc03af9018dd8ae90b5f8b294275d00de29f8_1784551118.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 108000,
       "list_price": null,
       "discount_percent": 0,
@@ -40059,7 +40005,10 @@
       "raw_ref": {
         "query": "لوازم حیوانات خانگی"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "پت شاپ بردیا",
+        "url": "https://www.digikala.com/seller/ENHHD/"
+      },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
@@ -40069,72 +40018,74 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "4057293",
-      "title": "استند لوازم اداری رومیزی مدل S900",
-      "url": "https://www.digikala.com/product/dkp-4057293/استند-لوازم-اداری-رومیزی-مدل-s900",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/c4ca8474b86fb7220580d95848b53caf8aff5b86_1608666898.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "20288730",
+      "title": "استند لوازم اداری رومیزی چرم عطارد مدل ED04",
+      "url": "https://www.digikala.com/product/dkp-20288730/استند-لوازم-اداری-رومیزی-چرم-عطارد-مدل-ed04",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b947b21bda11c79f26c537a21713b9eec4bfdca4_1756453505.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "چرم عطارد",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 405000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.1,
-      "rating_count": 804,
-      "seller": "اٌپاتان",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 989000,
+      "list_price": 1490000,
+      "discount_percent": 34,
+      "rating": 4.2,
+      "rating_count": 34,
+      "seller": " چرم عطارد",
       "rank": 10,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده"
+        "فروش ویژه",
+        "فروشنده معتبر",
+        "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "لوازم"
       },
       "supplier": {
-        "name": "اٌپاتان",
-        "url": "https://www.digikala.com/seller/H33NA/"
+        "name": " چرم عطارد",
+        "url": "https://www.digikala.com/seller/AU3MA/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": 3,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "529314",
-      "title": "ست فیگور حیوانات جی اف ال مدل 16088A",
-      "url": "https://www.digikala.com/product/dkp-529314/ست-فیگور-حیوانات-جی-اف-ال-مدل-16088a",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/3115818.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "22178166",
+      "title": "فیگور طرح حیوانات اهلی و وحشی مدل سگ کد 1825 ارتفاع 6 سانتی‌متر",
+      "url": "https://www.digikala.com/product/dkp-22178166/فیگور-طرح-حیوانات-اهلی-و-وحشی-مدل-سگ-کد-1825-ارتفاع-6-سانتیمتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/013ffe4bd0f35bf009f8094bb3e25cb385330ab8_1783429821.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 2499900,
-      "list_price": 2998000,
-      "discount_percent": 17,
-      "rating": 4.3,
-      "rating_count": 167,
-      "seller": "سمید تویز",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 432800,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "اطلس تویز",
       "rank": 11,
       "available": true,
       "badges": [
-        "فروش ویژه",
         "ارسال توسط فروشنده",
-        "فروشنده معتبر"
+        "تنها 1 عدد در انبار باقی مانده",
+        "بهترین قیمت در ۳۰ روز گذشته"
       ],
       "raw_ref": {
         "query": "حیوانات خانگی"
       },
       "supplier": {
-        "name": "سمید تویز",
-        "url": "https://www.digikala.com/seller/FK3FE/"
+        "name": "جستر",
+        "url": "https://www.digikala.com/seller/C3KWA/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -40386,10 +40337,10 @@
       "title": "بلوک مینرال پرنده مدل B.M05 وزن 500 گرم مجموعه 5 عددی",
       "url": "https://www.digikala.com/product/dkp-10859503/بلوک-مینرال-پرنده-مدل-bm05-وزن-500-گرم-مجموعه-5-عددی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/db685ff4276004c367cba961cf49eb90f563c692_1678349506.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 107700,
       "list_price": null,
       "discount_percent": 0,
@@ -40405,7 +40356,10 @@
       "raw_ref": {
         "query": "لوازم حیوانات خانگی"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "بازرگانی سام گلد",
+        "url": "https://www.digikala.com/seller/JG6ZN/"
+      },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
@@ -40422,7 +40376,7 @@
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 350000,
       "list_price": 380000,
       "discount_percent": 8,
@@ -40446,7 +40400,80 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 3,
+        "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "22178203",
+      "title": "فیگور طرح حیوانات اهلی و وحشی مدل سگ کد 1828 ارتفاع 6 سانتی‌متر",
+      "url": "https://www.digikala.com/product/dkp-22178203/فیگور-طرح-حیوانات-اهلی-و-وحشی-مدل-سگ-کد-1828-ارتفاع-6-سانتیمتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/fa5b50ed88c96f01ff5110c0464e1f97dfa7016c_1783430113.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "pets",
+      "category_label": "حیوانات خانگی",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 385000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "تامین کالای ملودی",
+      "rank": 12,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر",
+        "تنها 1 عدد در انبار باقی مانده",
+        "بهترین قیمت در ۳۰ روز گذشته"
+      ],
+      "raw_ref": {
+        "query": "حیوانات خانگی"
+      },
+      "supplier": {
+        "name": "تامین کالای ملودی",
+        "url": "https://www.digikala.com/seller/A2REW/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -3,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "4057293",
+      "title": "استند لوازم اداری رومیزی مدل S900",
+      "url": "https://www.digikala.com/product/dkp-4057293/استند-لوازم-اداری-رومیزی-مدل-s900",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/c4ca8474b86fb7220580d95848b53caf8aff5b86_1608666898.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "pets",
+      "category_label": "حیوانات خانگی",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 405000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.1,
+      "rating_count": 804,
+      "seller": "اٌپاتان",
+      "rank": 12,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "لوازم"
+      },
+      "supplier": {
+        "name": "اٌپاتان",
+        "url": "https://www.digikala.com/seller/H33NA/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -40559,10 +40586,10 @@
       "title": "غذای خشک خرگوش تاپ فید مدل Rabbit Daily PelletFood وزن 1 کیلوگرم",
       "url": "https://www.digikala.com/product/dkp-7504132/غذای-خشک-خرگوش-تاپ-فید-مدل-rabbit-daily-pelletfood-وزن-1-کیلوگرم",
       "image": "https://dkstatics-public.digikala.com/digikala-products/83aaf53602edabf9b610871c3e39715446cbc33a_1785146365.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "تاپ فید",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 499000,
       "list_price": 580000,
       "discount_percent": 14,
@@ -40580,7 +40607,10 @@
       "raw_ref": {
         "query": "لوازم حیوانات خانگی"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "پت آباد",
+        "url": "https://www.digikala.com/seller/petabad/"
+      },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
@@ -40624,87 +40654,14 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "4543793",
-      "title": "پارک حیوانات خانگی مدل 60-6",
-      "url": "https://www.digikala.com/product/dkp-4543793/پارک-حیوانات-خانگی-مدل-60-6",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/a8a7a8551d8fa067d93c4d89611099bab0b2d631_1614162361.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "22178228",
+      "title": "فیگور طرح حیوانات اهلی و وحشی مدل سگ کد 1830 ارتفاع 6 سانتی‌متر",
+      "url": "https://www.digikala.com/product/dkp-22178228/فیگور-طرح-حیوانات-اهلی-و-وحشی-مدل-سگ-کد-1830-ارتفاع-6-سانتیمتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/447e791e1f1c061b7db42afec1014c83e917c1c8_1783430291.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 1645000,
-      "list_price": 1700000,
-      "discount_percent": 3,
-      "rating": 4,
-      "rating_count": 87,
-      "seller": "بازرگانی پتی",
-      "rank": 12,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر",
-        "بهترین قیمت در ۳۰ روز گذشته"
-      ],
-      "raw_ref": {
-        "query": "حیوانات خانگی"
-      },
-      "supplier": {
-        "name": "بازرگانی کالادون",
-        "url": "https://www.digikala.com/seller/CRPYG/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 6,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "185373",
-      "title": "استند لوازم تحریر دلی کد 38251",
-      "url": "https://www.digikala.com/product/dkp-185373/استند-لوازم-تحریر-دلی-کد-38251",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/1340846.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "دلی",
-      "category_key": "pets",
-      "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 3550000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.3,
-      "rating_count": 53,
-      "seller": "هومان",
-      "rank": 12,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "لوازم"
-      },
-      "supplier": {
-        "name": "هومان",
-        "url": "https://www.digikala.com/seller/5APCW/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "22178361",
-      "title": "فیگور طرح حیوانات اهلی و وحشی مدل سگ کد 1835 ارتفاع 7 سانتی‌متر",
-      "url": "https://www.digikala.com/product/dkp-22178361/فیگور-طرح-حیوانات-اهلی-و-وحشی-مدل-سگ-کد-1835-ارتفاع-7-سانتیمتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/041168704c3d89713fa9a78b52aeb8f686de5023_1783431099.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "pets",
-      "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 440000,
       "list_price": null,
       "discount_percent": 0,
@@ -40726,7 +40683,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -2,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -41047,10 +41004,10 @@
       "title": "غذای جوندگان سانال مدل تشویقی خرگوش و همستر وزن 170 گرم",
       "url": "https://www.digikala.com/product/dkp-16280352/غذای-جوندگان-سانال-مدل-تشویقی-خرگوش-و-همستر-وزن-170-گرم",
       "image": "https://dkstatics-public.digikala.com/digikala-products/a6d8ab276481eca248b8bf261c81d86c45ebf593_1727198478.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "سانال",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 240000,
       "list_price": null,
       "discount_percent": 0,
@@ -41066,7 +41023,10 @@
       "raw_ref": {
         "query": "لوازم حیوانات خانگی"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "پتشاپ حیوانات فراز",
+        "url": "https://www.digikala.com/seller/FWZ7C/"
+      },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
@@ -41076,69 +41036,103 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "20288730",
-      "title": "استند لوازم اداری رومیزی چرم عطارد مدل ED04",
-      "url": "https://www.digikala.com/product/dkp-20288730/استند-لوازم-اداری-رومیزی-چرم-عطارد-مدل-ed04",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b947b21bda11c79f26c537a21713b9eec4bfdca4_1756453505.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "چرم عطارد",
+      "source_id": "2975988",
+      "title": "استند لوازم اداری رومیزی مدل K500",
+      "url": "https://www.digikala.com/product/dkp-2975988/استند-لوازم-اداری-رومیزی-مدل-k500",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/121880737.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 989000,
-      "list_price": 1490000,
-      "discount_percent": 34,
-      "rating": 4.2,
-      "rating_count": 34,
-      "seller": " چرم عطارد",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 1380000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.9,
+      "rating_count": 272,
+      "seller": "اٌپاتان",
       "rank": 13,
       "available": true,
       "badges": [
-        "فروش ویژه",
-        "فروشنده معتبر",
-        "تنها 1 عدد در انبار باقی مانده"
+        "ارسال توسط فروشنده"
       ],
       "raw_ref": {
         "query": "لوازم"
       },
       "supplier": {
-        "name": " چرم عطارد",
-        "url": "https://www.digikala.com/seller/AU3MA/"
+        "name": "اٌپاتان",
+        "url": "https://www.digikala.com/seller/H33NA/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -2,
+        "rank_change": 1,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "22407291",
-      "title": "فیگور طرح حیوانات اهلی و وحشی مدل سگ کد 1880 ارتفاع 8 سانتی‌متر",
-      "url": "https://www.digikala.com/product/dkp-22407291/فیگور-طرح-حیوانات-اهلی-و-وحشی-مدل-سگ-کد-1880-ارتفاع-8-سانتیمتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/5809cf73eb2ce874297811d330ec12c1e9db8163_1785616706.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "529314",
+      "title": "ست فیگور حیوانات جی اف ال مدل 16088A",
+      "url": "https://www.digikala.com/product/dkp-529314/ست-فیگور-حیوانات-جی-اف-ال-مدل-16088a",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/3115818.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 360000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "برترکالا",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 2499900,
+      "list_price": 2998000,
+      "discount_percent": 17,
+      "rating": 4.3,
+      "rating_count": 167,
+      "seller": "سمید تویز",
       "rank": 14,
       "available": true,
       "badges": [
-        "تنها 1 عدد در انبار باقی مانده",
-        "بهترین قیمت در ۳۰ روز گذشته"
+        "فروش ویژه",
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "حیوانات خانگی"
       },
       "supplier": {
-        "name": "جستر",
-        "url": "https://www.digikala.com/seller/C3KWA/"
+        "name": "سمید تویز",
+        "url": "https://www.digikala.com/seller/FK3FE/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -3,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "185373",
+      "title": "استند لوازم تحریر دلی کد 38251",
+      "url": "https://www.digikala.com/product/dkp-185373/استند-لوازم-تحریر-دلی-کد-38251",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/1340846.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "دلی",
+      "category_key": "pets",
+      "category_label": "حیوانات خانگی",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 3550000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.3,
+      "rating_count": 53,
+      "seller": "هومان",
+      "rank": 14,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "لوازم"
+      },
+      "supplier": {
+        "name": "هومان",
+        "url": "https://www.digikala.com/seller/5APCW/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -41538,10 +41532,10 @@
       "title": "سنگ کلسیم جوندگان مدل C-J-0001 وزن 100 گرم",
       "url": "https://www.digikala.com/product/dkp-4063149/سنگ-کلسیم-جوندگان-مدل-c-j-0001-وزن-100-گرم",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e17000e9e28d4a79b656b9ba430f8ed2fb70976f_1608722384.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 52990,
       "list_price": null,
       "discount_percent": 0,
@@ -41554,7 +41548,10 @@
       "raw_ref": {
         "query": "لوازم حیوانات خانگی"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "یوکی هیمه",
+        "url": "https://www.digikala.com/seller/HE59K/"
+      },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
@@ -41564,71 +41561,38 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "2975988",
-      "title": "استند لوازم اداری رومیزی مدل K500",
-      "url": "https://www.digikala.com/product/dkp-2975988/استند-لوازم-اداری-رومیزی-مدل-k500",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/121880737.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "4543793",
+      "title": "پارک حیوانات خانگی مدل 60-6",
+      "url": "https://www.digikala.com/product/dkp-4543793/پارک-حیوانات-خانگی-مدل-60-6",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/a8a7a8551d8fa067d93c4d89611099bab0b2d631_1614162361.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 1380000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.9,
-      "rating_count": 272,
-      "seller": "اٌپاتان",
-      "rank": 14,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "لوازم"
-      },
-      "supplier": {
-        "name": "اٌپاتان",
-        "url": "https://www.digikala.com/seller/H33NA/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "22178335",
-      "title": "فیگور طرح حیوانات اهلی و وحشی مدل سگ کد 1834 ارتفاع 7 سانتی‌متر",
-      "url": "https://www.digikala.com/product/dkp-22178335/فیگور-طرح-حیوانات-اهلی-و-وحشی-مدل-سگ-کد-1834-ارتفاع-7-سانتیمتر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/8aa61bcab38e38c862a51b4a422905debd5cc8b1_1783430990.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "pets",
-      "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
-      "price": 326990,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "اطلس تویز",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 1645000,
+      "list_price": 1700000,
+      "discount_percent": 3,
+      "rating": 4,
+      "rating_count": 87,
+      "seller": "بازرگانی پتی",
       "rank": 15,
       "available": true,
       "badges": [
+        "فروش ویژه",
         "ارسال توسط فروشنده",
-        "تنها 1 عدد در انبار باقی مانده"
+        "فروشنده معتبر",
+        "بهترین قیمت در ۳۰ روز گذشته"
       ],
       "raw_ref": {
         "query": "حیوانات خانگی"
       },
       "supplier": {
-        "name": "تامین کالای ملودی",
-        "url": "https://www.digikala.com/seller/A2REW/"
+        "name": "بازرگانی کالادون",
+        "url": "https://www.digikala.com/seller/CRPYG/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -42127,7 +42091,7 @@
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 490000,
       "list_price": 700000,
       "discount_percent": 30,
@@ -42164,7 +42128,7 @@
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 340000,
       "list_price": null,
       "discount_percent": 0,
@@ -42187,6 +42151,42 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "22178361",
+      "title": "فیگور طرح حیوانات اهلی و وحشی مدل سگ کد 1835 ارتفاع 7 سانتی‌متر",
+      "url": "https://www.digikala.com/product/dkp-22178361/فیگور-طرح-حیوانات-اهلی-و-وحشی-مدل-سگ-کد-1835-ارتفاع-7-سانتیمتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/041168704c3d89713fa9a78b52aeb8f686de5023_1783431099.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "pets",
+      "category_label": "حیوانات خانگی",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 440000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "اطلس تویز",
+      "rank": 16,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "حیوانات خانگی"
+      },
+      "supplier": {
+        "name": "جستر",
+        "url": "https://www.digikala.com/seller/C3KWA/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -42575,10 +42575,10 @@
       "title": "تونل سه شاخه بازی سگ و گربه مدل حفره‌دار",
       "url": "https://www.digikala.com/product/dkp-12246393/تونل-سه-شاخه-بازی-سگ-و-گربه-مدل-حفرهدار",
       "image": "https://dkstatics-public.digikala.com/digikala-products/70f9047ffbe5dec6fc7ae40026855efbb36fbeec_1783411212.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 2100000,
       "list_price": null,
       "discount_percent": 0,
@@ -42593,6 +42593,10 @@
       ],
       "raw_ref": {
         "query": "لوازم حیوانات خانگی"
+      },
+      "supplier": {
+        "name": "چپ دست",
+        "url": "https://www.digikala.com/seller/ADDG2/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -42682,7 +42686,7 @@
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 840000,
       "list_price": 1050000,
       "discount_percent": 20,
@@ -42706,6 +42710,42 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "22407291",
+      "title": "فیگور طرح حیوانات اهلی و وحشی مدل سگ کد 1880 ارتفاع 8 سانتی‌متر",
+      "url": "https://www.digikala.com/product/dkp-22407291/فیگور-طرح-حیوانات-اهلی-و-وحشی-مدل-سگ-کد-1880-ارتفاع-8-سانتیمتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/5809cf73eb2ce874297811d330ec12c1e9db8163_1785616706.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "pets",
+      "category_label": "حیوانات خانگی",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 360000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "برترکالا",
+      "rank": 17,
+      "available": true,
+      "badges": [
+        "تنها 1 عدد در انبار باقی مانده",
+        "بهترین قیمت در ۳۰ روز گذشته"
+      ],
+      "raw_ref": {
+        "query": "حیوانات خانگی"
+      },
+      "supplier": {
+        "name": "جستر",
+        "url": "https://www.digikala.com/seller/C3KWA/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -43161,10 +43201,10 @@
       "title": "محلول مولتی ویتامین لاک پشت ویتاماین مدل TRTL حجم 60 میلی لیتر",
       "url": "https://www.digikala.com/product/dkp-3120058/محلول-مولتی-ویتامین-لاک-پشت-ویتاماین-مدل-trtl-حجم-60-میلی-لیتر",
       "image": "https://dkstatics-public.digikala.com/digikala-products/30492232fbb1be181254c037557f013e063fbc58_1784121556.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 353000,
       "list_price": null,
       "discount_percent": 0,
@@ -43181,7 +43221,10 @@
       "raw_ref": {
         "query": "لوازم حیوانات خانگی"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "عنصر تکنیک",
+        "url": "https://www.digikala.com/seller/9ZNUS/"
+      },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
@@ -43235,7 +43278,7 @@
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 203830,
       "list_price": 250500,
       "discount_percent": 19,
@@ -43271,7 +43314,7 @@
       "brand": "تافته",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 360000,
       "list_price": null,
       "discount_percent": 0,
@@ -43290,7 +43333,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -4,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -43535,10 +43578,10 @@
       "title": "اکواریوم دلسا مدل B-101",
       "url": "https://www.digikala.com/product/dkp-1132175/آکواریوم-دلسا-مدل-b-101",
       "image": "https://dkstatics-public.digikala.com/digikala-products/3b9eea480731d900fb0277b1b4f5e3c5c47912a4_1788157445.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "دلسا",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 8000000,
       "list_price": null,
       "discount_percent": 0,
@@ -43554,7 +43597,10 @@
       "raw_ref": {
         "query": "لوازم حیوانات خانگی"
       },
-      "supplier": {},
+      "supplier": {
+        "name": "آکوا سایان",
+        "url": "https://www.digikala.com/seller/GXNF4/"
+      },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
@@ -43571,7 +43617,7 @@
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 395000,
       "list_price": null,
       "discount_percent": 0,
@@ -43594,6 +43640,42 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "22178335",
+      "title": "فیگور طرح حیوانات اهلی و وحشی مدل سگ کد 1834 ارتفاع 7 سانتی‌متر",
+      "url": "https://www.digikala.com/product/dkp-22178335/فیگور-طرح-حیوانات-اهلی-و-وحشی-مدل-سگ-کد-1834-ارتفاع-7-سانتیمتر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/8aa61bcab38e38c862a51b4a422905debd5cc8b1_1783430990.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "pets",
+      "category_label": "حیوانات خانگی",
+      "observed_at": "2026-12-19T14:30:06.961Z",
+      "price": 326990,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "اطلس تویز",
+      "rank": 19,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "حیوانات خانگی"
+      },
+      "supplier": {
+        "name": "تامین کالای ملودی",
+        "url": "https://www.digikala.com/seller/A2REW/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -4,
         "is_new": false
       }
     },
@@ -44090,10 +44172,10 @@
       "title": "پناهگاه ماهیان مدل تونل کت فیش کد GH-51",
       "url": "https://www.digikala.com/product/dkp-14583899/پناهگاه-ماهیان-مدل-تونل-کت-فیش-کد-gh-51",
       "image": "https://dkstatics-public.digikala.com/digikala-products/2005350b976e836febfdc0a1cf7e59544828b223_1708967743.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": null,
+      "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 295000,
       "list_price": null,
       "discount_percent": 0,
@@ -44108,6 +44190,10 @@
       ],
       "raw_ref": {
         "query": "لوازم حیوانات خانگی"
+      },
+      "supplier": {
+        "name": "فلاور سنتر",
+        "url": "https://www.digikala.com/seller/GK4RW/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -44198,7 +44284,7 @@
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 4999900,
       "list_price": 8973600,
       "discount_percent": 44,
@@ -44235,7 +44321,7 @@
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 953700,
       "list_price": 1200000,
       "discount_percent": 21,
@@ -44258,7 +44344,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -4,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -44783,7 +44869,7 @@
       "brand": null,
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 364730,
       "list_price": null,
       "discount_percent": 0,
@@ -44817,7 +44903,7 @@
       "brand": "متفرقه",
       "category_key": "pets",
       "category_label": "حیوانات خانگی",
-      "observed_at": "2026-12-19T14:01:26.847Z",
+      "observed_at": "2026-12-19T14:30:06.961Z",
       "price": 2150000,
       "list_price": null,
       "discount_percent": 0,
