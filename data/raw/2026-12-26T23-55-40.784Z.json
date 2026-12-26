@@ -1,0 +1,165 @@
+{
+  "generated_at": "2026-12-26T23:55:40.784Z",
+  "source": "digikala-mcp",
+  "mode": "rotating",
+  "categories": {
+    "camera": {
+      "label": "دوربین و تجهیزات عکاسی",
+      "queries": [
+        "دوربین عکاسی",
+        "دوربین و تجهیزات عکاسی",
+        "دوربین"
+      ],
+      "results": [
+        {
+          "query": "دوربین عکاسی",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala is temporarily not serving data (rate-limited on their side). Retry the same call in about 15-30 seconds. The failure was recorded for the service owner - no need to report it."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "دوربین و تجهیزات عکاسی",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala is temporarily not serving data (rate-limited on their side). Retry the same call in about 15-30 seconds. The failure was recorded for the service owner - no need to report it."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "دوربین",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala is temporarily limiting how fast we may call it, so this request could not get its turn in time. Retry the same call in about 4 seconds."
+              }
+            ],
+            "isError": true
+          }
+        }
+      ]
+    },
+    "coffee": {
+      "label": "قهوه و تجهیزات",
+      "queries": [
+        "قهوه",
+        "قهوه و تجهیزات"
+      ],
+      "results": [
+        {
+          "query": "قهوه",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala is temporarily not serving data (rate-limited on their side). Retry the same call in about 15-30 seconds. The failure was recorded for the service owner - no need to report it."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "قهوه و تجهیزات",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala is temporarily not serving data (rate-limited on their side). Retry the same call in about 15-30 seconds. The failure was recorded for the service owner - no need to report it."
+              }
+            ],
+            "isError": true
+          }
+        }
+      ]
+    },
+    "bags": {
+      "label": "کیف و اکسسوری",
+      "queries": [
+        "کیف اکسسوری",
+        "کیف و اکسسوری",
+        "کیف"
+      ],
+      "results": [
+        {
+          "query": "کیف اکسسوری",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala is temporarily not serving data (rate-limited on their side). Retry the same call in about 15-30 seconds. The failure was recorded for the service owner - no need to report it."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "کیف و اکسسوری",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala is temporarily limiting how fast we may call it, so this request could not get its turn in time. Retry the same call in about 12 seconds."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "کیف",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala is temporarily not serving data (rate-limited on their side). Retry the same call in about 15-30 seconds. The failure was recorded for the service owner - no need to report it."
+              }
+            ],
+            "isError": true
+          }
+        }
+      ]
+    },
+    "tools": {
+      "label": "ابزار و تجهیزات",
+      "queries": [
+        "ابزار",
+        "ابزار و تجهیزات"
+      ],
+      "results": [
+        {
+          "query": "ابزار",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala did not answer within this call's 20s budget. Retry the same call."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "ابزار و تجهیزات",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala is temporarily not serving data (rate-limited on their side). Retry the same call in about 15-30 seconds. The failure was recorded for the service owner - no need to report it."
+              }
+            ],
+            "isError": true
+          }
+        }
+      ]
+    }
+  }
+}
