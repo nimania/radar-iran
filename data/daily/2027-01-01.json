@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T03:04:40.182Z",
+  "generated_at": "2027-01-01T08:03:40.846Z",
   "count": 6577,
   "collection": {
     "mode": "rotating",
@@ -60378,7 +60378,7 @@
       "brand": "متفرقه",
       "category_key": "food",
       "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 459130,
       "list_price": null,
       "discount_percent": 0,
@@ -60391,7 +60391,7 @@
         "فروشنده معتبر"
       ],
       "raw_ref": {
-        "query": "خوراکی و سوپرمارکت"
+        "query": "مواد غذایی سوپرمارکت"
       },
       "supplier": {
         "name": "سپهر ایران",
@@ -60399,7 +60399,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 4,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -60438,42 +60438,6 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": -1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "9250483",
-      "title": "اسباب بازی سوپر مارکت فروشگاهی مدل رویال",
-      "url": "https://www.digikala.com/product/dkp-9250483/اسباب-بازی-سوپر-مارکت-فروشگاهی-مدل-رویال",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/61babc270d72151aca1b678c3e089e57ecd947ac_1661080938.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "food",
-      "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 3899900,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.6,
-      "rating_count": 275,
-      "seller": "توینو",
-      "rank": 2,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 2 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "مواد غذایی سوپرمارکت"
-      },
-      "supplier": {
-        "name": "توی فکتوری",
-        "url": "https://www.digikala.com/seller/GMFNF/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
         "is_new": false
       }
     },
@@ -60590,6 +60554,77 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "5337396",
+      "title": "مگنت طرح سوپر مارکت مدل 001 مجموعه 10 عددی",
+      "url": "https://www.digikala.com/product/dkp-5337396/مگنت-طرح-سوپر-مارکت-مدل-001-مجموعه-10-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/2eac8d6b54d79ad7582c3a09a924ec4cc9af6e57_1622399584.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "food",
+      "category_label": "خوراکی و سوپرمارکت",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 561370,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.9,
+      "rating_count": 37,
+      "seller": "سپهر ایران",
+      "rank": 2,
+      "available": true,
+      "badges": [
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "مواد غذایی سوپرمارکت"
+      },
+      "supplier": {
+        "name": "سپهر ایران",
+        "url": "https://www.digikala.com/seller/ANUTG/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "9250483",
+      "title": "اسباب بازی سوپر مارکت فروشگاهی مدل رویال",
+      "url": "https://www.digikala.com/product/dkp-9250483/اسباب-بازی-سوپر-مارکت-فروشگاهی-مدل-رویال",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/61babc270d72151aca1b678c3e089e57ecd947ac_1661080938.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "food",
+      "category_label": "خوراکی و سوپرمارکت",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 3899900,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.6,
+      "rating_count": 275,
+      "seller": "توینو",
+      "rank": 3,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "مواد غذایی سوپرمارکت"
+      },
+      "supplier": {
+        "name": "توی فکتوری",
+        "url": "https://www.digikala.com/seller/GMFNF/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "19737749",
       "title": "نظم دهنده خندالو مدل مهندس مواد کد 10015",
       "url": "https://www.digikala.com/product/dkp-19737749/نظم-دهنده-خندالو-مدل-مهندس-مواد-کد-10015",
@@ -60658,41 +60693,6 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": -1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "5337396",
-      "title": "مگنت طرح سوپر مارکت مدل 001 مجموعه 10 عددی",
-      "url": "https://www.digikala.com/product/dkp-5337396/مگنت-طرح-سوپر-مارکت-مدل-001-مجموعه-10-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/2eac8d6b54d79ad7582c3a09a924ec4cc9af6e57_1622399584.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "food",
-      "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 561370,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.9,
-      "rating_count": 37,
-      "seller": "سپهر ایران",
-      "rank": 3,
-      "available": true,
-      "badges": [
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "خوراکی و سوپرمارکت"
-      },
-      "supplier": {
-        "name": "سپهر ایران",
-        "url": "https://www.digikala.com/seller/ANUTG/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 3,
         "is_new": false
       }
     },
@@ -60818,29 +60818,28 @@
       "brand": "متفرقه",
       "category_key": "food",
       "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T02:28:27.070Z",
-      "price": 2745000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 2900000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 3.9,
-      "rating_count": 305,
-      "seller": "جانبی سنتر گناوه",
+      "rating_count": 306,
+      "seller": "مهر امیدان",
       "rank": 4,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 2 عدد در انبار باقی مانده"
+        "فروشنده معتبر"
       ],
       "raw_ref": {
-        "query": "خوراکی و سوپرمارکت"
+        "query": "مواد غذایی سوپرمارکت"
       },
       "supplier": {
         "name": "رانا هوم",
         "url": "https://www.digikala.com/seller/C2RST/"
       },
       "signals": {
-        "price_change_pct": 4.84,
-        "rank_change": 1,
+        "price_change_pct": 5.65,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -60992,28 +60991,27 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "5401025",
-      "title": "مگنت طرح سوپر مارکت مدل 003 مجموعه 10 عددی",
-      "url": "https://www.digikala.com/product/dkp-5401025/مگنت-طرح-سوپر-مارکت-مدل-003-مجموعه-10-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/f500520b416c20ac7cae8afa2203442b7e38f313_1623127656.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "5400953",
+      "title": "مگنت طرح سوپر مارکت مدل 002 مجموعه 10 عددی",
+      "url": "https://www.digikala.com/product/dkp-5400953/مگنت-طرح-سوپر-مارکت-مدل-002-مجموعه-10-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/5cd1c319776b07b8ecc6c6e88131ebf0131c0d27_1623126495.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "food",
       "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 561370,
-      "list_price": 619840,
-      "discount_percent": 9,
-      "rating": 4.1,
-      "rating_count": 10,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 505870,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.5,
+      "rating_count": 4,
       "seller": "سپهر ایران",
       "rank": 5,
       "available": true,
       "badges": [
-        "فروش ویژه",
         "فروشنده معتبر"
       ],
       "raw_ref": {
-        "query": "خوراکی و سوپرمارکت"
+        "query": "مواد غذایی سوپرمارکت"
       },
       "supplier": {
         "name": "سپهر ایران",
@@ -61101,36 +61099,35 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "1482188",
-      "title": "اسباب بازی طرح سوپر مارکت مدل Super Market play set",
-      "url": "https://www.digikala.com/product/dkp-1482188/اسباب-بازی-طرح-سوپر-مارکت-مدل-super-market-play-set",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/110430857.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "5401068",
+      "title": "مگنت طرح سوپر مارکت مدل 004 مجموعه 10 عددی",
+      "url": "https://www.digikala.com/product/dkp-5401068/مگنت-طرح-سوپر-مارکت-مدل-004-مجموعه-10-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/368691feafd83466af1335e59cbd6331a2433aa6_1623128452.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "food",
       "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 2799000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 366920,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.7,
-      "rating_count": 388,
-      "seller": "اسباب بازی نیما",
+      "rating": 3,
+      "rating_count": 3,
+      "seller": "سپهر ایران",
       "rank": 6,
       "available": true,
       "badges": [
-        "فروشنده معتبر",
-        "تنها 1 عدد در انبار باقی مانده"
+        "فروشنده معتبر"
       ],
       "raw_ref": {
-        "query": "خوراکی و سوپرمارکت"
+        "query": "مواد غذایی سوپرمارکت"
       },
       "supplier": {
-        "name": "توی فکتوری",
-        "url": "https://www.digikala.com/seller/GMFNF/"
+        "name": "سپهر ایران",
+        "url": "https://www.digikala.com/seller/ANUTG/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 4,
+        "rank_change": 3,
         "is_new": false
       }
     },
@@ -61281,19 +61278,19 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "5400953",
-      "title": "مگنت طرح سوپر مارکت مدل 002 مجموعه 10 عددی",
-      "url": "https://www.digikala.com/product/dkp-5400953/مگنت-طرح-سوپر-مارکت-مدل-002-مجموعه-10-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/5cd1c319776b07b8ecc6c6e88131ebf0131c0d27_1623126495.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "7051006",
+      "title": "مگنت مدل سوپر مارکت کد 3 مجموعه 5 عددی",
+      "url": "https://www.digikala.com/product/dkp-7051006/مگنت-مدل-سوپر-مارکت-کد-3-مجموعه-5-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/5de494c9b16e8b21d60deaea2fe8e8ed47522c21_1636887892.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "food",
       "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 505870,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 183900,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 4.5,
-      "rating_count": 4,
+      "rating": 2,
+      "rating_count": 1,
       "seller": "سپهر ایران",
       "rank": 7,
       "available": true,
@@ -61301,7 +61298,7 @@
         "فروشنده معتبر"
       ],
       "raw_ref": {
-        "query": "خوراکی و سوپرمارکت"
+        "query": "مواد غذایی سوپرمارکت"
       },
       "supplier": {
         "name": "سپهر ایران",
@@ -61309,7 +61306,43 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 2,
+        "rank_change": 3,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "1482188",
+      "title": "اسباب بازی طرح سوپر مارکت مدل Super Market play set",
+      "url": "https://www.digikala.com/product/dkp-1482188/اسباب-بازی-طرح-سوپر-مارکت-مدل-super-market-play-set",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/110430857.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "food",
+      "category_label": "خوراکی و سوپرمارکت",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 2799000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.7,
+      "rating_count": 388,
+      "seller": "اسباب بازی نیما",
+      "rank": 8,
+      "available": true,
+      "badges": [
+        "فروشنده معتبر",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "مواد غذایی سوپرمارکت"
+      },
+      "supplier": {
+        "name": "توی فکتوری",
+        "url": "https://www.digikala.com/seller/GMFNF/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -61637,19 +61670,19 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "5401068",
-      "title": "مگنت طرح سوپر مارکت مدل 004 مجموعه 10 عددی",
-      "url": "https://www.digikala.com/product/dkp-5401068/مگنت-طرح-سوپر-مارکت-مدل-004-مجموعه-10-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/368691feafd83466af1335e59cbd6331a2433aa6_1623128452.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "7051154",
+      "title": "مگنت طرح سوپر مارکت مدل 5 مجموعه 5 عددی",
+      "url": "https://www.digikala.com/product/dkp-7051154/مگنت-طرح-سوپر-مارکت-مدل-5-مجموعه-5-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b44a214de47ff93ae593d17fe0c0e45e2bfc47d6_1636888620.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "food",
       "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 366920,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 245990,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3,
-      "rating_count": 3,
+      "rating": 3.3,
+      "rating_count": 8,
       "seller": "سپهر ایران",
       "rank": 9,
       "available": true,
@@ -61657,7 +61690,7 @@
         "فروشنده معتبر"
       ],
       "raw_ref": {
-        "query": "خوراکی و سوپرمارکت"
+        "query": "مواد غذایی سوپرمارکت"
       },
       "supplier": {
         "name": "سپهر ایران",
@@ -61666,6 +61699,42 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "5401025",
+      "title": "مگنت طرح سوپر مارکت مدل 003 مجموعه 10 عددی",
+      "url": "https://www.digikala.com/product/dkp-5401025/مگنت-طرح-سوپر-مارکت-مدل-003-مجموعه-10-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/f500520b416c20ac7cae8afa2203442b7e38f313_1623127656.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "food",
+      "category_label": "خوراکی و سوپرمارکت",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 561370,
+      "list_price": 619840,
+      "discount_percent": 9,
+      "rating": 4.1,
+      "rating_count": 10,
+      "seller": "سپهر ایران",
+      "rank": 10,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "مواد غذایی سوپرمارکت"
+      },
+      "supplier": {
+        "name": "سپهر ایران",
+        "url": "https://www.digikala.com/seller/ANUTG/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -5,
         "is_new": false
       }
     },
@@ -61844,41 +61913,6 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "7051006",
-      "title": "مگنت مدل سوپر مارکت کد 3 مجموعه 5 عددی",
-      "url": "https://www.digikala.com/product/dkp-7051006/مگنت-مدل-سوپر-مارکت-کد-3-مجموعه-5-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/5de494c9b16e8b21d60deaea2fe8e8ed47522c21_1636887892.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "food",
-      "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 183900,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 2,
-      "rating_count": 1,
-      "seller": "سپهر ایران",
-      "rank": 10,
-      "available": true,
-      "badges": [
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "خوراکی و سوپرمارکت"
-      },
-      "supplier": {
-        "name": "سپهر ایران",
-        "url": "https://www.digikala.com/seller/ANUTG/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 2,
         "is_new": false
       }
     },
@@ -62138,35 +62172,37 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "7051154",
-      "title": "مگنت طرح سوپر مارکت مدل 5 مجموعه 5 عددی",
-      "url": "https://www.digikala.com/product/dkp-7051154/مگنت-طرح-سوپر-مارکت-مدل-5-مجموعه-5-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b44a214de47ff93ae593d17fe0c0e45e2bfc47d6_1636888620.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "10402481",
+      "title": "اسباب بازی مدل سوپر مارکت",
+      "url": "https://www.digikala.com/product/dkp-10402481/اسباب-بازی-مدل-سوپر-مارکت",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/ad213edc527b6cb13cdb6b38145d879de249fd0f_1673349931.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "food",
       "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 245990,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.3,
-      "rating_count": 8,
-      "seller": "سپهر ایران",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 3485000,
+      "list_price": 4100000,
+      "discount_percent": 15,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "اسباب بازی کپلی",
       "rank": 11,
       "available": true,
       "badges": [
-        "فروشنده معتبر"
+        "فروش ویژه",
+        "تنها 1 عدد در انبار باقی مانده",
+        "بهترین قیمت در ۳۰ روز گذشته"
       ],
       "raw_ref": {
-        "query": "خوراکی و سوپرمارکت"
+        "query": "مواد غذایی سوپرمارکت"
       },
       "supplier": {
-        "name": "سپهر ایران",
-        "url": "https://www.digikala.com/seller/ANUTG/"
+        "name": "اسباب بازی کپلی",
+        "url": "https://www.digikala.com/seller/EKMX7/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 4,
+        "rank_change": 2,
         "is_new": false
       }
     },
@@ -62246,72 +62282,38 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "12187211",
-      "title": "اسباب بازی صندوق فروشگاهی مدل ست سوپرمارکت 008/44",
-      "url": "https://www.digikala.com/product/dkp-12187211/اسباب-بازی-صندوق-فروشگاهی-مدل-ست-سوپرمارکت-00844",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/fbb9e92b79d195150eee220963184ea63adfdf02_1690649639.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "23126895",
+      "title": "اسباب بازی ناب سل مدل سوپرمارکت چرخ دار کد SUPERMARKET PLAY SET DESSERT 3IN1 مجموعه سه در یک",
+      "url": "https://www.digikala.com/product/dkp-23126895/اسباب-بازی-ناب-سل-مدل-53-تکه-سوپرمارکت-چرخ-دار-کد-supermarket-play-set-dessert-3in1-مجموعه-سه-در-یک",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/164c9ee549604ffba1df778d6127a24dca81da91_1794486498.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "ناب سل",
       "category_key": "food",
       "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 3400000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.3,
-      "rating_count": 8,
-      "seller": "مهر امیدان",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 3465000,
+      "list_price": 3850000,
+      "discount_percent": 10,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "نابسل",
       "rank": 12,
       "available": true,
       "badges": [
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "خوراکی و سوپرمارکت"
-      },
-      "supplier": {
-        "name": "توی فکتوری",
-        "url": "https://www.digikala.com/seller/GMFNF/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 4,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "10402481",
-      "title": "اسباب بازی مدل سوپر مارکت",
-      "url": "https://www.digikala.com/product/dkp-10402481/اسباب-بازی-مدل-سوپر-مارکت",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/ad213edc527b6cb13cdb6b38145d879de249fd0f_1673349931.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "food",
-      "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-29T10:45:18.326Z",
-      "price": 3485000,
-      "list_price": 4100000,
-      "discount_percent": 15,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "اسباب بازی کپلی",
-      "rank": 13,
-      "available": true,
-      "badges": [
         "فروش ویژه",
-        "تنها 1 عدد در انبار باقی مانده",
+        "ارسال توسط فروشنده",
+        "تنها 2 عدد در انبار باقی مانده",
         "بهترین قیمت در ۳۰ روز گذشته"
       ],
       "raw_ref": {
-        "query": "خوراکی و سوپرمارکت"
+        "query": "مواد غذایی سوپرمارکت"
       },
       "supplier": {
-        "name": "اسباب بازی کپلی",
-        "url": "https://www.digikala.com/seller/EKMX7/"
+        "name": "نابسل",
+        "url": "https://www.digikala.com/seller/ACD9A/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -4,
+        "rank_change": 3,
         "is_new": false
       }
     },
@@ -62568,7 +62570,7 @@
       "brand": "ایاز",
       "category_key": "food",
       "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 18060000,
       "list_price": null,
       "discount_percent": 0,
@@ -62841,6 +62843,41 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "23412011",
+      "title": "اسباب بازی مدل سبد خرید سوپر مارکتی کودک کد S4",
+      "url": "https://www.digikala.com/product/dkp-23412011/سبد-خرید-سوپر-مارکتی-کودک-کد-s4",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/c085dd3361783a6fbe3cb77e78489bfb323460de_1795981699.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "food",
+      "category_label": "خوراکی و سوپرمارکت",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 890000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "فارا هوم",
+      "rank": 14,
+      "available": true,
+      "badges": [
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "مواد غذایی سوپرمارکت"
+      },
+      "supplier": {
+        "name": "فارا هوم",
+        "url": "https://www.digikala.com/seller/G73YC/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 3,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "22344289",
       "title": "اسباب بازی طرح صندوق فروشگاهی مدل سوپرمارکت",
       "url": "https://www.digikala.com/product/dkp-22344289/اسباب-بازی-صندوق-فروشگاهی-مدل-سوپرمارکت",
@@ -62848,21 +62885,21 @@
       "brand": "متفرقه",
       "category_key": "food",
       "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 18000000,
       "list_price": null,
       "discount_percent": 0,
       "rating": null,
       "rating_count": 0,
       "seller": "نسیم تحول",
-      "rank": 14,
+      "rank": 15,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده",
         "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
-        "query": "خوراکی و سوپرمارکت"
+        "query": "مواد غذایی سوپرمارکت"
       },
       "supplier": {
         "name": "نسیم تحول",
@@ -62870,7 +62907,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 5,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -63085,80 +63122,6 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "7577274",
-      "title": "اسباب بازی بیبی بورن مدل سوپر مارکت",
-      "url": "https://www.digikala.com/product/dkp-7577274/اسباب-بازی-بیبی-بورن-مدل-سوپر-مارکت",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/1aadece0122bc3f284c7bde149ec466b88323631_1642353665.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "بیبی بورن",
-      "category_key": "food",
-      "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 3959900,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.6,
-      "rating_count": 114,
-      "seller": "توینو",
-      "rank": 15,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 2 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "مواد غذایی سوپرمارکت"
-      },
-      "supplier": {
-        "name": "توی فکتوری",
-        "url": "https://www.digikala.com/seller/GMFNF/"
-      },
-      "signals": {
-        "price_change_pct": 16.81,
-        "rank_change": 3,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "23126895",
-      "title": "اسباب بازی ناب سل مدل سوپرمارکت چرخ دار کد SUPERMARKET PLAY SET DESSERT 3IN1 مجموعه سه در یک",
-      "url": "https://www.digikala.com/product/dkp-23126895/اسباب-بازی-ناب-سل-مدل-53-تکه-سوپرمارکت-چرخ-دار-کد-supermarket-play-set-dessert-3in1-مجموعه-سه-در-یک",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/164c9ee549604ffba1df778d6127a24dca81da91_1794486498.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "ناب سل",
-      "category_key": "food",
-      "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 3465000,
-      "list_price": 3850000,
-      "discount_percent": 10,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "نابسل",
-      "rank": 15,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال توسط فروشنده",
-        "تنها 2 عدد در انبار باقی مانده",
-        "بهترین قیمت در ۳۰ روز گذشته"
-      ],
-      "raw_ref": {
-        "query": "خوراکی و سوپرمارکت"
-      },
-      "supplier": {
-        "name": "نابسل",
-        "url": "https://www.digikala.com/seller/ACD9A/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 5,
         "is_new": false
       }
     },
@@ -63414,41 +63377,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "5735021",
-      "title": "سبد سوپرمارکتی کابینت مدل دو طبقه",
-      "url": "https://www.digikala.com/product/dkp-5735021/سبد-سوپرمارکتی-کابینت-مدل-دو-طبقه",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/220b0044494cf4250540fe038d731539e367df50_1626087995.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "food",
-      "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 8900000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "اکسسوری آشپزخانه مطهر",
-      "rank": 16,
-      "available": true,
-      "badges": [
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "مواد غذایی سوپرمارکت"
-      },
-      "supplier": {
-        "name": "اکسسوری آشپزخانه مطهر",
-        "url": "https://www.digikala.com/seller/GPEHE/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "12628665",
       "title": "اسباب بازی صندوق فروشگاهی بیبی بورن مدل سوپرمارکت مجموعه 65 عددی",
       "url": "https://www.digikala.com/product/dkp-12628665/اسباب-بازی-صندوق-فروشگاهی-بیبی-بورن-مدل-سوپرمارکت-مجموعه-65-عددی",
@@ -63486,35 +63414,69 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "23412011",
-      "title": "اسباب بازی مدل سبد خرید سوپر مارکتی کودک کد S4",
-      "url": "https://www.digikala.com/product/dkp-23412011/سبد-خرید-سوپر-مارکتی-کودک-کد-s4",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/c085dd3361783a6fbe3cb77e78489bfb323460de_1795981699.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "3378166",
+      "title": "تابلو ال ای دی ایاز طرح سوپر مارکت کد 602R",
+      "url": "https://www.digikala.com/product/dkp-3378166/تابلو-ال-ای-دی-آیاز-طرح-سوپر-مارکت-کد-602r",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/011eb51ee84feb4fc933a0f32a013fe4e67895a1_1599828308.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "ایاز",
       "category_key": "food",
       "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 890000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 18060000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": null,
-      "rating_count": 0,
-      "seller": "فارا هوم",
-      "rank": 17,
+      "rating": 3,
+      "rating_count": 1,
+      "seller": "شاپ آیاز",
+      "rank": 16,
       "available": true,
-      "badges": [
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
+      "badges": [],
       "raw_ref": {
-        "query": "خوراکی و سوپرمارکت"
+        "query": "مواد غذایی سوپرمارکت"
       },
       "supplier": {
-        "name": "فارا هوم",
-        "url": "https://www.digikala.com/seller/G73YC/"
+        "name": "شاپ آیاز",
+        "url": "https://www.digikala.com/seller/9PEUH/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -3,
+        "rank_change": 3,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "7577274",
+      "title": "اسباب بازی بیبی بورن مدل سوپر مارکت",
+      "url": "https://www.digikala.com/product/dkp-7577274/اسباب-بازی-بیبی-بورن-مدل-سوپر-مارکت",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/1aadece0122bc3f284c7bde149ec466b88323631_1642353665.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "بیبی بورن",
+      "category_key": "food",
+      "category_label": "خوراکی و سوپرمارکت",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 3959900,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.6,
+      "rating_count": 114,
+      "seller": "توینو",
+      "rank": 17,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "تنها 2 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "مواد غذایی سوپرمارکت"
+      },
+      "supplier": {
+        "name": "توی فکتوری",
+        "url": "https://www.digikala.com/seller/GMFNF/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -63896,6 +63858,41 @@
       "signals": {
         "price_change_pct": -5.37,
         "rank_change": 3,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "5735021",
+      "title": "سبد سوپرمارکتی کابینت مدل دو طبقه",
+      "url": "https://www.digikala.com/product/dkp-5735021/سبد-سوپرمارکتی-کابینت-مدل-دو-طبقه",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/220b0044494cf4250540fe038d731539e367df50_1626087995.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "food",
+      "category_label": "خوراکی و سوپرمارکت",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 8900000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": null,
+      "rating_count": 0,
+      "seller": "اکسسوری آشپزخانه مطهر",
+      "rank": 18,
+      "available": true,
+      "badges": [
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "مواد غذایی سوپرمارکت"
+      },
+      "supplier": {
+        "name": "اکسسوری آشپزخانه مطهر",
+        "url": "https://www.digikala.com/seller/GPEHE/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -64442,39 +64439,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "3378166",
-      "title": "تابلو ال ای دی ایاز طرح سوپر مارکت کد 602R",
-      "url": "https://www.digikala.com/product/dkp-3378166/تابلو-ال-ای-دی-آیاز-طرح-سوپر-مارکت-کد-602r",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/011eb51ee84feb4fc933a0f32a013fe4e67895a1_1599828308.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "ایاز",
-      "category_key": "food",
-      "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-27T08:40:30.918Z",
-      "price": 18060000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3,
-      "rating_count": 1,
-      "seller": "شاپ آیاز",
-      "rank": 19,
-      "available": true,
-      "badges": [],
-      "raw_ref": {
-        "query": "مواد غذایی سوپرمارکت"
-      },
-      "supplier": {
-        "name": "شاپ آیاز",
-        "url": "https://www.digikala.com/seller/9PEUH/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -3,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "21563622",
       "title": "گرانولا اجیلی 50 درصد مغزهای خوراکی و مویز بانی بار - 380 گرم بسته 3 عددی",
       "url": "https://www.digikala.com/product/dkp-21563622/گرانولا-آجیلی-50-درصد-مغزهای-خوراکی-و-مویز-بانی-بار-380-گرم-بسته-3-عددی",
@@ -64966,6 +64930,76 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "19933679",
+      "title": "ست 12 تکه اسباب بازی فست فود مدل TSMA",
+      "url": "https://www.digikala.com/product/dkp-19933679/ست-12-تکه-اسباب-بازی-فست-فود-مدل-tsma",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/79de48e848e2248b86713bcb8a56372554d275d7_1753276989.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "food",
+      "category_label": "خوراکی و سوپرمارکت",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 491590,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.7,
+      "rating_count": 813,
+      "seller": "پاپی تویز",
+      "rank": 19,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "مواد غذایی سوپرمارکت"
+      },
+      "supplier": {
+        "name": "افی تویز",
+        "url": "https://www.digikala.com/seller/HA2V6/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "12187211",
+      "title": "اسباب بازی صندوق فروشگاهی مدل ست سوپرمارکت 008/44",
+      "url": "https://www.digikala.com/product/dkp-12187211/اسباب-بازی-صندوق-فروشگاهی-مدل-ست-سوپرمارکت-00844",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/fbb9e92b79d195150eee220963184ea63adfdf02_1690649639.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "food",
+      "category_label": "خوراکی و سوپرمارکت",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 3400000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.3,
+      "rating_count": 8,
+      "seller": "مهر امیدان",
+      "rank": 20,
+      "available": true,
+      "badges": [
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "مواد غذایی سوپرمارکت"
+      },
+      "supplier": {
+        "name": "توی فکتوری",
+        "url": "https://www.digikala.com/seller/GMFNF/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -8,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "20767361",
       "title": "قاووت چهل گیاه رضا بیجاری کرمان - 200 گرم بسته 8 عددی",
       "url": "https://www.digikala.com/product/dkp-20767361/قاووت-چهل-گیاه-رضا-بیجاری-کرمان-200-گرم-بسته-8-عددی",
@@ -64995,41 +65029,6 @@
       "signals": {
         "price_change_pct": 53.85,
         "rank_change": -2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "19933679",
-      "title": "ست 12 تکه اسباب بازی فست فود مدل TSMA",
-      "url": "https://www.digikala.com/product/dkp-19933679/ست-12-تکه-اسباب-بازی-فست-فود-مدل-tsma",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/79de48e848e2248b86713bcb8a56372554d275d7_1753276989.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "food",
-      "category_label": "خوراکی و سوپرمارکت",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 491590,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.7,
-      "rating_count": 812,
-      "seller": "پاپی تویز",
-      "rank": 20,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "خوراکی و سوپرمارکت"
-      },
-      "supplier": {
-        "name": "افی تویز",
-        "url": "https://www.digikala.com/seller/HA2V6/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -1,
         "is_new": false
       }
     },
@@ -138136,75 +138135,36 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "6866113",
-      "title": "کفش پیاده روی مردانه مدل NOV-BK",
-      "url": "https://www.digikala.com/product/dkp-6866113/کفش-پیاده-روی-مردانه-مدل-nov-bk",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/78a0a050204258a679ec355d16d92b441e9e7666_1794414573.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "20536142",
+      "title": "کفش پیاده‌روی زنانه دوخط مدل NB530",
+      "url": "https://www.digikala.com/product/dkp-20536142/کفش-پیادهروی-زنانه-دوخط-مدل-nb530",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/ef77535938abb43c79af02aff81c37e885dcff50_1794435802.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "دوخط",
       "category_key": "shoes",
       "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 2640000,
-      "list_price": 3000000,
-      "discount_percent": 12,
-      "rating": 3.4,
-      "rating_count": 6864,
-      "seller": "کفش رادین",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 2399000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.7,
+      "rating_count": 20,
+      "seller": "گروه آنام",
       "rank": 1,
       "available": true,
       "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا"
+        "فروشنده معتبر",
+        "تنها 2 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "کفش"
       },
       "supplier": {
-        "name": "کفش رادین",
-        "url": "https://www.digikala.com/seller/AVNK5/"
+        "name": "کفش فرددی",
+        "url": "https://www.digikala.com/seller/CE4GK/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 5,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "18236685",
-      "title": "کفش پیاده‌روی طرح اسکچرز مدل 1026",
-      "url": "https://www.digikala.com/product/dkp-18236685/کفش-پیادهروی-طرح-اسکچرز-مدل-1026",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/1583357fe205bfc91950f3c7bc1b3544dcd11f16_1794830987.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "shoes",
-      "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 1549000,
-      "list_price": 4500000,
-      "discount_percent": 66,
-      "rating": 3.8,
-      "rating_count": 1787,
-      "seller": "گنگول",
-      "rank": 2,
-      "available": true,
-      "badges": [
-        "پیشنهاد شگفت انگیز",
-        "شگفت‌انگیز",
-        "ارسال سریع دیجی‌کالا",
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "کفش"
-      },
-      "supplier": {
-        "name": "گنگول",
-        "url": "https://www.digikala.com/seller/GKV6X/"
-      },
-      "signals": {
-        "price_change_pct": -1.65,
-        "rank_change": 5,
+        "rank_change": 8,
         "is_new": false
       }
     },
@@ -138218,14 +138178,14 @@
       "brand": "دوخط",
       "category_key": "shoes",
       "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 2540000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 3.2,
       "rating_count": 97,
       "seller": "فوت باکس",
-      "rank": 3,
+      "rank": 2,
       "available": true,
       "badges": [
         "تنها 3 عدد در انبار باقی مانده"
@@ -138238,8 +138198,43 @@
         "url": "https://www.digikala.com/seller/CE4GK/"
       },
       "signals": {
-        "price_change_pct": 1.64,
-        "rank_change": 7,
+        "price_change_pct": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "6105512",
+      "title": "کفش فوتسال مردانه مدل الفا کد 9217",
+      "url": "https://www.digikala.com/product/dkp-6105512/کفش-فوتسال-مردانه-مدل-آلفا-کد-9217",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/05897553bc4a40f5c9874822d6ec26ec177b97da_1794415805.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "shoes",
+      "category_label": "کفش",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 599000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.6,
+      "rating_count": 1315,
+      "seller": "حراجی بهمن",
+      "rank": 3,
+      "available": true,
+      "badges": [
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "کفش"
+      },
+      "supplier": {
+        "name": "اسا شاپ",
+        "url": "https://www.digikala.com/seller/EVZH5/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 2,
         "is_new": false
       }
     },
@@ -138283,110 +138278,145 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "16007004",
-      "title": "کفش پیاده‌روی سارزی مدل n_p.b.p_s.e.f",
-      "url": "https://www.digikala.com/product/dkp-16007004/کفش-پیادهروی-سارزی-مدل-n-pbp-sef",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/d6a4cba280a8d521486372983c18d78459e070fd_1795946256.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "سارزی",
+      "source_id": "10288441",
+      "title": "کفش طبیعت گردی دوخط مدل PLAS.JORDAN.ME",
+      "url": "https://www.digikala.com/product/dkp-10288441/کفش-طبیعت-گردی-دوخط-مدل-plasjordanme",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/a6a70a2d0f378cf8707aeb91944eedd5ac006934_1795081862.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "دوخط",
       "category_key": "shoes",
       "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 2380000,
-      "list_price": 3500000,
-      "discount_percent": 32,
-      "rating": 3.8,
-      "rating_count": 2224,
-      "seller": "سارزی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 2630000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.7,
+      "rating_count": 210,
+      "seller": "کفش فرددی",
       "rank": 4,
       "available": true,
       "badges": [
-        "پیشنهاد شگفت انگیز",
-        "شگفت‌انگیز",
-        "ارسال توسط فروشنده",
-        "بهترین قیمت در ۳۰ روز گذشته"
+        "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "کفش"
       },
       "supplier": {
-        "name": "سارزی",
-        "url": "https://www.digikala.com/seller/5AHV9/"
+        "name": "رهگام",
+        "url": "https://www.digikala.com/seller/HJTN4/"
       },
       "signals": {
-        "price_change_pct": -0.79,
-        "rank_change": 5,
+        "price_change_pct": 0,
+        "rank_change": 8,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "6105512",
-      "title": "کفش فوتسال مردانه مدل الفا کد 9217",
-      "url": "https://www.digikala.com/product/dkp-6105512/کفش-فوتسال-مردانه-مدل-آلفا-کد-9217",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/05897553bc4a40f5c9874822d6ec26ec177b97da_1794415805.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "16320958",
+      "title": "کفش پیاده روی مدل Air Jordan 1 ساق دار",
+      "url": "https://www.digikala.com/product/dkp-16320958/کفش-پیاده-روی-مدل-air-jordan-1-ساق-دار",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/91178efa642c3560dfe7928b663a611325595ff6_1794829120.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "shoes",
       "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 599000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 2540000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.6,
-      "rating_count": 1315,
-      "seller": "حراجی بهمن",
+      "rating": 3.3,
+      "rating_count": 32,
+      "seller": "فوت باکس",
       "rank": 5,
       "available": true,
       "badges": [
+        "تنها 2 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "کفش"
+      },
+      "supplier": {
+        "name": "کفش فردی",
+        "url": "https://www.digikala.com/seller/HCK3D/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "21449106",
+      "title": "کفش پیاده‌روی زنانه مدل اسپرت لژ مخفی",
+      "url": "https://www.digikala.com/product/dkp-21449106/کفش-پیادهروی-زنانه-مدل-اسپرت-لژ-مخفی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/37bf38b9e19db563ee76569260ba079a0a57b2f1_1794485686.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "shoes",
+      "category_label": "کفش",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 4404400,
+      "list_price": 5720000,
+      "discount_percent": 23,
+      "rating": 4.3,
+      "rating_count": 123,
+      "seller": "پخش صیامی",
+      "rank": 6,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
         "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "کفش"
       },
       "supplier": {
-        "name": "اسا شاپ",
-        "url": "https://www.digikala.com/seller/EVZH5/"
+        "name": "پخش صیامی",
+        "url": "https://www.digikala.com/seller/HUF5D/"
       },
       "signals": {
-        "price_change_pct": 7.16,
-        "rank_change": 3,
+        "price_change_pct": 0,
+        "rank_change": 8,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "20948254",
-      "title": "کفش کوهنوردی کفش سنگام مدل هایتک",
-      "url": "https://www.digikala.com/product/dkp-20948254/کفش-کوهنوردی-کفش-سنگام-مدل-هایتک",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6ed7b35605218b8243d2daf97b7b9572f6cfb711_1794829425.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "کفش سنگام",
+      "source_id": "6866113",
+      "title": "کفش پیاده روی مردانه مدل NOV-BK",
+      "url": "https://www.digikala.com/product/dkp-6866113/کفش-پیاده-روی-مردانه-مدل-nov-bk",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/78a0a050204258a679ec355d16d92b441e9e7666_1794414573.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
       "category_key": "shoes",
       "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 3842430,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.2,
-      "rating_count": 58,
-      "seller": "آل زون",
-      "rank": 6,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 2640000,
+      "list_price": 3000000,
+      "discount_percent": 12,
+      "rating": 3.4,
+      "rating_count": 6865,
+      "seller": "کفش رادین",
+      "rank": 7,
       "available": true,
       "badges": [
+        "فروش ویژه",
         "ارسال سریع دیجی‌کالا",
-        "ارسال توسط فروشنده",
-        "تنها 3 عدد در انبار باقی مانده"
+        "انبار دیجی‌کالا"
       ],
       "raw_ref": {
         "query": "کفش"
       },
       "supplier": {
-        "name": "آل زون",
-        "url": "https://www.digikala.com/seller/HEASP/"
+        "name": "کفش رادین",
+        "url": "https://www.digikala.com/seller/AVNK5/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 6,
+        "rank_change": -6,
         "is_new": false
       }
     },
@@ -138430,35 +138460,38 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "16320958",
-      "title": "کفش پیاده روی مدل Air Jordan 1 ساق دار",
-      "url": "https://www.digikala.com/product/dkp-16320958/کفش-پیاده-روی-مدل-air-jordan-1-ساق-دار",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/91178efa642c3560dfe7928b663a611325595ff6_1794829120.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "18236685",
+      "title": "کفش پیاده‌روی طرح اسکچرز مدل 1026",
+      "url": "https://www.digikala.com/product/dkp-18236685/کفش-پیادهروی-طرح-اسکچرز-مدل-1026",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/1583357fe205bfc91950f3c7bc1b3544dcd11f16_1794830987.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "shoes",
       "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 2540000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.3,
-      "rating_count": 32,
-      "seller": "فوت باکس",
-      "rank": 7,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 1549000,
+      "list_price": 4500000,
+      "discount_percent": 66,
+      "rating": 3.8,
+      "rating_count": 1788,
+      "seller": "گنگول",
+      "rank": 8,
       "available": true,
       "badges": [
-        "تنها 2 عدد در انبار باقی مانده"
+        "پیشنهاد شگفت انگیز",
+        "شگفت‌انگیز",
+        "ارسال سریع دیجی‌کالا",
+        "ارسال توسط فروشنده"
       ],
       "raw_ref": {
         "query": "کفش"
       },
       "supplier": {
-        "name": "کفش فردی",
-        "url": "https://www.digikala.com/seller/HCK3D/"
+        "name": "گنگول",
+        "url": "https://www.digikala.com/seller/GKV6X/"
       },
       "signals": {
-        "price_change_pct": 1.64,
-        "rank_change": 6,
+        "price_change_pct": 0,
+        "rank_change": -6,
         "is_new": false
       }
     },
@@ -138496,77 +138529,6 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 10,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "20844656",
-      "title": "کفش پیاده‌روی زنانه مدل 12601",
-      "url": "https://www.digikala.com/product/dkp-20844656/کفش-پیادهروی-زنانه-مدل-12601",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e91a3f9a72a0cd26be8831f386e41308a3138ba0_1794156651.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "shoes",
-      "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 2550000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4,
-      "rating_count": 96,
-      "seller": "گروه ندا",
-      "rank": 8,
-      "available": true,
-      "badges": [
-        "تنها 3 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "کفش"
-      },
-      "supplier": {
-        "name": "گروه ندا",
-        "url": "https://www.digikala.com/seller/EVUAV/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 6,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "20536142",
-      "title": "کفش پیاده‌روی زنانه دوخط مدل NB530",
-      "url": "https://www.digikala.com/product/dkp-20536142/کفش-پیادهروی-زنانه-دوخط-مدل-nb530",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/ef77535938abb43c79af02aff81c37e885dcff50_1794435802.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "دوخط",
-      "category_key": "shoes",
-      "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 2399000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.7,
-      "rating_count": 20,
-      "seller": "گروه آنام",
-      "rank": 9,
-      "available": true,
-      "badges": [
-        "فروشنده معتبر",
-        "تنها 2 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "کفش"
-      },
-      "supplier": {
-        "name": "کفش فرددی",
-        "url": "https://www.digikala.com/seller/CE4GK/"
-      },
-      "signals": {
-        "price_change_pct": -7.73,
-        "rank_change": -8,
         "is_new": false
       }
     },
@@ -138640,6 +138602,43 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": -1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "17669756",
+      "title": "کفش پیاده‌روی دوخط مدل اسپرت SL02",
+      "url": "https://www.digikala.com/product/dkp-17669756/کفش-پیادهروی-مدل-اسپرت-sl02",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/357db361206cf9b19c27a47045e0aabffdc51e05_1795383871.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "دوخط",
+      "category_key": "shoes",
+      "category_label": "کفش",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 1895000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.9,
+      "rating_count": 439,
+      "seller": "هور پوش",
+      "rank": 9,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
+        "تنها 2 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "کفش"
+      },
+      "supplier": {
+        "name": "دوخط",
+        "url": "https://www.digikala.com/seller/H2S73/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 10,
         "is_new": false
       }
     },
@@ -138720,33 +138719,37 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "4262387",
-      "title": "کفش پیاده‌روی طرح اسکچرز مدل Sk005",
-      "url": "https://www.digikala.com/product/dkp-4262387/کفش-پیادهروی-طرح-اسکچرز-مدل-sk005",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/aeed6e3f5b476839934f8320c1ff82de9d4fb53d_1794830050.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "21299174",
+      "title": "کفش فوتبال مدل استوک میخی چمن elite",
+      "url": "https://www.digikala.com/product/dkp-21299174/کفش-فوتبال-مدل-استوک-میخی-چمن-elite",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e2811fc6daf0e21ba4a35cbbc02756f6e1da0b20_1794829430.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "پونیا",
       "category_key": "shoes",
       "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 1190000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.9,
-      "rating_count": 17338,
-      "seller": "جاکس اسپرت",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 4350000,
+      "list_price": 5500000,
+      "discount_percent": 21,
+      "rating": 4.2,
+      "rating_count": 63,
+      "seller": "کفش رادین",
       "rank": 10,
       "available": true,
-      "badges": [],
+      "badges": [
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا"
+      ],
       "raw_ref": {
         "query": "کفش"
       },
       "supplier": {
-        "name": "کیفتو",
-        "url": "https://www.digikala.com/seller/AGDK2/"
+        "name": "کفش رادین",
+        "url": "https://www.digikala.com/seller/AVNK5/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 5,
+        "rank_change": 10,
         "is_new": false
       }
     },
@@ -138823,44 +138826,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "19150888",
-      "title": "کفش پیاده روی تن زیب مدل تریل کد 01",
-      "url": "https://www.digikala.com/product/dkp-19150888/کفش-پیاده-روی-تن-زیب-مدل-تریل-کد-01",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/df10983277c29e74ad27f6ccda6528d686c8ad64_1793382695.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "تن زیب",
-      "category_key": "shoes",
-      "category_label": "کفش",
-      "observed_at": "2026-12-29T10:45:18.326Z",
-      "price": 3577500,
-      "list_price": 4770000,
-      "discount_percent": 25,
-      "rating": 4.2,
-      "rating_count": 121,
-      "seller": "فلودو",
-      "rank": 11,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "کفش"
-      },
-      "supplier": {
-        "name": "فلودو",
-        "url": "https://www.digikala.com/seller/A7G92/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 8,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "21185824",
       "title": "کفش پیاده‌روی مدل 530",
       "url": "https://www.digikala.com/product/dkp-21185824/کفش-پیادهروی-دوخط-مدل-530",
@@ -138868,7 +138833,7 @@
       "brand": "متفرقه",
       "category_key": "shoes",
       "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 2499000,
       "list_price": 4998000,
       "discount_percent": 50,
@@ -138880,8 +138845,7 @@
       "badges": [
         "فروش ویژه",
         "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "تنها 3 عدد در انبار باقی مانده"
+        "انبار دیجی‌کالا"
       ],
       "raw_ref": {
         "query": "کفش"
@@ -138891,43 +138855,46 @@
         "url": "https://www.digikala.com/seller/J5CHE/"
       },
       "signals": {
-        "price_change_pct": -44.83,
-        "rank_change": 5,
+        "price_change_pct": 0,
+        "rank_change": 0,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "10288441",
-      "title": "کفش طبیعت گردی دوخط مدل PLAS.JORDAN.ME",
-      "url": "https://www.digikala.com/product/dkp-10288441/کفش-طبیعت-گردی-دوخط-مدل-plasjordanme",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/a6a70a2d0f378cf8707aeb91944eedd5ac006934_1795081862.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "دوخط",
+      "source_id": "16007004",
+      "title": "کفش پیاده‌روی سارزی مدل n_p.b.p_s.e.f",
+      "url": "https://www.digikala.com/product/dkp-16007004/کفش-پیادهروی-سارزی-مدل-n-pbp-sef",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d6a4cba280a8d521486372983c18d78459e070fd_1795946256.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "سارزی",
       "category_key": "shoes",
       "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 2630000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.7,
-      "rating_count": 210,
-      "seller": "کفش فرددی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 2380000,
+      "list_price": 3500000,
+      "discount_percent": 32,
+      "rating": 3.8,
+      "rating_count": 2224,
+      "seller": "سارزی",
       "rank": 12,
       "available": true,
       "badges": [
-        "تنها 1 عدد در انبار باقی مانده"
+        "پیشنهاد شگفت انگیز",
+        "شگفت‌انگیز",
+        "ارسال توسط فروشنده",
+        "بهترین قیمت در ۳۰ روز گذشته"
       ],
       "raw_ref": {
         "query": "کفش"
       },
       "supplier": {
-        "name": "رهگام",
-        "url": "https://www.digikala.com/seller/HJTN4/"
+        "name": "سارزی",
+        "url": "https://www.digikala.com/seller/5AHV9/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -10,
+        "rank_change": -8,
         "is_new": false
       }
     },
@@ -139225,75 +139192,70 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "21976880",
-      "title": "کفش پیاده‌روی زنانه مدل QR کد 12743",
-      "url": "https://www.digikala.com/product/dkp-21976880/کفش-پیادهروی-زنانه-مدل-qr-کد-12743",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/af2be57eb01fb04bd69c913b5de68212975c2651_1794441180.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "12560546",
+      "title": "کفش راحتی مدل اسکای جورابی",
+      "url": "https://www.digikala.com/product/dkp-12560546/کفش-راحتی-مدل-اسکای-جورابی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/84baf76140e5bcd2ec2a57d3eee4816ea8dfbae4_1794828820.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "دوخط",
       "category_key": "shoes",
       "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 3659040,
-      "list_price": 5082000,
-      "discount_percent": 28,
-      "rating": 4.1,
-      "rating_count": 96,
-      "seller": "کاردانو",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 1105400,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.8,
+      "rating_count": 1278,
+      "seller": "دوخط",
       "rank": 13,
       "available": true,
       "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا"
+        "ارسال توسط فروشنده"
       ],
       "raw_ref": {
         "query": "کفش"
       },
       "supplier": {
-        "name": "کاردانو",
-        "url": "https://www.digikala.com/seller/AHYC4/"
+        "name": "دوخط",
+        "url": "https://www.digikala.com/seller/H2S73/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 7,
+        "rank_change": 2,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "21449106",
-      "title": "کفش پیاده‌روی زنانه مدل اسپرت لژ مخفی",
-      "url": "https://www.digikala.com/product/dkp-21449106/کفش-پیادهروی-زنانه-مدل-اسپرت-لژ-مخفی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/37bf38b9e19db563ee76569260ba079a0a57b2f1_1794485686.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "20844656",
+      "title": "کفش پیاده‌روی زنانه مدل 12601",
+      "url": "https://www.digikala.com/product/dkp-20844656/کفش-پیادهروی-زنانه-مدل-12601",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e91a3f9a72a0cd26be8831f386e41308a3138ba0_1794156651.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "shoes",
       "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 4404400,
-      "list_price": 5720000,
-      "discount_percent": 23,
-      "rating": 4.3,
-      "rating_count": 123,
-      "seller": "پخش صیامی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 2550000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4,
+      "rating_count": 96,
+      "seller": "گروه ندا",
       "rank": 14,
       "available": true,
       "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "فروشنده معتبر"
+        "تنها 3 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "کفش"
       },
       "supplier": {
-        "name": "پخش صیامی",
-        "url": "https://www.digikala.com/seller/HUF5D/"
+        "name": "گروه ندا",
+        "url": "https://www.digikala.com/seller/EVUAV/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -11,
+        "rank_change": -6,
         "is_new": false
       }
     },
@@ -139369,6 +139331,39 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "4262387",
+      "title": "کفش پیاده‌روی طرح اسکچرز مدل Sk005",
+      "url": "https://www.digikala.com/product/dkp-4262387/کفش-پیادهروی-طرح-اسکچرز-مدل-sk005",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/aeed6e3f5b476839934f8320c1ff82de9d4fb53d_1794830050.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "shoes",
+      "category_label": "کفش",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 1190000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.9,
+      "rating_count": 17339,
+      "seller": "جاکس اسپرت",
+      "rank": 15,
+      "available": true,
+      "badges": [],
+      "raw_ref": {
+        "query": "کفش"
+      },
+      "supplier": {
+        "name": "کیفتو",
+        "url": "https://www.digikala.com/seller/AGDK2/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -5,
         "is_new": false
       }
     },
@@ -139559,35 +139554,38 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "12560546",
-      "title": "کفش راحتی مدل اسکای جورابی",
-      "url": "https://www.digikala.com/product/dkp-12560546/کفش-راحتی-مدل-اسکای-جورابی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/84baf76140e5bcd2ec2a57d3eee4816ea8dfbae4_1794828820.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "دوخط",
+      "source_id": "19150888",
+      "title": "کفش پیاده روی تن زیب مدل تریل کد 01",
+      "url": "https://www.digikala.com/product/dkp-19150888/کفش-پیاده-روی-تن-زیب-مدل-تریل-کد-01",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/df10983277c29e74ad27f6ccda6528d686c8ad64_1793382695.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "تن زیب",
       "category_key": "shoes",
       "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 1105400,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.8,
-      "rating_count": 1277,
-      "seller": "دوخط",
-      "rank": 15,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 3911400,
+      "list_price": 4770000,
+      "discount_percent": 18,
+      "rating": 4.2,
+      "rating_count": 129,
+      "seller": "فلودو",
+      "rank": 16,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده"
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "کفش"
       },
       "supplier": {
-        "name": "دوخط",
-        "url": "https://www.digikala.com/seller/H2S73/"
+        "name": "فلودو",
+        "url": "https://www.digikala.com/seller/A7G92/"
       },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": 3,
+        "price_change_pct": 9.33,
+        "rank_change": -5,
         "is_new": false
       }
     },
@@ -139692,6 +139690,43 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": -2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "20948254",
+      "title": "کفش کوهنوردی کفش سنگام مدل هایتک",
+      "url": "https://www.digikala.com/product/dkp-20948254/کفش-کوهنوردی-کفش-سنگام-مدل-هایتک",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6ed7b35605218b8243d2daf97b7b9572f6cfb711_1794829425.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "کفش سنگام",
+      "category_key": "shoes",
+      "category_label": "کفش",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 3842430,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.2,
+      "rating_count": 58,
+      "seller": "آل زون",
+      "rank": 17,
+      "available": true,
+      "badges": [
+        "ارسال سریع دیجی‌کالا",
+        "ارسال توسط فروشنده",
+        "تنها 3 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "کفش"
+      },
+      "supplier": {
+        "name": "آل زون",
+        "url": "https://www.digikala.com/seller/HEASP/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -11,
         "is_new": false
       }
     },
@@ -139815,18 +139850,19 @@
       "brand": "پونیا",
       "category_key": "shoes",
       "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 2278000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 3097000,
       "list_price": 5900000,
-      "discount_percent": 61,
+      "discount_percent": 48,
       "rating": 3.8,
       "rating_count": 57,
       "seller": "پونیا استور",
-      "rank": 17,
+      "rank": 18,
       "available": true,
       "badges": [
         "فروش ویژه",
-        "ارسال توسط فروشنده",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا",
         "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
@@ -139837,8 +139873,8 @@
         "url": "https://www.digikala.com/seller/E2ZKW/"
       },
       "signals": {
-        "price_change_pct": -15.54,
-        "rank_change": 2,
+        "price_change_pct": 35.95,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -140063,37 +140099,37 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "17669756",
-      "title": "کفش پیاده‌روی دوخط مدل اسپرت SL02",
-      "url": "https://www.digikala.com/product/dkp-17669756/کفش-پیادهروی-مدل-اسپرت-sl02",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/357db361206cf9b19c27a47045e0aabffdc51e05_1795383871.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "دوخط",
+      "source_id": "21976880",
+      "title": "کفش پیاده‌روی زنانه مدل QR کد 12743",
+      "url": "https://www.digikala.com/product/dkp-21976880/کفش-پیادهروی-زنانه-مدل-qr-کد-12743",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/af2be57eb01fb04bd69c913b5de68212975c2651_1794441180.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
       "category_key": "shoes",
       "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 1895000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.9,
-      "rating_count": 439,
-      "seller": "هور پوش",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 3659040,
+      "list_price": 5082000,
+      "discount_percent": 28,
+      "rating": 4.1,
+      "rating_count": 96,
+      "seller": "کاردانو",
       "rank": 19,
       "available": true,
       "badges": [
+        "فروش ویژه",
         "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا",
-        "تنها 2 عدد در انبار باقی مانده"
+        "انبار دیجی‌کالا"
       ],
       "raw_ref": {
         "query": "کفش"
       },
       "supplier": {
-        "name": "دوخط",
-        "url": "https://www.digikala.com/seller/H2S73/"
+        "name": "کاردانو",
+        "url": "https://www.digikala.com/seller/AHYC4/"
       },
       "signals": {
-        "price_change_pct": 12.8,
-        "rank_change": -15,
+        "price_change_pct": 0,
+        "rank_change": -6,
         "is_new": false
       }
     },
@@ -140292,14 +140328,14 @@
       "brand": "متفرقه",
       "category_key": "shoes",
       "category_label": "کفش",
-      "observed_at": "2026-12-29T10:45:18.326Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 1250000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 3.9,
       "rating_count": 48,
       "seller": "فروشگاه مدرن اسپرت",
-      "rank": 19,
+      "rank": 20,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده",
@@ -140315,44 +140351,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "21299174",
-      "title": "کفش فوتبال مدل استوک میخی چمن elite",
-      "url": "https://www.digikala.com/product/dkp-21299174/کفش-فوتبال-مدل-استوک-میخی-چمن-elite",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e2811fc6daf0e21ba4a35cbbc02756f6e1da0b20_1794829430.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "پونیا",
-      "category_key": "shoes",
-      "category_label": "کفش",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 4350000,
-      "list_price": 5500000,
-      "discount_percent": 21,
-      "rating": 4.2,
-      "rating_count": 63,
-      "seller": "کفش رادین",
-      "rank": 20,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا"
-      ],
-      "raw_ref": {
-        "query": "کفش"
-      },
-      "supplier": {
-        "name": "کفش رادین",
-        "url": "https://www.digikala.com/seller/AVNK5/"
-      },
-      "signals": {
-        "price_change_pct": 3.69,
-        "rank_change": -15,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -222793,22 +222792,54 @@
       "brand": "متفرقه",
       "category_key": "audio",
       "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 506890,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 522000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 3.7,
       "rating_count": 1979,
-      "seller": " بازرگانی سانکور",
+      "seller": "مه فون",
       "rank": 1,
+      "available": true,
+      "badges": [],
+      "raw_ref": {
+        "query": "هدفون و صوتی"
+      },
+      "supplier": {
+        "name": "لوازم جانبی طلوع اراک",
+        "url": "https://www.digikala.com/seller/G526S/"
+      },
+      "signals": {
+        "price_change_pct": 2.98,
+        "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "5866372",
+      "title": "هدفون بلوتوثی مدل P47-5.0+EDR، پشتیبانی از کارت حافظه و رادیو، طراحی تاشو، باتری 500 میلی‌امپرساعتی و کابل AUX",
+      "url": "https://www.digikala.com/product/dkp-5866372/هدفون-بلوتوثی-مدل-p47-50edr-پشتیبانی-از-کارت-حافظه-و-رادیو-طراحی-تاشو-باتری-500-میلیآمپرساعتی-و-کابل-aux",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/270c4d8e71de635fe4c2677913ef60dc1b099b30_1786533647.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "audio",
+      "category_label": "هدفون و صوتی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 403000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.5,
+      "rating_count": 817,
+      "seller": "گارد پخش ایرانیان",
+      "rank": 2,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده",
-        "فروشنده معتبر",
         "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
-        "query": "هدفون"
+        "query": "هدفون و صوتی"
       },
       "supplier": {
         "name": "لوازم جانبی طلوع اراک",
@@ -222816,40 +222847,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "6240405",
-      "title": "هدفون بلوتوثی مدل P9، درگاه شارژ USB Type-C، دارای کلیدهای کنترل پخش موسیقی و تماس‌",
-      "url": "https://www.digikala.com/product/dkp-6240405/هدفون-بلوتوثی-مدل-p9-درگاه-شارژ-usb-type-c-دارای-کلیدهای-کنترل-پخش-موسیقی-و-تماس",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/8a2606b15e9325728d506f181e30a4e8c453e058_1786533648.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "audio",
-      "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 922000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.7,
-      "rating_count": 977,
-      "seller": "مه فون",
-      "rank": 2,
-      "available": true,
-      "badges": [],
-      "raw_ref": {
-        "query": "هدفون"
-      },
-      "supplier": {
-        "name": "لوازم جانبی طلوع اراک",
-        "url": "https://www.digikala.com/seller/G526S/"
-      },
-      "signals": {
-        "price_change_pct": -0.86,
-        "rank_change": -1,
+        "rank_change": 2,
         "is_new": false
       }
     },
@@ -222892,55 +222890,56 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "5357021",
-      "title": "هدفون بلوتوثی P9 بدون قابلیت نویز کنسلینگ، درگاه شارژ microUSB",
-      "url": "https://www.digikala.com/product/dkp-5357021/هدفون-بلوتوثی-p9-بدون-قابلیت-نویز-کنسلینگ-درگاه-شارژ-microusb",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/fd3af48a452525a1ac26849f8f2a61a03dc76899_1745760226.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "4810748",
+      "title": "هدفون بلوتوثی مدل P47 5.0+EDR مناسب برای مکالمه، ورزش و کاربری عمومی",
+      "url": "https://www.digikala.com/product/dkp-4810748/هدفون-بلوتوثی-مدل-p47-50edr-مناسب-برای-مکالمه-ورزش-و-کاربری-عمومی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/365df4784cab6dd81cdd8b45c0195b2554d7f2c3_1786533647.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "audio",
       "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 900000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 515000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 3.6,
-      "rating_count": 1030,
-      "seller": "ون مدیا",
+      "rating_count": 450,
+      "seller": "آذرموبایل پلاس",
       "rank": 3,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده"
+        "ارسال توسط فروشنده",
+        "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
-        "query": "هدفون"
+        "query": "هدفون و صوتی"
       },
       "supplier": {
-        "name": "انبار مرکزی پخش",
-        "url": "https://www.digikala.com/seller/FXK2D/"
+        "name": "جانبیات",
+        "url": "https://www.digikala.com/seller/GSC6C/"
       },
       "signals": {
-        "price_change_pct": -2.07,
-        "rank_change": 0,
+        "price_change_pct": 0,
+        "rank_change": 3,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "5866372",
-      "title": "هدفون بلوتوثی مدل P47-5.0+EDR، پشتیبانی از کارت حافظه و رادیو، طراحی تاشو، باتری 500 میلی‌امپرساعتی و کابل AUX",
-      "url": "https://www.digikala.com/product/dkp-5866372/هدفون-بلوتوثی-مدل-p47-50edr-پشتیبانی-از-کارت-حافظه-و-رادیو-طراحی-تاشو-باتری-500-میلیآمپرساعتی-و-کابل-aux",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/270c4d8e71de635fe4c2677913ef60dc1b099b30_1786533647.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "7172345",
+      "title": "هدفون بلوتوثی مدل P47 wireless 2-2022 با بلوتوث 5.0، میکروفون، پشتیبانی از کارت حافظه SD CARD، حذف نویز، مقاومت در برابر رطوبت و عرق و عمر باتری تا 6 ساعت",
+      "url": "https://www.digikala.com/product/dkp-7172345/هدفون-بلوتوثی-مدل-p47-wireless-2-2022-با-بلوتوث-50-میکروفون-پشتیبانی-از-کارت-حافظه-sd-card-حذف-نویز-مقاومت-در-برابر-رطوبت-و-عرق-و-عمر-باتری-تا-6-ساعت",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/0cc13463c3eea24145692b044229ea1e1b8569b5_1786533648.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "audio",
       "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 403000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 421000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.5,
-      "rating_count": 817,
-      "seller": "گارد پخش ایرانیان",
+      "rating": 3.4,
+      "rating_count": 275,
+      "seller": "هلن موبایل",
       "rank": 4,
       "available": true,
       "badges": [
@@ -222948,15 +222947,48 @@
         "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
-        "query": "هدفون"
+        "query": "هدفون و صوتی"
       },
       "supplier": {
         "name": "لوازم جانبی طلوع اراک",
         "url": "https://www.digikala.com/seller/G526S/"
       },
       "signals": {
-        "price_change_pct": -20.98,
-        "rank_change": 0,
+        "price_change_pct": 0,
+        "rank_change": 5,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "6240405",
+      "title": "هدفون بلوتوثی مدل P9، درگاه شارژ USB Type-C، دارای کلیدهای کنترل پخش موسیقی و تماس‌",
+      "url": "https://www.digikala.com/product/dkp-6240405/هدفون-بلوتوثی-مدل-p9-درگاه-شارژ-usb-type-c-دارای-کلیدهای-کنترل-پخش-موسیقی-و-تماس",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/8a2606b15e9325728d506f181e30a4e8c453e058_1786533648.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "audio",
+      "category_label": "هدفون و صوتی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 922000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.7,
+      "rating_count": 978,
+      "seller": "مه فون",
+      "rank": 5,
+      "available": true,
+      "badges": [],
+      "raw_ref": {
+        "query": "هدفون و صوتی"
+      },
+      "supplier": {
+        "name": "لوازم جانبی طلوع اراک",
+        "url": "https://www.digikala.com/seller/G526S/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -223104,42 +223136,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "10898295",
-      "title": "هدفون بلوتوثی مدل P47M فاقد نویز کنسلینگ، درگاه شارژ microUSB، دارای میکروفون داخلی، مقاوم در برابر رطوبت و عرق",
-      "url": "https://www.digikala.com/product/dkp-10898295/هدفون-بلوتوثی-مدل-p47m-فاقد-نویز-کنسلینگ-درگاه-شارژ-microusb-دارای-میکروفون-داخلی-مقاوم-در-برابر-رطوبت-و-عرق",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/ab639fddc403bcc5782d5472533c67831a5815b5_1745824990.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "audio",
-      "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 952850,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.8,
-      "rating_count": 2081,
-      "seller": "گالری ٱکسین",
-      "rank": 5,
-      "available": true,
-      "badges": [
-        "فروشنده معتبر",
-        "بهترین قیمت در ۳۰ روز گذشته"
-      ],
-      "raw_ref": {
-        "query": "هدفون"
-      },
-      "supplier": {
-        "name": "اورجینال زوم بازار",
-        "url": "https://www.digikala.com/seller/5AHD6/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "4066118",
       "title": "هدفون بلوتوثی روگوشی مدل B39 با قابلیت نویز کنسلینگ فعال، پشتیبانی از کارت حافظه، باتری 6 ساعته و مقاومت در برابر رطوبت و عرق",
       "url": "https://www.digikala.com/product/dkp-4066118/هدفون-بلوتوثی-روگوشی-مدل-b39-با-قابلیت-نویز-کنسلینگ-فعال-پشتیبانی-از-کارت-حافظه-باتری-6-ساعته-و-مقاومت-در-برابر-رطوبت-و-عرق",
@@ -223147,7 +223143,7 @@
       "brand": "متفرقه",
       "category_key": "audio",
       "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 1515220,
       "list_price": null,
       "discount_percent": 0,
@@ -223213,20 +223209,20 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "4810748",
-      "title": "هدفون بلوتوثی مدل P47 5.0+EDR مناسب برای مکالمه، ورزش و کاربری عمومی",
-      "url": "https://www.digikala.com/product/dkp-4810748/هدفون-بلوتوثی-مدل-p47-50edr-مناسب-برای-مکالمه-ورزش-و-کاربری-عمومی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/365df4784cab6dd81cdd8b45c0195b2554d7f2c3_1786533647.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "9198685",
+      "title": "هدفون بلوتوثی مدل P47 new version 5.0EDR با میکروفون، پشتیبانی از کارت حافظه TF و رادیو FM، قابلیت اتصال سیمی 3.5 میلی‌متری، کنترل موسیقی و تماس، مقاوم در برابر رطوبت و عرق",
+      "url": "https://www.digikala.com/product/dkp-9198685/هدفون-بلوتوثی-مدل-p47-new-version-50edr-با-میکروفون-پشتیبانی-از-کارت-حافظه-tf-و-رادیو-fm-قابلیت-اتصال-سیمی-35-میلیمتری-کنترل-موسیقی-و-تماس-مقاوم-در-برابر-رطوبت-و-عرق",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/409ce937ec0feeb147d656d0473e6b3f78e3a87a_1786533650.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "audio",
       "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 515000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 450000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.6,
-      "rating_count": 450,
-      "seller": "آذرموبایل پلاس",
+      "rating": 3.7,
+      "rating_count": 529,
+      "seller": "گارد پخش ایرانیان",
       "rank": 6,
       "available": true,
       "badges": [
@@ -223234,48 +223230,51 @@
         "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
-        "query": "هدفون"
+        "query": "هدفون و صوتی"
       },
       "supplier": {
-        "name": "جانبیات",
-        "url": "https://www.digikala.com/seller/GSC6C/"
+        "name": "لوازم جانبی پارس همراه",
+        "url": "https://www.digikala.com/seller/GRUMH/"
       },
       "signals": {
-        "price_change_pct": 25.92,
-        "rank_change": 0,
+        "price_change_pct": 0,
+        "rank_change": 11,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "4228930",
-      "title": "هدفون بلوتوثی P39 فاقد نویز کنسلینگ، درگاه شارژ microUSB، دارای میکروفون داخلی",
-      "url": "https://www.digikala.com/product/dkp-4228930/هدفون-بلوتوثی-p39-فاقد-نویز-کنسلینگ-درگاه-شارژ-microusb-دارای-میکروفون-داخلی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/0d324cf2a3a2942cee762e79a34c1e044b41aa2f_1786533646.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "10898295",
+      "title": "هدفون بلوتوثی مدل P47M فاقد نویز کنسلینگ، درگاه شارژ microUSB، دارای میکروفون داخلی، مقاوم در برابر رطوبت و عرق",
+      "url": "https://www.digikala.com/product/dkp-10898295/هدفون-بلوتوثی-مدل-p47m-فاقد-نویز-کنسلینگ-درگاه-شارژ-microusb-دارای-میکروفون-داخلی-مقاوم-در-برابر-رطوبت-و-عرق",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/ab639fddc403bcc5782d5472533c67831a5815b5_1745824990.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "audio",
       "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 2062400,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 952850,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.7,
-      "rating_count": 5238,
-      "seller": "فونیکس همراه اصفهان",
+      "rating": 3.8,
+      "rating_count": 2081,
+      "seller": "گالری ٱکسین",
       "rank": 7,
       "available": true,
-      "badges": [],
+      "badges": [
+        "فروشنده معتبر",
+        "بهترین قیمت در ۳۰ روز گذشته"
+      ],
       "raw_ref": {
-        "query": "هدفون"
+        "query": "هدفون و صوتی"
       },
       "supplier": {
-        "name": "فروشگاه تسک هاب",
-        "url": "https://www.digikala.com/seller/HGJMX/"
+        "name": "اورجینال زوم بازار",
+        "url": "https://www.digikala.com/seller/5AHD6/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -223535,56 +223534,20 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "2864735",
-      "title": "هدفون بی سیم مدل P47",
-      "url": "https://www.digikala.com/product/dkp-2864735/هدفون-بی-سیم-مدل-p47",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/bbd13ee2f321c166281a82c069cf155a9236de5a_1754242896.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "8638787",
+      "title": "هدفون بلوتوثی مدل new version P47، مجهز به شیار کارت حافظه و رادیو، طراحی تاشو، کنترل موسیقی و مکالمه، برد اتصال 10 متر",
+      "url": "https://www.digikala.com/product/dkp-8638787/هدفون-بلوتوثی-مدل-new-version-p47-مجهز-به-شیار-کارت-حافظه-و-رادیو-طراحی-تاشو-کنترل-موسیقی-و-مکالمه-برد-اتصال-10-متر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/96fb9eb6c369f4834a01eb879e190543d2be847b_1786533649.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "audio",
       "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 410000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 417000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.7,
-      "rating_count": 928,
+      "rating": 3.6,
+      "rating_count": 246,
       "seller": "هلن موبایل",
-      "rank": 8,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "هدفون"
-      },
-      "supplier": {
-        "name": "کالا جدیدپلاس",
-        "url": "https://www.digikala.com/seller/HXK47/"
-      },
-      "signals": {
-        "price_change_pct": -24.91,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "4141732",
-      "title": "هدفون بلوتوثی P47 با جک 3.5 میلی‌متری و شیار کارت حافظه، مناسب مکالمه، ورزش و کاربری عمومی",
-      "url": "https://www.digikala.com/product/dkp-4141732/هدفون-بلوتوثی-p47-با-جک-35-میلیمتری-و-شیار-کارت-حافظه-مناسب-مکالمه-ورزش-و-کاربری-عمومی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/36fcf73a66363a90aa46c8f6079e262681445545_1786533645.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "audio",
-      "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 429000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.5,
-      "rating_count": 345,
-      "seller": "گارد پخش ایرانیان",
       "rank": 8,
       "available": true,
       "badges": [
@@ -223599,8 +223562,80 @@
         "url": "https://www.digikala.com/seller/HPNUS/"
       },
       "signals": {
-        "price_change_pct": 7.52,
-        "rank_change": 1,
+        "price_change_pct": 0,
+        "rank_change": 4,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "3295428",
+      "title": "هدفون بلوتوثی مدل P47 EDR بدون قابلیت نویز کنسلینگ، درگاه USB Type-C، دارای شیار کارت حافظه، مقاومت در برابر رطوبت و عرق",
+      "url": "https://www.digikala.com/product/dkp-3295428/هدفون-بلوتوثی-مدل-p47-edr-بدون-قابلیت-نویز-کنسلینگ-درگاه-usb-type-c-دارای-شیار-کارت-حافظه-مقاومت-در-برابر-رطوبت-و-عرق",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/fdbdecc630e33385b8c709d4189dea308d0e116b_1786571871.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "audio",
+      "category_label": "هدفون و صوتی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 549000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.8,
+      "rating_count": 19810,
+      "seller": "آذرموبایل پلاس",
+      "rank": 8,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "هدفون اسپیکر"
+      },
+      "supplier": {
+        "name": "لوازم جانبی طلوع اراک",
+        "url": "https://www.digikala.com/seller/G526S/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 10,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "4141732",
+      "title": "هدفون بلوتوثی P47 با جک 3.5 میلی‌متری و شیار کارت حافظه، مناسب مکالمه، ورزش و کاربری عمومی",
+      "url": "https://www.digikala.com/product/dkp-4141732/هدفون-بلوتوثی-p47-با-جک-35-میلیمتری-و-شیار-کارت-حافظه-مناسب-مکالمه-ورزش-و-کاربری-عمومی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/36fcf73a66363a90aa46c8f6079e262681445545_1786533645.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "audio",
+      "category_label": "هدفون و صوتی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 429000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.5,
+      "rating_count": 345,
+      "seller": "گارد پخش ایرانیان",
+      "rank": 9,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "هدفون و صوتی"
+      },
+      "supplier": {
+        "name": "نوویکس مد",
+        "url": "https://www.digikala.com/seller/HPNUS/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -223715,78 +223750,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "7172345",
-      "title": "هدفون بلوتوثی مدل P47 wireless 2-2022 با بلوتوث 5.0، میکروفون، پشتیبانی از کارت حافظه SD CARD، حذف نویز، مقاومت در برابر رطوبت و عرق و عمر باتری تا 6 ساعت",
-      "url": "https://www.digikala.com/product/dkp-7172345/هدفون-بلوتوثی-مدل-p47-wireless-2-2022-با-بلوتوث-50-میکروفون-پشتیبانی-از-کارت-حافظه-sd-card-حذف-نویز-مقاومت-در-برابر-رطوبت-و-عرق-و-عمر-باتری-تا-6-ساعت",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/0cc13463c3eea24145692b044229ea1e1b8569b5_1786533648.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "audio",
-      "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 421000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.4,
-      "rating_count": 275,
-      "seller": "هلن موبایل",
-      "rank": 9,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "هدفون"
-      },
-      "supplier": {
-        "name": "لوازم جانبی طلوع اراک",
-        "url": "https://www.digikala.com/seller/G526S/"
-      },
-      "signals": {
-        "price_change_pct": -20.72,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "16798416",
-      "title": "هدفون بلوتوثی روگوشی مدل P9 با نویز کنسلینگ فعال، رابط AUX و شیار کارت حافظه، پشتیبانی از رادیو FM، درایور 40 میلی‌متری و باتری 400 میلی‌امپرساعتی",
-      "url": "https://www.digikala.com/product/dkp-16798416/هدفون-بلوتوثی-روگوشی-مدل-p9-با-نویز-کنسلینگ-فعال-رابط-aux-و-شیار-کارت-حافظه-پشتیبانی-از-رادیو-fm-درایور-40-میلیمتری-و-باتری-400-میلیآمپرساعتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b05b1d46c584be60389cf36680ae1aa25a341b8c_1786571881.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "audio",
-      "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 923290,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.4,
-      "rating_count": 246,
-      "seller": " موبی تکس",
-      "rank": 10,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 2 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "هدفون"
-      },
-      "supplier": {
-        "name": "نما نور شهر ری",
-        "url": "https://www.digikala.com/seller/HAC7U/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "6772968",
       "title": "اسپیکر بلوتوثی قابل حمل مدل mini M3",
       "url": "https://www.digikala.com/product/dkp-6772968/اسپیکر-بلوتوثی-قابل-حمل-مدل-mini-m3",
@@ -223852,6 +223815,44 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "16072099",
+      "title": "هدفون بلوتوثی سامسونگ مدل Galaxy Buds3 Pro دارای نویز کنسلینگ فعال (ANC)، درگاه شارژ USB Type-C، شارژ بی سیم، با قابلیت اتصال به چند دستگاه، پشتیبانی از فرمان لمسی، پشتیبانی از دستیار صوتی، مقاوم در برابر اب",
+      "url": "https://www.digikala.com/product/dkp-16072099/هدفون-بلوتوثی-سامسونگ-مدل-galaxy-buds3-pro-دارای-نویز-کنسلینگ-فعال-anc-درگاه-شارژ-usb-type-c-شارژ-بی-سیم-با-قابلیت-اتصال-به-چند-دستگاه-پشتیبانی-از-فرمان-لمسی-پشتیبانی-از-دستیار-صوتی-مقاوم-در-برابر-آب",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/9d17bcf18b47445a0b24802f2dff2e720f1cc3ff_1786533657.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "سامسونگ",
+      "category_key": "audio",
+      "category_label": "هدفون و صوتی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 39900000,
+      "list_price": 46942000,
+      "discount_percent": 15,
+      "rating": 4.6,
+      "rating_count": 2191,
+      "seller": "دیجی‌کالا",
+      "rank": 10,
+      "available": true,
+      "badges": [
+        "پیشنهاد شگفت انگیز",
+        "شگفت‌انگیز",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا"
+      ],
+      "raw_ref": {
+        "query": "هدفون و صوتی"
+      },
+      "supplier": {
+        "name": "دیجی‌کالا",
+        "url": "https://www.digikala.com/seller/5A52N/"
+      },
+      "signals": {
+        "price_change_pct": 2.84,
+        "rank_change": 1,
         "is_new": false
       }
     },
@@ -223930,72 +223931,35 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "16072099",
-      "title": "هدفون بلوتوثی سامسونگ مدل Galaxy Buds3 Pro دارای نویز کنسلینگ فعال (ANC)، درگاه شارژ USB Type-C، شارژ بی سیم، با قابلیت اتصال به چند دستگاه، پشتیبانی از فرمان لمسی، پشتیبانی از دستیار صوتی، مقاوم در برابر اب",
-      "url": "https://www.digikala.com/product/dkp-16072099/هدفون-بلوتوثی-سامسونگ-مدل-galaxy-buds3-pro-دارای-نویز-کنسلینگ-فعال-anc-درگاه-شارژ-usb-type-c-شارژ-بی-سیم-با-قابلیت-اتصال-به-چند-دستگاه-پشتیبانی-از-فرمان-لمسی-پشتیبانی-از-دستیار-صوتی-مقاوم-در-برابر-آب",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/9d17bcf18b47445a0b24802f2dff2e720f1cc3ff_1786533657.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "سامسونگ",
+      "source_id": "2075952",
+      "title": "هدفون بلوتوثی مدل P47 با بدون قابلیت نویز کنسلینگ، درگاه شارژ MicroUSB، جک 3.5 میلی متری صدا، دارای شیار کارت حافظه، پشتیبانی از رادیو",
+      "url": "https://www.digikala.com/product/dkp-2075952/هدفون-بلوتوثی-مدل-p47-با-بدون-قابلیت-نویز-کنسلینگ-درگاه-شارژ-microusb-جک-35-میلی-متری-صدا-دارای-شیار-کارت-حافظه-پشتیبانی-از-رادیو",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/1f667a72f4f205bee9043dfc5b251b44f7863028_1754242042.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
       "category_key": "audio",
       "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-27T08:40:30.918Z",
-      "price": 38799000,
-      "list_price": 47281400,
-      "discount_percent": 18,
-      "rating": 4.6,
-      "rating_count": 2189,
-      "seller": "دیجی‌کالا",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 429000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.8,
+      "rating_count": 5908,
+      "seller": "هلن موبایل",
       "rank": 11,
       "available": true,
       "badges": [
-        "پیشنهاد شگفت انگیز",
-        "شگفت‌انگیز",
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا"
+        "ارسال توسط فروشنده",
+        "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "هدفون و صوتی"
       },
       "supplier": {
-        "name": "دیجی‌کالا",
-        "url": "https://www.digikala.com/seller/5A52N/"
+        "name": "لوازم جانبی موبایل توسعه",
+        "url": "https://www.digikala.com/seller/DX22D/"
       },
       "signals": {
-        "price_change_pct": -3.46,
-        "rank_change": 7,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "16689681",
-      "title": "هدفون بلوتوثی رو گوشی مدل P9، دارای شیار کارت حافظه و کلیدهای کنترل روی بدنه",
-      "url": "https://www.digikala.com/product/dkp-16689681/هدفون-بلوتوثی-رو-گوشی-مدل-p9-دارای-شیار-کارت-حافظه-و-کلیدهای-کنترل-روی-بدنه",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/bff07d681afe7d2d6b3e6b36fb1aec42fa4ec3a8_1786571880.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "audio",
-      "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 999000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.3,
-      "rating_count": 252,
-      "seller": "بیونا",
-      "rank": 11,
-      "available": true,
-      "badges": [
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "هدفون"
-      },
-      "supplier": {
-        "name": "هوشمند نور ری",
-        "url": "https://www.digikala.com/seller/HAMHS/"
-      },
-      "signals": {
-        "price_change_pct": -4.86,
+        "price_change_pct": 0,
         "rank_change": 1,
         "is_new": false
       }
@@ -224003,21 +223967,21 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "17977131",
-      "title": "هدفون بلوتوثی مدل P47، بی‌سیم و باسیم، با بلوتوث نسخه 5، نویز کنسلینگ فعال، درایور 40 میلی‌متری و باتری 15 ساعته",
-      "url": "https://www.digikala.com/product/dkp-17977131/هدفون-بلوتوثی-مدل-p47-بیسیم-و-باسیم-با-بلوتوث-نسخه-5-نویز-کنسلینگ-فعال-درایور-40-میلیمتری-و-باتری-15-ساعته",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/af094883cb5acc55fefc7ede7f6aa566dd157abb_1786571893.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "2864735",
+      "title": "هدفون بی سیم مدل P47",
+      "url": "https://www.digikala.com/product/dkp-2864735/هدفون-بی-سیم-مدل-p47",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/bbd13ee2f321c166281a82c069cf155a9236de5a_1754242896.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "audio",
       "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 434000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 453000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.1,
-      "rating_count": 67,
-      "seller": "هلن موبایل",
-      "rank": 11,
+      "rating": 3.7,
+      "rating_count": 928,
+      "seller": "گارد پخش ایرانیان",
+      "rank": 12,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده",
@@ -224027,48 +223991,12 @@
         "query": "هدفون و صوتی"
       },
       "supplier": {
-        "name": "ماهانرایانه",
-        "url": "https://www.digikala.com/seller/AJXHT/"
+        "name": "کالا جدیدپلاس",
+        "url": "https://www.digikala.com/seller/HXK47/"
       },
       "signals": {
-        "price_change_pct": -17.8,
-        "rank_change": 9,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "8638787",
-      "title": "هدفون بلوتوثی مدل new version P47، مجهز به شیار کارت حافظه و رادیو، طراحی تاشو، کنترل موسیقی و مکالمه، برد اتصال 10 متر",
-      "url": "https://www.digikala.com/product/dkp-8638787/هدفون-بلوتوثی-مدل-new-version-p47-مجهز-به-شیار-کارت-حافظه-و-رادیو-طراحی-تاشو-کنترل-موسیقی-و-مکالمه-برد-اتصال-10-متر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/96fb9eb6c369f4834a01eb879e190543d2be847b_1786533649.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "audio",
-      "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 417000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.6,
-      "rating_count": 246,
-      "seller": "هلن موبایل",
-      "rank": 12,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "هدفون"
-      },
-      "supplier": {
-        "name": "نوویکس مد",
-        "url": "https://www.digikala.com/seller/HPNUS/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -1,
+        "price_change_pct": 10.49,
+        "rank_change": -4,
         "is_new": false
       }
     },
@@ -224144,21 +224072,21 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "2075952",
-      "title": "هدفون بلوتوثی مدل P47 با بدون قابلیت نویز کنسلینگ، درگاه شارژ MicroUSB، جک 3.5 میلی متری صدا، دارای شیار کارت حافظه، پشتیبانی از رادیو",
-      "url": "https://www.digikala.com/product/dkp-2075952/هدفون-بلوتوثی-مدل-p47-با-بدون-قابلیت-نویز-کنسلینگ-درگاه-شارژ-microusb-جک-35-میلی-متری-صدا-دارای-شیار-کارت-حافظه-پشتیبانی-از-رادیو",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/1f667a72f4f205bee9043dfc5b251b44f7863028_1754242042.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "17977131",
+      "title": "هدفون بلوتوثی مدل P47، بی‌سیم و باسیم، با بلوتوث نسخه 5، نویز کنسلینگ فعال، درایور 40 میلی‌متری و باتری 15 ساعته",
+      "url": "https://www.digikala.com/product/dkp-17977131/هدفون-بلوتوثی-مدل-p47-بیسیم-و-باسیم-با-بلوتوث-نسخه-5-نویز-کنسلینگ-فعال-درایور-40-میلیمتری-و-باتری-15-ساعته",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/af094883cb5acc55fefc7ede7f6aa566dd157abb_1786571893.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "audio",
       "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 429000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 434000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.8,
-      "rating_count": 5908,
+      "rating": 3.1,
+      "rating_count": 67,
       "seller": "هلن موبایل",
-      "rank": 12,
+      "rank": 13,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده",
@@ -224168,12 +224096,12 @@
         "query": "هدفون و صوتی"
       },
       "supplier": {
-        "name": "لوازم جانبی موبایل توسعه",
-        "url": "https://www.digikala.com/seller/DX22D/"
+        "name": "ماهانرایانه",
+        "url": "https://www.digikala.com/seller/AJXHT/"
       },
       "signals": {
-        "price_change_pct": -19.36,
-        "rank_change": 2,
+        "price_change_pct": 0,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -224371,14 +224299,14 @@
       "brand": "متفرقه",
       "category_key": "audio",
       "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 424000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 3.4,
       "rating_count": 139,
       "seller": "هلن موبایل",
-      "rank": 13,
+      "rank": 14,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده",
@@ -224393,44 +224321,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "15109144",
-      "title": "هدفون بلوتوثی مدل p47m، برد 10 متر، عمر باتری 8 ساعت در پخش موسیقی، شیار کارت حافظه، جک 3.5 میلی‌متری و مقاومت در برابر رطوبت و عرق، بلوتوث نسخه 5",
-      "url": "https://www.digikala.com/product/dkp-15109144/هدفون-بلوتوثی-مدل-p47m-برد-10-متر-عمر-باتری-8-ساعت-در-پخش-موسیقی-شیار-کارت-حافظه-جک-35-میلیمتری-و-مقاومت-در-برابر-رطوبت-و-عرق-بلوتوث-نسخه-5",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/12995cc15fa3565537a0988b900d092254bf3014_1786571874.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "audio",
-      "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 1007040,
-      "list_price": 1049000,
-      "discount_percent": 4,
-      "rating": 3.1,
-      "rating_count": 73,
-      "seller": "گالری ٱکسین",
-      "rank": 14,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "فروشنده معتبر",
-        "بهترین قیمت در ۳۰ روز گذشته"
-      ],
-      "raw_ref": {
-        "query": "هدفون"
-      },
-      "supplier": {
-        "name": "تکنو مارکت تهران",
-        "url": "https://www.digikala.com/seller/HHVMD/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -224617,6 +224508,41 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "16689681",
+      "title": "هدفون بلوتوثی رو گوشی مدل P9، دارای شیار کارت حافظه و کلیدهای کنترل روی بدنه",
+      "url": "https://www.digikala.com/product/dkp-16689681/هدفون-بلوتوثی-رو-گوشی-مدل-p9-دارای-شیار-کارت-حافظه-و-کلیدهای-کنترل-روی-بدنه",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/bff07d681afe7d2d6b3e6b36fb1aec42fa4ec3a8_1786571880.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "audio",
+      "category_label": "هدفون و صوتی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 999000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.3,
+      "rating_count": 252,
+      "seller": "بیونا",
+      "rank": 15,
+      "available": true,
+      "badges": [
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "هدفون و صوتی"
+      },
+      "supplier": {
+        "name": "هوشمند نور ری",
+        "url": "https://www.digikala.com/seller/HAMHS/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -4,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "20334537",
       "title": "هدفون بلوتوثی توگوشی نوکسو مدل TN-3، با حذف نویز فعال ANC و حذف نویز محیطی ENC، بلوتوث 5.3، درایور 13 میلی‌متری، تا 6 ساعت پخش موسیقی، کیس شارژ 400 میلی‌امپر‌ساعتی و درگاه USB Type-C",
       "url": "https://www.digikala.com/product/dkp-20334537/هدفون-بلوتوثی-توگوشی-نوکسو-مدل-tn-3-با-حذف-نویز-فعال-anc-و-حذف-نویز-محیطی-enc-بلوتوث-53-درایور-13-میلیمتری-تا-6-ساعت-پخش-موسیقی-کیس-شارژ-400-میلیآمپرساعتی-و-درگاه-usb-type-c",
@@ -224786,6 +224712,43 @@
       "signals": {
         "price_change_pct": -0.6,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "15109144",
+      "title": "هدفون بلوتوثی مدل p47m، برد 10 متر، عمر باتری 8 ساعت در پخش موسیقی، شیار کارت حافظه، جک 3.5 میلی‌متری و مقاومت در برابر رطوبت و عرق، بلوتوث نسخه 5",
+      "url": "https://www.digikala.com/product/dkp-15109144/هدفون-بلوتوثی-مدل-p47m-برد-10-متر-عمر-باتری-8-ساعت-در-پخش-موسیقی-شیار-کارت-حافظه-جک-35-میلیمتری-و-مقاومت-در-برابر-رطوبت-و-عرق-بلوتوث-نسخه-5",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/12995cc15fa3565537a0988b900d092254bf3014_1786571874.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "audio",
+      "category_label": "هدفون و صوتی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 1007040,
+      "list_price": 1049000,
+      "discount_percent": 4,
+      "rating": 3.1,
+      "rating_count": 73,
+      "seller": "گالری ٱکسین",
+      "rank": 16,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "فروشنده معتبر",
+        "بهترین قیمت در ۳۰ روز گذشته"
+      ],
+      "raw_ref": {
+        "query": "هدفون و صوتی"
+      },
+      "supplier": {
+        "name": "تکنو مارکت تهران",
+        "url": "https://www.digikala.com/seller/HHVMD/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -224968,42 +224931,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "9432664",
-      "title": "هدفون بلوتوثی گردنی انکر مدل A3213 U2i با نویز کنسلینگ میکروفون (ENC)، درگاه شارژ USB Type-C، دارای میکروفون با فناوری حذف نویز CVC 8.0، طراحی ارگونومیک و راحت، پشتیبانی از دستیار صوتی و فرمان لمسی، مقاوم در برابر اب",
-      "url": "https://www.digikala.com/product/dkp-9432664/هدفون-بلوتوثی-گردنی-انکر-مدل-a3213-u2i-با-نویز-کنسلینگ-میکروفون-enc-درگاه-شارژ-usb-type-c-دارای-میکروفون-با-فناوری-حذف-نویز-cvc-80-طراحی-ارگونومیک-و-راحت-پشتیبانی-از-دستیار-صوتی-و-فرمان-لمسی-مقاوم-در-برابر-آب",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/26cbf8e722fbfcedf87fea650b52e5f10f41325b_1786533650.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "انکر",
-      "category_key": "audio",
-      "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 4203900,
-      "list_price": 5190000,
-      "discount_percent": 19,
-      "rating": 4.2,
-      "rating_count": 5844,
-      "seller": "آنا تجارت پیشرو",
-      "rank": 16,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "هدفون و صوتی"
-      },
-      "supplier": {
-        "name": "انکر الکترونیکس",
-        "url": "https://www.digikala.com/seller/ACKJC/"
-      },
-      "signals": {
-        "price_change_pct": 4.71,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "6406905",
       "title": "هدفون بی سیم CATear مدل P47M",
       "url": "https://www.digikala.com/product/dkp-6406905/هدفون-بی-سیم-catear-مدل-p47m",
@@ -225035,6 +224962,43 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "20913775",
+      "title": "هدفون بلوتوثی روگوشی جی‌بی‌ال مدل Tune 730 BT با صدای JBL Pure Bass، عمر باتری تا 76 ساعت، بلوتوث نسخه 6، اتصال چندنقطه‌ای و 2 میکروفون Beamforming",
+      "url": "https://www.digikala.com/product/dkp-20913775/هدفون-بلوتوثی-روگوشی-جیبیال-مدل-tune-730-bt-با-صدای-jbl-pure-bass-عمر-باتری-تا-76-ساعت-بلوتوث-نسخه-6-اتصال-چندنقطهای-و-2-میکروفون-beamforming",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/a25be061c95c0aeace43fb7ce74c20c7196ef211_1786571910.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "جی بی ال",
+      "category_key": "audio",
+      "category_label": "هدفون و صوتی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 10703200,
+      "list_price": 12592000,
+      "discount_percent": 15,
+      "rating": 4.3,
+      "rating_count": 52,
+      "seller": "دیجی‌کالا",
+      "rank": 16,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "ارسال سریع دیجی‌کالا",
+        "انبار دیجی‌کالا"
+      ],
+      "raw_ref": {
+        "query": "هدفون اسپیکر"
+      },
+      "supplier": {
+        "name": "پارس بلو",
+        "url": "https://www.digikala.com/seller/HAV9D/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 3,
         "is_new": false
       }
     },
@@ -225191,12 +225155,12 @@
       "brand": "متفرقه",
       "category_key": "audio",
       "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 4800000,
       "list_price": 5800000,
       "discount_percent": 17,
-      "rating": 4.3,
-      "rating_count": 458,
+      "rating": 4.4,
+      "rating_count": 460,
       "seller": "ایرانیان گروپ",
       "rank": 17,
       "available": true,
@@ -225215,26 +225179,26 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 2,
+        "rank_change": 0,
         "is_new": false
       }
     },
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "9198685",
-      "title": "هدفون بلوتوثی مدل P47 new version 5.0EDR با میکروفون، پشتیبانی از کارت حافظه TF و رادیو FM، قابلیت اتصال سیمی 3.5 میلی‌متری، کنترل موسیقی و تماس، مقاوم در برابر رطوبت و عرق",
-      "url": "https://www.digikala.com/product/dkp-9198685/هدفون-بلوتوثی-مدل-p47-new-version-50edr-با-میکروفون-پشتیبانی-از-کارت-حافظه-tf-و-رادیو-fm-قابلیت-اتصال-سیمی-35-میلیمتری-کنترل-موسیقی-و-تماس-مقاوم-در-برابر-رطوبت-و-عرق",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/409ce937ec0feeb147d656d0473e6b3f78e3a87a_1786533650.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "546343",
+      "title": "هدفون بلوتوثی مدل P47 بدون قابلیت نویز کنسلینگ، درگاه شارژ Micro USB، دارای شیار کارت حافظه",
+      "url": "https://www.digikala.com/product/dkp-546343/هدفون-بلوتوثی-مدل-p47-بدون-قابلیت-نویز-کنسلینگ-درگاه-شارژ-micro-usb-دارای-شیار-کارت-حافظه",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/4cb719dd4c0ea33bb25bcc23e280060cea06e90f_1745760214.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "audio",
       "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 450000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 448000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 3.7,
-      "rating_count": 529,
+      "rating_count": 3007,
       "seller": "گارد پخش ایرانیان",
       "rank": 17,
       "available": true,
@@ -225243,15 +225207,84 @@
         "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
-        "query": "هدفون"
+        "query": "هدفون و صوتی"
       },
       "supplier": {
-        "name": "لوازم جانبی پارس همراه",
-        "url": "https://www.digikala.com/seller/GRUMH/"
+        "name": "لوازم جانبی موبایل توسعه",
+        "url": "https://www.digikala.com/seller/DX22D/"
       },
       "signals": {
         "price_change_pct": 0,
         "rank_change": 2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "4228930",
+      "title": "هدفون بلوتوثی P39 فاقد نویز کنسلینگ، درگاه شارژ microUSB، دارای میکروفون داخلی",
+      "url": "https://www.digikala.com/product/dkp-4228930/هدفون-بلوتوثی-p39-فاقد-نویز-کنسلینگ-درگاه-شارژ-microusb-دارای-میکروفون-داخلی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/0d324cf2a3a2942cee762e79a34c1e044b41aa2f_1786533646.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "audio",
+      "category_label": "هدفون و صوتی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 2062400,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.7,
+      "rating_count": 5238,
+      "seller": "فونیکس همراه اصفهان",
+      "rank": 18,
+      "available": true,
+      "badges": [],
+      "raw_ref": {
+        "query": "هدفون اسپیکر"
+      },
+      "supplier": {
+        "name": "فروشگاه تسک هاب",
+        "url": "https://www.digikala.com/seller/HGJMX/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -11,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "9432664",
+      "title": "هدفون بلوتوثی گردنی انکر مدل A3213 U2i با نویز کنسلینگ میکروفون (ENC)، درگاه شارژ USB Type-C، دارای میکروفون با فناوری حذف نویز CVC 8.0، طراحی ارگونومیک و راحت، پشتیبانی از دستیار صوتی و فرمان لمسی، مقاوم در برابر اب",
+      "url": "https://www.digikala.com/product/dkp-9432664/هدفون-بلوتوثی-گردنی-انکر-مدل-a3213-u2i-با-نویز-کنسلینگ-میکروفون-enc-درگاه-شارژ-usb-type-c-دارای-میکروفون-با-فناوری-حذف-نویز-cvc-80-طراحی-ارگونومیک-و-راحت-پشتیبانی-از-دستیار-صوتی-و-فرمان-لمسی-مقاوم-در-برابر-آب",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/26cbf8e722fbfcedf87fea650b52e5f10f41325b_1786533650.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "انکر",
+      "category_key": "audio",
+      "category_label": "هدفون و صوتی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 4014920,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.2,
+      "rating_count": 5845,
+      "seller": "هوشمند تکنو  یوسفی",
+      "rank": 18,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "هدفون و صوتی"
+      },
+      "supplier": {
+        "name": "انکر الکترونیکس",
+        "url": "https://www.digikala.com/seller/ACKJC/"
+      },
+      "signals": {
+        "price_change_pct": -4.5,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -225288,77 +225321,6 @@
       "signals": {
         "price_change_pct": 0.45,
         "rank_change": -1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "3295428",
-      "title": "هدفون بلوتوثی مدل P47 EDR بدون قابلیت نویز کنسلینگ، درگاه USB Type-C، دارای شیار کارت حافظه، مقاومت در برابر رطوبت و عرق",
-      "url": "https://www.digikala.com/product/dkp-3295428/هدفون-بلوتوثی-مدل-p47-edr-بدون-قابلیت-نویز-کنسلینگ-درگاه-usb-type-c-دارای-شیار-کارت-حافظه-مقاومت-در-برابر-رطوبت-و-عرق",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/fdbdecc630e33385b8c709d4189dea308d0e116b_1786571871.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "audio",
-      "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 549000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.8,
-      "rating_count": 19810,
-      "seller": "آذرموبایل پلاس",
-      "rank": 18,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "هدفون و صوتی"
-      },
-      "supplier": {
-        "name": "لوازم جانبی طلوع اراک",
-        "url": "https://www.digikala.com/seller/G526S/"
-      },
-      "signals": {
-        "price_change_pct": 4.77,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "14390039",
-      "title": "هدفون بلوتوثی مدل Ultra Pods بدون نویز کنسلینگ، درگاه شارژ USB Type-C، دارای میکروفون داخلی، تا 9 ساعت پخش موسیقی، مقاوم در برابر گرد و غبار",
-      "url": "https://www.digikala.com/product/dkp-14390039/هدفون-بلوتوثی-مدل-ultra-pods-بدون-نویز-کنسلینگ-درگاه-شارژ-usb-type-c-دارای-میکروفون-داخلی-تا-9-ساعت-پخش-موسیقی-مقاوم-در-برابر-گرد-و-غبار",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/3f8dcf876a9ec409b40df581e33e97da692d4321_1745827621.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "audio",
-      "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 859900,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.3,
-      "rating_count": 893,
-      "seller": "جانبی موبایل توسعه",
-      "rank": 18,
-      "available": true,
-      "badges": [
-        "تنها 3 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "هدفون اسپیکر"
-      },
-      "supplier": {
-        "name": "ربانی مارکت",
-        "url": "https://www.digikala.com/seller/JAFYA/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
         "is_new": false
       }
     },
@@ -225688,37 +225650,71 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "20913775",
-      "title": "هدفون بلوتوثی روگوشی جی‌بی‌ال مدل Tune 730 BT با صدای JBL Pure Bass، عمر باتری تا 76 ساعت، بلوتوث نسخه 6، اتصال چندنقطه‌ای و 2 میکروفون Beamforming",
-      "url": "https://www.digikala.com/product/dkp-20913775/هدفون-بلوتوثی-روگوشی-جیبیال-مدل-tune-730-bt-با-صدای-jbl-pure-bass-عمر-باتری-تا-76-ساعت-بلوتوث-نسخه-6-اتصال-چندنقطهای-و-2-میکروفون-beamforming",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/a25be061c95c0aeace43fb7ce74c20c7196ef211_1786571910.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "جی بی ال",
+      "source_id": "16798416",
+      "title": "هدفون بلوتوثی روگوشی مدل P9 با نویز کنسلینگ فعال، رابط AUX و شیار کارت حافظه، پشتیبانی از رادیو FM، درایور 40 میلی‌متری و باتری 400 میلی‌امپرساعتی",
+      "url": "https://www.digikala.com/product/dkp-16798416/هدفون-بلوتوثی-روگوشی-مدل-p9-با-نویز-کنسلینگ-فعال-رابط-aux-و-شیار-کارت-حافظه-پشتیبانی-از-رادیو-fm-درایور-40-میلیمتری-و-باتری-400-میلیآمپرساعتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b05b1d46c584be60389cf36680ae1aa25a341b8c_1786571881.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
       "category_key": "audio",
       "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 10703200,
-      "list_price": 12592000,
-      "discount_percent": 15,
-      "rating": 4.3,
-      "rating_count": 52,
-      "seller": "دیجی‌کالا",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 923290,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.4,
+      "rating_count": 246,
+      "seller": " موبی تکس",
       "rank": 19,
       "available": true,
       "badges": [
-        "فروش ویژه",
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا"
+        "ارسال توسط فروشنده",
+        "تنها 2 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "هدفون و صوتی"
+      },
+      "supplier": {
+        "name": "نما نور شهر ری",
+        "url": "https://www.digikala.com/seller/HAC7U/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -9,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "14390039",
+      "title": "هدفون بلوتوثی مدل Ultra Pods بدون نویز کنسلینگ، درگاه شارژ USB Type-C، دارای میکروفون داخلی، تا 9 ساعت پخش موسیقی، مقاوم در برابر گرد و غبار",
+      "url": "https://www.digikala.com/product/dkp-14390039/هدفون-بلوتوثی-مدل-ultra-pods-بدون-نویز-کنسلینگ-درگاه-شارژ-usb-type-c-دارای-میکروفون-داخلی-تا-9-ساعت-پخش-موسیقی-مقاوم-در-برابر-گرد-و-غبار",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/3f8dcf876a9ec409b40df581e33e97da692d4321_1745827621.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "audio",
+      "category_label": "هدفون و صوتی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 859900,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3.3,
+      "rating_count": 893,
+      "seller": "جانبی موبایل توسعه",
+      "rank": 19,
+      "available": true,
+      "badges": [
+        "تنها 3 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "هدفون اسپیکر"
       },
       "supplier": {
-        "name": "پارس بلو",
-        "url": "https://www.digikala.com/seller/HAV9D/"
+        "name": "ربانی مارکت",
+        "url": "https://www.digikala.com/seller/JAFYA/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -2,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -226288,36 +226284,35 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "546343",
-      "title": "هدفون بلوتوثی مدل P47 بدون قابلیت نویز کنسلینگ، درگاه شارژ Micro USB، دارای شیار کارت حافظه",
-      "url": "https://www.digikala.com/product/dkp-546343/هدفون-بلوتوثی-مدل-p47-بدون-قابلیت-نویز-کنسلینگ-درگاه-شارژ-micro-usb-دارای-شیار-کارت-حافظه",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/4cb719dd4c0ea33bb25bcc23e280060cea06e90f_1745760214.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "5357021",
+      "title": "هدفون بلوتوثی P9 بدون قابلیت نویز کنسلینگ، درگاه شارژ microUSB",
+      "url": "https://www.digikala.com/product/dkp-5357021/هدفون-بلوتوثی-p9-بدون-قابلیت-نویز-کنسلینگ-درگاه-شارژ-microusb",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/fd3af48a452525a1ac26849f8f2a61a03dc76899_1745760226.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "audio",
       "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 448000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 900000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 3.7,
-      "rating_count": 3007,
-      "seller": "گارد پخش ایرانیان",
-      "rank": 19,
+      "rating": 3.6,
+      "rating_count": 1030,
+      "seller": "ون مدیا",
+      "rank": 20,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 1 عدد در انبار باقی مانده"
+        "ارسال توسط فروشنده"
       ],
       "raw_ref": {
         "query": "هدفون و صوتی"
       },
       "supplier": {
-        "name": "لوازم جانبی موبایل توسعه",
-        "url": "https://www.digikala.com/seller/DX22D/"
+        "name": "انبار مرکزی پخش",
+        "url": "https://www.digikala.com/seller/FXK2D/"
       },
       "signals": {
-        "price_change_pct": -1.97,
-        "rank_change": 1,
+        "price_change_pct": 0,
+        "rank_change": -17,
         "is_new": false
       }
     },
@@ -226368,7 +226363,7 @@
       "brand": "متفرقه",
       "category_key": "audio",
       "category_label": "هدفون و صوتی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 438000,
       "list_price": null,
       "discount_percent": 0,
@@ -226390,7 +226385,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -2,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -227106,7 +227101,7 @@
       "brand": "صنایع دستی فاخر",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 29980000,
       "list_price": null,
       "discount_percent": 0,
@@ -227129,6 +227124,41 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "7685549",
+      "title": "ابزار مجسمه سازی مدل Art tools بسته 8 عددی",
+      "url": "https://www.digikala.com/product/dkp-7685549/ابزار-مجسمه-سازی-مدل-art-tools",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/3629741d2b1a92cfcd4952c45e47de599800dfc6_1643458302.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "art",
+      "category_label": "هنر و صنایع دستی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 244000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.3,
+      "rating_count": 269,
+      "seller": "هنر نقاش",
+      "rank": 1,
+      "available": true,
+      "badges": [
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "لوازم هنری صنایع دستی"
+      },
+      "supplier": {
+        "name": "هنر نقاش",
+        "url": "https://www.digikala.com/seller/CARXG/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 3,
         "is_new": false
       }
     },
@@ -227247,7 +227277,7 @@
       "brand": "صنایع دستی فاخر",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 104250000,
       "list_price": 139000000,
       "discount_percent": 25,
@@ -227270,44 +227300,8 @@
         "url": "https://www.digikala.com/seller/C9FMD/"
       },
       "signals": {
-        "price_change_pct": -25,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "5026733",
-      "title": "ابزار سفالگری مدل 031 مجموعه 6 عددی",
-      "url": "https://www.digikala.com/product/dkp-5026733/ابزار-سفالگری-مدل-031-مجموعه-6-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/fc6fed9f44612557675631f72958a1b02f955ae6_1619553328.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "art",
-      "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 236000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.3,
-      "rating_count": 115,
-      "seller": "فروشگاه خواجو",
-      "rank": 2,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "لوازم هنری صنایع دستی"
-      },
-      "supplier": {
-        "name": "فروشگاه خواجو",
-        "url": "https://www.digikala.com/seller/C2SP9/"
-      },
-      "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -227321,14 +227315,14 @@
       "brand": "متفرقه",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 850000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4,
       "rating_count": 125,
       "seller": "هنر نقاش",
-      "rank": 3,
+      "rank": 2,
       "available": true,
       "badges": [
         "فروشنده معتبر"
@@ -227339,6 +227333,42 @@
       "supplier": {
         "name": "هنر نقاش",
         "url": "https://www.digikala.com/seller/CARXG/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "5026733",
+      "title": "ابزار سفالگری مدل 031 مجموعه 6 عددی",
+      "url": "https://www.digikala.com/product/dkp-5026733/ابزار-سفالگری-مدل-031-مجموعه-6-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/fc6fed9f44612557675631f72958a1b02f955ae6_1619553328.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "art",
+      "category_label": "هنر و صنایع دستی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 236000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.3,
+      "rating_count": 115,
+      "seller": "فروشگاه خواجو",
+      "rank": 3,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "لوازم هنری صنایع دستی"
+      },
+      "supplier": {
+        "name": "فروشگاه خواجو",
+        "url": "https://www.digikala.com/seller/C2SP9/"
       },
       "signals": {
         "price_change_pct": 0,
@@ -227497,7 +227527,7 @@
       "brand": "صنایع دستی فاخر",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 29980000,
       "list_price": null,
       "discount_percent": 0,
@@ -227519,42 +227549,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "7685549",
-      "title": "ابزار مجسمه سازی مدل Art tools بسته 8 عددی",
-      "url": "https://www.digikala.com/product/dkp-7685549/ابزار-مجسمه-سازی-مدل-art-tools",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/3629741d2b1a92cfcd4952c45e47de599800dfc6_1643458302.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "art",
-      "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 244000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.3,
-      "rating_count": 269,
-      "seller": "هنر نقاش",
-      "rank": 4,
-      "available": true,
-      "badges": [
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "هنر و صنایع دستی"
-      },
-      "supplier": {
-        "name": "هنر نقاش",
-        "url": "https://www.digikala.com/seller/CARXG/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -227782,7 +227777,7 @@
       "brand": "متفرقه",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 199000,
       "list_price": null,
       "discount_percent": 0,
@@ -227810,36 +227805,35 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "1786916",
-      "title": "کتاب تاریخ تحلیلی هنر نگارگری ایرانی اثر جمعی از نویسندگان نشر امیرکبیر",
-      "url": "https://www.digikala.com/product/dkp-1786916/کتاب-تاریخ-تحلیلی-هنر-نگارگری-ایرانی-اثر-جمعی-از-نویسندگان-نشر-امیرکبیر",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/112072706.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "انتشارات دانشگاه صنعتی امیرکبیر",
+      "source_id": "83688",
+      "title": "اموزش جامع طراحی با مداد",
+      "url": "https://www.digikala.com/product/dkp-83688/آموزش-جامع-طراحی-با-مداد",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/410431.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "پانا",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-11-27T18:50:56.157Z",
-      "price": 587340,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 347490,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 4.3,
-      "rating_count": 10,
-      "seller": "بوک باکس",
-      "rank": 5,
+      "rating": 3.7,
+      "rating_count": 41,
+      "seller": "نو آموز",
+      "rank": 4,
       "available": true,
       "badges": [
-        "فروشنده معتبر",
-        "تنها 1 عدد در انبار باقی مانده"
+        "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "هنر و صنایع دستی"
       },
       "supplier": {
-        "name": "بوک باکس",
-        "url": "https://www.digikala.com/seller/DVJTS/"
+        "name": "نو آموز",
+        "url": "https://www.digikala.com/seller/AD9K5/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": 2,
         "is_new": false
       }
     },
@@ -227955,19 +227949,55 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "11081923",
-      "title": "تابلو قلمزنی صنایع دستی فاخر مدل الیپس قاب خاتم و نقاشی طرح گل و مرغ برجسته کد 86p66-4f4gr",
-      "url": "https://www.digikala.com/product/dkp-11081923/تابلو-قلمزنی-صنایع-دستی-فاخر-مدل-الیپس-قاب-خاتم-و-نقاشی-طرح-گل-و-مرغ-برجسته-کد-86p66-4f4gr",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6b2ca1a3e87c47530c7b78659681c8eb94be98da_1681575694.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "7797918",
+      "title": "ورق چاپ دستی مدل لینولئوم 5 کد lino5",
+      "url": "https://www.digikala.com/product/dkp-7797918/ورق-چاپ-دستی-مدل-لینولئوم-5-کد-lino5",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/cb79f3f2640ae9dd8685425cb1271ebcc647190b_1644237592.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "art",
+      "category_label": "هنر و صنایع دستی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 959400,
+      "list_price": 1170000,
+      "discount_percent": 18,
+      "rating": 4.2,
+      "rating_count": 221,
+      "seller": "بازرگانی بخشنده",
+      "rank": 5,
+      "available": true,
+      "badges": [
+        "فروش ویژه",
+        "بهترین قیمت در ۳۰ روز گذشته"
+      ],
+      "raw_ref": {
+        "query": "لوازم هنری صنایع دستی"
+      },
+      "supplier": {
+        "name": "بازرگانی بخشنده",
+        "url": "https://www.digikala.com/seller/EC759/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "14402224",
+      "title": "تابلو قلمزنی مسی صنایع دستی فاخر مدل الیپس طرح گل و مرغ برجسته کد Gr68p58-3f4",
+      "url": "https://www.digikala.com/product/dkp-14402224/تابلو-قلمزنی-مسی-صنایع-دستی-فاخر-مدل-الیپس-طرح-گل-و-مرغ-برجسته-کد-gr68p58-3f4",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6cd26f7fda946783c3ba7ce034af5caed3d0daca_1707750694.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "صنایع دستی فاخر",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 39980000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 29980000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 4,
-      "rating_count": 2,
+      "rating": null,
+      "rating_count": 0,
       "seller": " صنایع دستی فاخر",
       "rank": 5,
       "available": true,
@@ -227983,43 +228013,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "7797918",
-      "title": "ورق چاپ دستی مدل لینولئوم 5 کد lino5",
-      "url": "https://www.digikala.com/product/dkp-7797918/ورق-چاپ-دستی-مدل-لینولئوم-5-کد-lino5",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/cb79f3f2640ae9dd8685425cb1271ebcc647190b_1644237592.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "art",
-      "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 959400,
-      "list_price": 1170000,
-      "discount_percent": 18,
-      "rating": 4.2,
-      "rating_count": 221,
-      "seller": "بازرگانی بخشنده",
-      "rank": 6,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "بهترین قیمت در ۳۰ روز گذشته"
-      ],
-      "raw_ref": {
-        "query": "لوازم هنری صنایع دستی"
-      },
-      "supplier": {
-        "name": "بازرگانی بخشنده",
-        "url": "https://www.digikala.com/seller/EC759/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": 2,
         "is_new": false
       }
     },
@@ -228201,95 +228195,27 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "44738",
-      "title": "کتاب مبانی هنرهای تجسمی، ارتباطات بصری اثر غلامحسین نامی",
-      "url": "https://www.digikala.com/product/dkp-44738/کتاب-مبانی-هنرهای-تجسمی-ارتباطات-بصری-اثر-غلامحسین-نامی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/224087.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "انتشارات توس",
-      "category_key": "art",
-      "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-29T10:45:18.326Z",
-      "price": 896040,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.3,
-      "rating_count": 89,
-      "seller": "عفیف کالا",
-      "rank": 6,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 2 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "هنر و صنایع دستی"
-      },
-      "supplier": {
-        "name": "تورگ بوک",
-        "url": "https://www.digikala.com/seller/6XXCR/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 3,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "83688",
-      "title": "اموزش جامع طراحی با مداد",
-      "url": "https://www.digikala.com/product/dkp-83688/آموزش-جامع-طراحی-با-مداد",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/410431.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "پانا",
-      "category_key": "art",
-      "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 347490,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3.7,
-      "rating_count": 41,
-      "seller": "نو آموز",
-      "rank": 6,
-      "available": true,
-      "badges": [
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "هنر و صنایع دستی"
-      },
-      "supplier": {
-        "name": "نو آموز",
-        "url": "https://www.digikala.com/seller/AD9K5/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "14402224",
-      "title": "تابلو قلمزنی مسی صنایع دستی فاخر مدل الیپس طرح گل و مرغ برجسته کد Gr68p58-3f4",
-      "url": "https://www.digikala.com/product/dkp-14402224/تابلو-قلمزنی-مسی-صنایع-دستی-فاخر-مدل-الیپس-طرح-گل-و-مرغ-برجسته-کد-gr68p58-3f4",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6cd26f7fda946783c3ba7ce034af5caed3d0daca_1707750694.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "14402341",
+      "title": "تابلو قلمزنی مسی صنایع دستی فاخر مدل الیپس طرح گل و مرغ برجسته کد Gr47p57in4030-2f4",
+      "url": "https://www.digikala.com/product/dkp-14402341/تابلو-قلمزنی-مسی-صنایع-دستی-فاخر-مدل-الیپس-طرح-گل-و-مرغ-برجسته-کد-gr47p57in4030-2f4",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b8db83ca921659629a25d68655113e0d3f3b3712_1707751399.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "صنایع دستی فاخر",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 29980000,
-      "list_price": null,
-      "discount_percent": 0,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 16485000,
+      "list_price": 21980000,
+      "discount_percent": 25,
       "rating": null,
       "rating_count": 0,
       "seller": " صنایع دستی فاخر",
-      "rank": 7,
+      "rank": 6,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده"
+        "فروش ویژه",
+        "ارسال توسط فروشنده",
+        "تنها 1 عدد در انبار باقی مانده",
+        "بهترین قیمت در ۳۰ روز گذشته"
       ],
       "raw_ref": {
         "query": "هنر و صنایع دستی"
@@ -228300,7 +228226,42 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": 3,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "1786916",
+      "title": "کتاب تاریخ تحلیلی هنر نگارگری ایرانی اثر جمعی از نویسندگان نشر امیرکبیر",
+      "url": "https://www.digikala.com/product/dkp-1786916/کتاب-تاریخ-تحلیلی-هنر-نگارگری-ایرانی-اثر-جمعی-از-نویسندگان-نشر-امیرکبیر",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/112072706.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "انتشارات دانشگاه صنعتی امیرکبیر",
+      "category_key": "art",
+      "category_label": "هنر و صنایع دستی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 590000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.3,
+      "rating_count": 10,
+      "seller": " کتاب اکنون",
+      "rank": 7,
+      "available": true,
+      "badges": [
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "هنر و صنایع دستی"
+      },
+      "supplier": {
+        "name": "بوک باکس",
+        "url": "https://www.digikala.com/seller/DVJTS/"
+      },
+      "signals": {
+        "price_change_pct": 0.45,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -228314,8 +228275,8 @@
       "brand": "متفرقه",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-29T10:45:18.326Z",
-      "price": 800000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 900000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4,
@@ -228325,8 +228286,7 @@
       "available": true,
       "badges": [
         "ارسال توسط فروشنده",
-        "فروشنده معتبر",
-        "تنها 1 عدد در انبار باقی مانده"
+        "فروشنده معتبر"
       ],
       "raw_ref": {
         "query": "لوازم هنری صنایع دستی"
@@ -228336,8 +228296,43 @@
         "url": "https://www.digikala.com/seller/DH7JA/"
       },
       "signals": {
+        "price_change_pct": 12.5,
+        "rank_change": 0,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "11081923",
+      "title": "تابلو قلمزنی صنایع دستی فاخر مدل الیپس قاب خاتم و نقاشی طرح گل و مرغ برجسته کد 86p66-4f4gr",
+      "url": "https://www.digikala.com/product/dkp-11081923/تابلو-قلمزنی-صنایع-دستی-فاخر-مدل-الیپس-قاب-خاتم-و-نقاشی-طرح-گل-و-مرغ-برجسته-کد-86p66-4f4gr",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6b2ca1a3e87c47530c7b78659681c8eb94be98da_1681575694.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "صنایع دستی فاخر",
+      "category_key": "art",
+      "category_label": "هنر و صنایع دستی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 39980000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4,
+      "rating_count": 2,
+      "seller": " صنایع دستی فاخر",
+      "rank": 8,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "هنر و صنایع دستی"
+      },
+      "supplier": {
+        "name": " صنایع دستی فاخر",
+        "url": "https://www.digikala.com/seller/C9FMD/"
+      },
+      "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -228351,14 +228346,14 @@
       "brand": "متفرقه",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 219500,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.3,
       "rating_count": 341,
       "seller": "هنر نقاش",
-      "rank": 7,
+      "rank": 8,
       "available": true,
       "badges": [
         "فروشنده معتبر",
@@ -228373,7 +228368,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -228558,72 +228553,36 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "4796681",
-      "title": "ابزار سفالگری مدل نفیس کد 05 مجموعه 6 عددی",
-      "url": "https://www.digikala.com/product/dkp-4796681/ابزار-سفالگری-مدل-نفیس-کد-05-مجموعه-6-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/657e4913661e30ffecfeeccb6b5c4476b7ac0199_1616859465.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "44738",
+      "title": "کتاب مبانی هنرهای تجسمی، ارتباطات بصری اثر غلامحسین نامی",
+      "url": "https://www.digikala.com/product/dkp-44738/کتاب-مبانی-هنرهای-تجسمی-ارتباطات-بصری-اثر-غلامحسین-نامی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/224087.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "انتشارات توس",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 324610,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 843200,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.3,
-      "rating_count": 276,
-      "seller": "مداد فروش",
-      "rank": 8,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر",
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "لوازم هنری صنایع دستی"
-      },
-      "supplier": {
-        "name": "کالایاری",
-        "url": "https://www.digikala.com/seller/CCEED/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 1,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "4281343",
-      "title": "ابزار سفالگری مدل FABE مجموعه 8عددی",
-      "url": "https://www.digikala.com/product/dkp-4281343/ابزار-سفالگری-فوندانتfabe-مجموعه-8عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e86aa58610dcde13b9a5a9e4ec12af9b1f648eee_1611219063.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "art",
-      "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 220000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4,
-      "rating_count": 29,
-      "seller": "تجارت لوازم تحریر ",
+      "rating_count": 89,
+      "seller": "تورگ بوک",
       "rank": 9,
       "available": true,
       "badges": [
-        "ارسال توسط فروشنده"
+        "ارسال توسط فروشنده",
+        "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
-        "query": "لوازم هنری صنایع دستی"
+        "query": "هنر و صنایع دستی"
       },
       "supplier": {
-        "name": "تجارت لوازم تحریر ",
-        "url": "https://www.digikala.com/seller/DH7JA/"
+        "name": "تورگ بوک",
+        "url": "https://www.digikala.com/seller/6XXCR/"
       },
       "signals": {
-        "price_change_pct": 0,
-        "rank_change": -1,
+        "price_change_pct": -5.9,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -228843,38 +228802,35 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "14402341",
-      "title": "تابلو قلمزنی مسی صنایع دستی فاخر مدل الیپس طرح گل و مرغ برجسته کد Gr47p57in4030-2f4",
-      "url": "https://www.digikala.com/product/dkp-14402341/تابلو-قلمزنی-مسی-صنایع-دستی-فاخر-مدل-الیپس-طرح-گل-و-مرغ-برجسته-کد-gr47p57in4030-2f4",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b8db83ca921659629a25d68655113e0d3f3b3712_1707751399.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "صنایع دستی فاخر",
+      "source_id": "4281343",
+      "title": "ابزار سفالگری مدل FABE مجموعه 8عددی",
+      "url": "https://www.digikala.com/product/dkp-4281343/ابزار-سفالگری-فوندانتfabe-مجموعه-8عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e86aa58610dcde13b9a5a9e4ec12af9b1f648eee_1611219063.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 16485000,
-      "list_price": 21980000,
-      "discount_percent": 25,
-      "rating": null,
-      "rating_count": 0,
-      "seller": " صنایع دستی فاخر",
-      "rank": 9,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 220000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4,
+      "rating_count": 29,
+      "seller": "تجارت لوازم تحریر ",
+      "rank": 10,
       "available": true,
       "badges": [
-        "فروش ویژه",
-        "ارسال توسط فروشنده",
-        "تنها 1 عدد در انبار باقی مانده",
-        "بهترین قیمت در ۳۰ روز گذشته"
+        "ارسال توسط فروشنده"
       ],
       "raw_ref": {
-        "query": "هنر و صنایع دستی"
+        "query": "لوازم هنری صنایع دستی"
       },
       "supplier": {
-        "name": " صنایع دستی فاخر",
-        "url": "https://www.digikala.com/seller/C9FMD/"
+        "name": "تجارت لوازم تحریر ",
+        "url": "https://www.digikala.com/seller/DH7JA/"
       },
       "signals": {
-        "price_change_pct": -25,
-        "rank_change": 0,
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -228987,6 +228943,42 @@
     {
       "schema_version": 1,
       "source": "digikala",
+      "source_id": "14942529",
+      "title": "تابلو قلمزنی مسی صنایع دستی فاخر مدل الیپس طرح گل و مرغ کد 47p39in30p24-2f5",
+      "url": "https://www.digikala.com/product/dkp-14942529/تابلو-قلمزنی-مسی-صنایع-دستی-فاخر-مدل-الیپس-طرح-گل-و-مرغ-کد-47p39in30p24-2f5",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/7910a54193aaf36cf4fdd211a85d99ccf29e03b8_1711719620.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "صنایع دستی فاخر",
+      "category_key": "art",
+      "category_label": "هنر و صنایع دستی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 13980000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": null,
+      "rating_count": 0,
+      "seller": " صنایع دستی فاخر",
+      "rank": 10,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "تنها 3 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "هنر و صنایع دستی"
+      },
+      "supplier": {
+        "name": " صنایع دستی فاخر",
+        "url": "https://www.digikala.com/seller/C9FMD/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": 2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
       "source_id": "10331765",
       "title": "شکلات خوری قلمزنی صنایع دستی فاخر مدل استادکار ریزقلم کد 41p21",
       "url": "https://www.digikala.com/product/dkp-10331765/شکلات-خوری-قلمزنی-صنایع-دستی-فاخر-مدل-استادکار-ریزقلم-کد-41p21",
@@ -228994,14 +228986,14 @@
       "brand": "صنایع دستی فاخر",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 44850000,
       "list_price": 59800000,
       "discount_percent": 25,
       "rating": null,
       "rating_count": 0,
       "seller": " صنایع دستی فاخر",
-      "rank": 10,
+      "rank": 11,
       "available": true,
       "badges": [
         "فروش ویژه",
@@ -229017,8 +229009,8 @@
         "url": "https://www.digikala.com/seller/C9FMD/"
       },
       "signals": {
-        "price_change_pct": -25,
-        "rank_change": 0,
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -229032,14 +229024,14 @@
       "brand": "متفرقه",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 129000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4,
       "rating_count": 901,
       "seller": "نوید آرت تهران",
-      "rank": 10,
+      "rank": 11,
       "available": true,
       "badges": [
         "ارسال سریع دیجی‌کالا",
@@ -229053,8 +229045,8 @@
         "url": "https://www.digikala.com/seller/CARXG/"
       },
       "signals": {
-        "price_change_pct": 0.39,
-        "rank_change": 10,
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -229307,14 +229299,14 @@
       "brand": "انتشارات قدیانی",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 896430,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.4,
       "rating_count": 40,
       "seller": "ماناکو",
-      "rank": 11,
+      "rank": 12,
       "available": true,
       "badges": [
         "تنها 3 عدد در انبار باقی مانده"
@@ -229328,7 +229320,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -229342,14 +229334,14 @@
       "brand": "به گز",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 399000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.5,
       "rating_count": 75,
       "seller": "فروشگاه خواجو",
-      "rank": 11,
+      "rank": 12,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده",
@@ -229364,43 +229356,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 9,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "14942529",
-      "title": "تابلو قلمزنی مسی صنایع دستی فاخر مدل الیپس طرح گل و مرغ کد 47p39in30p24-2f5",
-      "url": "https://www.digikala.com/product/dkp-14942529/تابلو-قلمزنی-مسی-صنایع-دستی-فاخر-مدل-الیپس-طرح-گل-و-مرغ-کد-47p39in30p24-2f5",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/7910a54193aaf36cf4fdd211a85d99ccf29e03b8_1711719620.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "صنایع دستی فاخر",
-      "category_key": "art",
-      "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 13980000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": null,
-      "rating_count": 0,
-      "seller": " صنایع دستی فاخر",
-      "rank": 12,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "تنها 3 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "هنر و صنایع دستی"
-      },
-      "supplier": {
-        "name": " صنایع دستی فاخر",
-        "url": "https://www.digikala.com/seller/C9FMD/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -229482,14 +229438,14 @@
       "brand": "متفرقه",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 220000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4,
       "rating_count": 40,
       "seller": "تجارت لوازم تحریر ",
-      "rank": 12,
+      "rank": 13,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده"
@@ -229503,7 +229459,7 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
@@ -229543,111 +229499,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "12500979",
-      "title": "ابزار سفالگری کد sofal08 مجموعه 8 عددی",
-      "url": "https://www.digikala.com/product/dkp-12500979/ابزار-سفالگری-کد-sofal08-مجموعه-8-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6f8adb495cd3f45e164611d103aa9a8d47a62ff5_1693740234.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "art",
-      "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T02:28:27.070Z",
-      "price": 490000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.3,
-      "rating_count": 44,
-      "seller": "تجارت لوازم تحریر ",
-      "rank": 13,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "لوازم هنری صنایع دستی"
-      },
-      "supplier": {
-        "name": "تجارت لوازم تحریر ",
-        "url": "https://www.digikala.com/seller/DH7JA/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 4,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "7563262",
-      "title": "کتاب کارگاه هنر 1 اثر جمعی از نویسندگان انتشارات موسسه فرهنگی مدرسه برهان",
-      "url": "https://www.digikala.com/product/dkp-7563262/کتاب-کارگاه-هنر-1-اثر-جمعی-از-نویسندگان-انتشارات-موسسه-فرهنگی-مدرسه-برهان",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/5f80a3bd27a2a943c53f989dcb38f7546dc64991_1642246893.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "انتشارات موسسه فرهنگی مدرسه برهان",
-      "category_key": "art",
-      "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 361840,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 3,
-      "rating_count": 1,
-      "seller": "ایرانکتاب",
-      "rank": 13,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "هنر و صنایع دستی"
-      },
-      "supplier": {
-        "name": "ایرانکتاب",
-        "url": "https://www.digikala.com/seller/E9MG7/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "4494461",
-      "title": "ابزار سفالگری کد 45 بسته 8 عددی",
-      "url": "https://www.digikala.com/product/dkp-4494461/ابزار-سفالگری-فوندانت-بسته-8-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e86aa58610dcde13b9a5a9e4ec12af9b1f648eee_1613630764.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "art",
-      "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 230000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.4,
-      "rating_count": 28,
-      "seller": "تجارت لوازم تحریر ",
-      "rank": 13,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده"
-      ],
-      "raw_ref": {
-        "query": "لوازم هنری صنایع دستی"
-      },
-      "supplier": {
-        "name": "تجارت لوازم تحریر ",
-        "url": "https://www.digikala.com/seller/DH7JA/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "16726843",
       "title": "تابلو قلمزنی مسی صنایع دستی فاخر مدل بهارستان کد Arden93p72in7050",
       "url": "https://www.digikala.com/product/dkp-16726843/تابلو-قلمزنی-مسی-صنایع-دستی-فاخر-مدل-بهارستان-کد-arden93p72in7050",
@@ -229655,14 +229506,14 @@
       "brand": "صنایع دستی فاخر",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 51000000,
       "list_price": 68000000,
       "discount_percent": 25,
       "rating": null,
       "rating_count": 0,
       "seller": " صنایع دستی فاخر",
-      "rank": 14,
+      "rank": 13,
       "available": true,
       "badges": [
         "فروش ویژه",
@@ -229678,7 +229529,79 @@
         "url": "https://www.digikala.com/seller/C9FMD/"
       },
       "signals": {
-        "price_change_pct": -25,
+        "price_change_pct": 0,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "4796681",
+      "title": "ابزار سفالگری مدل نفیس کد 05 مجموعه 6 عددی",
+      "url": "https://www.digikala.com/product/dkp-4796681/ابزار-سفالگری-مدل-نفیس-کد-05-مجموعه-6-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/657e4913661e30ffecfeeccb6b5c4476b7ac0199_1616859465.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "art",
+      "category_label": "هنر و صنایع دستی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 324610,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.3,
+      "rating_count": 276,
+      "seller": "مداد فروش",
+      "rank": 14,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر",
+        "تنها 1 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "لوازم هنری صنایع دستی"
+      },
+      "supplier": {
+        "name": "کالایاری",
+        "url": "https://www.digikala.com/seller/CCEED/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -6,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "7563262",
+      "title": "کتاب کارگاه هنر 1 اثر جمعی از نویسندگان انتشارات موسسه فرهنگی مدرسه برهان",
+      "url": "https://www.digikala.com/product/dkp-7563262/کتاب-کارگاه-هنر-1-اثر-جمعی-از-نویسندگان-انتشارات-موسسه-فرهنگی-مدرسه-برهان",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/5f80a3bd27a2a943c53f989dcb38f7546dc64991_1642246893.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "انتشارات موسسه فرهنگی مدرسه برهان",
+      "category_key": "art",
+      "category_label": "هنر و صنایع دستی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 361840,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 3,
+      "rating_count": 1,
+      "seller": "ایرانکتاب",
+      "rank": 14,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "هنر و صنایع دستی"
+      },
+      "supplier": {
+        "name": "ایرانکتاب",
+        "url": "https://www.digikala.com/seller/E9MG7/"
+      },
+      "signals": {
+        "price_change_pct": 0,
         "rank_change": -1,
         "is_new": false
       }
@@ -229970,36 +229893,35 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "5609492",
-      "title": "ابزار سفالگری مدل ch-800 مجموعه 6 عددی",
-      "url": "https://www.digikala.com/product/dkp-5609492/ابزار-سفالگری-مدل-ch-800-مجموعه-6-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/9288ac1ac5806dd1ae7e82a3260f5052318b0aa7_1624813089.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "source_id": "12500979",
+      "title": "ابزار سفالگری کد sofal08 مجموعه 8 عددی",
+      "url": "https://www.digikala.com/product/dkp-12500979/ابزار-سفالگری-کد-sofal08-مجموعه-8-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6f8adb495cd3f45e164611d103aa9a8d47a62ff5_1693740234.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
       "brand": "متفرقه",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 340000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 490000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 4.2,
-      "rating_count": 177,
-      "seller": "فروشگاه افق تهران",
-      "rank": 14,
+      "rating": 4.3,
+      "rating_count": 44,
+      "seller": "تجارت لوازم تحریر ",
+      "rank": 15,
       "available": true,
       "badges": [
-        "ارسال سریع دیجی‌کالا",
-        "انبار دیجی‌کالا"
+        "ارسال توسط فروشنده"
       ],
       "raw_ref": {
         "query": "لوازم هنری صنایع دستی"
       },
       "supplier": {
-        "name": "مهستان آرت",
-        "url": "https://www.digikala.com/seller/EMZA2/"
+        "name": "تجارت لوازم تحریر ",
+        "url": "https://www.digikala.com/seller/DH7JA/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 2,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -230224,37 +230146,72 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "2519039",
-      "title": "کارگاه گلدوزی مدل sew11 مجموعه 3 عددی",
-      "url": "https://www.digikala.com/product/dkp-2519039/کارگاه-گلدوزی-مدل-sew11-مجموعه-3-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/119569174.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "11305363",
+      "title": "تابلو قلمزنی صنایع دستی فاخر مدل پدیده هنری طرح راز گلشن کد Magnificent-Art75Octagonal",
+      "url": "https://www.digikala.com/product/dkp-11305363/تابلو-قلمزنی-صنایع-دستی-فاخر-مدل-پدیده-هنری-طرح-راز-گلشن-کد-magnificent-art75octagonal",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/62c810b4f5aa0864eb4f6ef3bc7d7c4cb4eeedfa_1683723281.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "صنایع دستی فاخر",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 384800,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4,
-      "rating_count": 721,
-      "seller": "میرادوخت",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 98884350,
+      "list_price": 131845800,
+      "discount_percent": 25,
+      "rating": null,
+      "rating_count": 0,
+      "seller": " صنایع دستی فاخر",
       "rank": 15,
       "available": true,
       "badges": [
-        "انبار دیجی‌کالا",
-        "فروشنده معتبر",
-        "تنها 3 عدد در انبار باقی مانده"
+        "فروش ویژه",
+        "ارسال توسط فروشنده",
+        "تنها 1 عدد در انبار باقی مانده"
       ],
       "raw_ref": {
         "query": "هنر و صنایع دستی"
       },
       "supplier": {
-        "name": "پخش خرازی ماهور",
-        "url": "https://www.digikala.com/seller/DXZTM/"
+        "name": " صنایع دستی فاخر",
+        "url": "https://www.digikala.com/seller/C9FMD/"
       },
       "signals": {
-        "price_change_pct": 6.01,
-        "rank_change": 3,
+        "price_change_pct": 0,
+        "rank_change": 2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "4494461",
+      "title": "ابزار سفالگری کد 45 بسته 8 عددی",
+      "url": "https://www.digikala.com/product/dkp-4494461/ابزار-سفالگری-فوندانت-بسته-8-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e86aa58610dcde13b9a5a9e4ec12af9b1f648eee_1613630764.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "art",
+      "category_label": "هنر و صنایع دستی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 230000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.4,
+      "rating_count": 28,
+      "seller": "تجارت لوازم تحریر ",
+      "rank": 16,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده"
+      ],
+      "raw_ref": {
+        "query": "لوازم هنری صنایع دستی"
+      },
+      "supplier": {
+        "name": "تجارت لوازم تحریر ",
+        "url": "https://www.digikala.com/seller/DH7JA/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -230268,7 +230225,7 @@
       "brand": "صنایع دستی فاخر",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 14985000,
       "list_price": 19980000,
       "discount_percent": 25,
@@ -230291,8 +230248,8 @@
         "url": "https://www.digikala.com/seller/C9FMD/"
       },
       "signals": {
-        "price_change_pct": -25,
-        "rank_change": -1,
+        "price_change_pct": 0,
+        "rank_change": 0,
         "is_new": false
       }
     },
@@ -230610,73 +230567,36 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "9415629",
-      "title": "ابزار سفالگری به گز مدل ارت لاین مجموعه 8 عددی",
-      "url": "https://www.digikala.com/product/dkp-9415629/ابزار-سفالگری-به-گز-مدل-آرت-لاین",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/d72bd4d519e2857e6f8f7ea549d64efb86a60e89_1662829991.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "به گز",
+      "source_id": "5609492",
+      "title": "ابزار سفالگری مدل ch-800 مجموعه 6 عددی",
+      "url": "https://www.digikala.com/product/dkp-5609492/ابزار-سفالگری-مدل-ch-800-مجموعه-6-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/9288ac1ac5806dd1ae7e82a3260f5052318b0aa7_1624813089.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T02:28:27.070Z",
-      "price": 259000,
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 340000,
       "list_price": null,
       "discount_percent": 0,
-      "rating": 4.3,
-      "rating_count": 44,
-      "seller": "فروشگاه خواجو",
-      "rank": 16,
+      "rating": 4.2,
+      "rating_count": 177,
+      "seller": "فروشگاه افق تهران",
+      "rank": 17,
       "available": true,
       "badges": [
         "ارسال سریع دیجی‌کالا",
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
-      ],
-      "raw_ref": {
-        "query": "هنر و صنایع دستی"
-      },
-      "supplier": {
-        "name": "فروشگاه خواجو",
-        "url": "https://www.digikala.com/seller/C2SP9/"
-      },
-      "signals": {
-        "price_change_pct": 0,
-        "rank_change": 3,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "9287786",
-      "title": "ابزار سفالگری به گز مدل قلم مجسمه سازی مجموعه 5 عددی",
-      "url": "https://www.digikala.com/product/dkp-9287786/ابزار-سفالگری-به-گز-مدل-قلم-مجسمه-سازی-مجموعه-5-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/72eeac8014593151af7e935e924fca1319e800da_1661527299.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "به گز",
-      "category_key": "art",
-      "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 615000,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4.4,
-      "rating_count": 45,
-      "seller": "ابزار هنر",
-      "rank": 16,
-      "available": true,
-      "badges": [
-        "ارسال توسط فروشنده",
-        "فروشنده معتبر"
+        "انبار دیجی‌کالا"
       ],
       "raw_ref": {
         "query": "لوازم هنری صنایع دستی"
       },
       "supplier": {
-        "name": "ابزار هنر",
-        "url": "https://www.digikala.com/seller/5AHWS/"
+        "name": "مهستان آرت",
+        "url": "https://www.digikala.com/seller/EMZA2/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": 1,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -230891,43 +230811,6 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "11305363",
-      "title": "تابلو قلمزنی صنایع دستی فاخر مدل پدیده هنری طرح راز گلشن کد Magnificent-Art75Octagonal",
-      "url": "https://www.digikala.com/product/dkp-11305363/تابلو-قلمزنی-صنایع-دستی-فاخر-مدل-پدیده-هنری-طرح-راز-گلشن-کد-magnificent-art75octagonal",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/62c810b4f5aa0864eb4f6ef3bc7d7c4cb4eeedfa_1683723281.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "صنایع دستی فاخر",
-      "category_key": "art",
-      "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 98884350,
-      "list_price": 131845800,
-      "discount_percent": 25,
-      "rating": null,
-      "rating_count": 0,
-      "seller": " صنایع دستی فاخر",
-      "rank": 17,
-      "available": true,
-      "badges": [
-        "فروش ویژه",
-        "ارسال توسط فروشنده",
-        "تنها 1 عدد در انبار باقی مانده"
-      ],
-      "raw_ref": {
-        "query": "هنر و صنایع دستی"
-      },
-      "supplier": {
-        "name": " صنایع دستی فاخر",
-        "url": "https://www.digikala.com/seller/C9FMD/"
-      },
-      "signals": {
-        "price_change_pct": -25,
-        "rank_change": 0,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
       "source_id": "20656344",
       "title": "قلمدان خاتم کاری مدل نقاشی گل و مرغ",
       "url": "https://www.digikala.com/product/dkp-20656344/قلمدان-خاتم-کاری-مدل-نقاشی-گل-و-مرغ",
@@ -230935,14 +230818,14 @@
       "brand": "فراز هنر",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 4300000,
       "list_price": null,
       "discount_percent": 0,
       "rating": null,
       "rating_count": 0,
       "seller": "فراز هنر شاپ",
-      "rank": 18,
+      "rank": 17,
       "available": true,
       "badges": [
         "ارسال توسط فروشنده"
@@ -230956,7 +230839,80 @@
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -4,
+        "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "2519039",
+      "title": "کارگاه گلدوزی مدل sew11 مجموعه 3 عددی",
+      "url": "https://www.digikala.com/product/dkp-2519039/کارگاه-گلدوزی-مدل-sew11-مجموعه-3-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/119569174.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "art",
+      "category_label": "هنر و صنایع دستی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 384800,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4,
+      "rating_count": 721,
+      "seller": "میرادوخت",
+      "rank": 18,
+      "available": true,
+      "badges": [
+        "انبار دیجی‌کالا",
+        "فروشنده معتبر",
+        "تنها 3 عدد در انبار باقی مانده"
+      ],
+      "raw_ref": {
+        "query": "هنر و صنایع دستی"
+      },
+      "supplier": {
+        "name": "پخش خرازی ماهور",
+        "url": "https://www.digikala.com/seller/DXZTM/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -3,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "9287786",
+      "title": "ابزار سفالگری به گز مدل قلم مجسمه سازی مجموعه 5 عددی",
+      "url": "https://www.digikala.com/product/dkp-9287786/ابزار-سفالگری-به-گز-مدل-قلم-مجسمه-سازی-مجموعه-5-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/72eeac8014593151af7e935e924fca1319e800da_1661527299.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "به گز",
+      "category_key": "art",
+      "category_label": "هنر و صنایع دستی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 615000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.4,
+      "rating_count": 45,
+      "seller": "ابزار هنر",
+      "rank": 18,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "لوازم هنری صنایع دستی"
+      },
+      "supplier": {
+        "name": "ابزار هنر",
+        "url": "https://www.digikala.com/seller/5AHWS/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -2,
         "is_new": false
       }
     },
@@ -231379,56 +231335,24 @@
     {
       "schema_version": 1,
       "source": "digikala",
-      "source_id": "4416503",
-      "title": "خمیر و ابزار مجسمه سازی مجسمه سازی کد‌ 007 بسته 12 عددی به همراه ابزار",
-      "url": "https://www.digikala.com/product/dkp-4416503/خمیر-مجسمه-سازی-کد-007-بسته-12-عددی-به-همراه-ابزار",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/212ab157a641519f8bd2ecbea0fb375ac796b34d_1612725837.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
+      "source_id": "9415629",
+      "title": "ابزار سفالگری به گز مدل ارت لاین مجموعه 8 عددی",
+      "url": "https://www.digikala.com/product/dkp-9415629/ابزار-سفالگری-به-گز-مدل-آرت-لاین",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d72bd4d519e2857e6f8f7ea549d64efb86a60e89_1662829991.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "به گز",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
-      "price": 144180,
-      "list_price": null,
-      "discount_percent": 0,
-      "rating": 4,
-      "rating_count": 3262,
-      "seller": "بازرگانی مدرسی",
-      "rank": 18,
-      "available": true,
-      "badges": [],
-      "raw_ref": {
-        "query": "لوازم هنری صنایع دستی"
-      },
-      "supplier": {
-        "name": "بازرگانی مدرسی",
-        "url": "https://www.digikala.com/seller/C3WF9/"
-      },
-      "signals": {
-        "price_change_pct": 11.33,
-        "rank_change": 2,
-        "is_new": false
-      }
-    },
-    {
-      "schema_version": 1,
-      "source": "digikala",
-      "source_id": "7912855",
-      "title": "ابزار سفالگری مدل art tools بسته 8 عددی",
-      "url": "https://www.digikala.com/product/dkp-7912855/ابزار-سفالگری-مدل-art-tools-بسته-8-عددی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/d3221696f1679bbf9bbc4d4970c826309d390fc1_1645427272.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-      "brand": "متفرقه",
-      "category_key": "art",
-      "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 259000,
       "list_price": null,
       "discount_percent": 0,
       "rating": 4.3,
-      "rating_count": 82,
-      "seller": "فروشگاه آژیراک",
+      "rating_count": 44,
+      "seller": "فروشگاه خواجو",
       "rank": 19,
       "available": true,
       "badges": [
+        "ارسال سریع دیجی‌کالا",
         "ارسال توسط فروشنده",
         "فروشنده معتبر"
       ],
@@ -231436,12 +231360,12 @@
         "query": "هنر و صنایع دستی"
       },
       "supplier": {
-        "name": "تجارت لوازم تحریر ",
-        "url": "https://www.digikala.com/seller/DH7JA/"
+        "name": "فروشگاه خواجو",
+        "url": "https://www.digikala.com/seller/C2SP9/"
       },
       "signals": {
         "price_change_pct": 0,
-        "rank_change": -1,
+        "rank_change": -3,
         "is_new": false
       }
     },
@@ -231455,7 +231379,7 @@
       "brand": "متفرقه",
       "category_key": "art",
       "category_label": "هنر و صنایع دستی",
-      "observed_at": "2026-12-31T22:04:55.979Z",
+      "observed_at": "2027-01-01T08:03:40.846Z",
       "price": 4467430,
       "list_price": null,
       "discount_percent": 0,
@@ -231838,6 +231762,75 @@
       "signals": {
         "price_change_pct": 0,
         "rank_change": 1,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "4416503",
+      "title": "خمیر و ابزار مجسمه سازی مجسمه سازی کد‌ 007 بسته 12 عددی به همراه ابزار",
+      "url": "https://www.digikala.com/product/dkp-4416503/خمیر-مجسمه-سازی-کد-007-بسته-12-عددی-به-همراه-ابزار",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/212ab157a641519f8bd2ecbea0fb375ac796b34d_1612725837.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "art",
+      "category_label": "هنر و صنایع دستی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 144180,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4,
+      "rating_count": 3262,
+      "seller": "بازرگانی مدرسی",
+      "rank": 20,
+      "available": true,
+      "badges": [],
+      "raw_ref": {
+        "query": "لوازم هنری صنایع دستی"
+      },
+      "supplier": {
+        "name": "بازرگانی مدرسی",
+        "url": "https://www.digikala.com/seller/C3WF9/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -2,
+        "is_new": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "source": "digikala",
+      "source_id": "7912855",
+      "title": "ابزار سفالگری مدل art tools بسته 8 عددی",
+      "url": "https://www.digikala.com/product/dkp-7912855/ابزار-سفالگری-مدل-art-tools-بسته-8-عددی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d3221696f1679bbf9bbc4d4970c826309d390fc1_1645427272.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "brand": "متفرقه",
+      "category_key": "art",
+      "category_label": "هنر و صنایع دستی",
+      "observed_at": "2027-01-01T08:03:40.846Z",
+      "price": 259000,
+      "list_price": null,
+      "discount_percent": 0,
+      "rating": 4.3,
+      "rating_count": 82,
+      "seller": "فروشگاه آژیراک",
+      "rank": 20,
+      "available": true,
+      "badges": [
+        "ارسال توسط فروشنده",
+        "فروشنده معتبر"
+      ],
+      "raw_ref": {
+        "query": "هنر و صنایع دستی"
+      },
+      "supplier": {
+        "name": "تجارت لوازم تحریر ",
+        "url": "https://www.digikala.com/seller/DH7JA/"
+      },
+      "signals": {
+        "price_change_pct": 0,
+        "rank_change": -1,
         "is_new": false
       }
     },
