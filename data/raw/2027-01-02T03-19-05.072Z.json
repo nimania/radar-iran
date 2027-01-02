@@ -1,0 +1,191 @@
+{
+  "generated_at": "2027-01-02T03:19:05.072Z",
+  "source": "digikala-mcp",
+  "mode": "rotating",
+  "categories": {
+    "wearables": {
+      "label": "ساعت و گجت پوشیدنی",
+      "queries": [
+        "ساعت هوشمند",
+        "ساعت و گجت پوشیدنی",
+        "ساعت"
+      ],
+      "results": [
+        {
+          "query": "ساعت هوشمند",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "ساعت و گجت پوشیدنی",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "ساعت",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        }
+      ]
+    },
+    "lighting": {
+      "label": "روشنایی",
+      "queries": [
+        "چراغ روشنایی",
+        "روشنایی",
+        "چراغ"
+      ],
+      "results": [
+        {
+          "query": "چراغ روشنایی",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "روشنایی",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "چراغ",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        }
+      ]
+    },
+    "fashion-men": {
+      "label": "مد و پوشاک مردانه",
+      "queries": [
+        "لباس مردانه",
+        "مد و پوشاک مردانه",
+        "لباس"
+      ],
+      "results": [
+        {
+          "query": "لباس مردانه",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "مد و پوشاک مردانه",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "لباس",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        }
+      ]
+    },
+    "music": {
+      "label": "موسیقی و ساز",
+      "queries": [
+        "ساز موسیقی",
+        "موسیقی و ساز",
+        "ساز"
+      ],
+      "results": [
+        {
+          "query": "ساز موسیقی",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "موسیقی و ساز",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "ساز",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        }
+      ]
+    }
+  }
+}
