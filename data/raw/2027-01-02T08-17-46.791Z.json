@@ -1,0 +1,191 @@
+{
+  "generated_at": "2027-01-02T08:17:46.791Z",
+  "source": "digikala-mcp",
+  "mode": "rotating",
+  "categories": {
+    "office": {
+      "label": "ماشین‌های اداری",
+      "queries": [
+        "پرینتر ماشین اداری",
+        "ماشین‌های اداری",
+        "پرینتر"
+      ],
+      "results": [
+        {
+          "query": "پرینتر ماشین اداری",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "ماشین‌های اداری",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "پرینتر",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        }
+      ]
+    },
+    "restaurant": {
+      "label": "تجهیزات رستوران و غذا",
+      "queries": [
+        "تجهیزات آشپزخانه صنعتی",
+        "تجهیزات رستوران و غذا",
+        "تجهیزات"
+      ],
+      "results": [
+        {
+          "query": "تجهیزات آشپزخانه صنعتی",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "تجهیزات رستوران و غذا",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "تجهیزات",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        }
+      ]
+    },
+    "toys": {
+      "label": "اسباب‌بازی",
+      "queries": [
+        "اسباب بازی",
+        "اسباب‌بازی",
+        "اسباب"
+      ],
+      "results": [
+        {
+          "query": "اسباب بازی",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "اسباب‌بازی",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "اسباب",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        }
+      ]
+    },
+    "pets": {
+      "label": "حیوانات خانگی",
+      "queries": [
+        "لوازم حیوانات خانگی",
+        "حیوانات خانگی",
+        "لوازم"
+      ],
+      "results": [
+        {
+          "query": "لوازم حیوانات خانگی",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "حیوانات خانگی",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        },
+        {
+          "query": "لوازم",
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Digikala rejected the request with HTTP 403. Rephrase or narrow the query, and do not repeat it as-is."
+              }
+            ],
+            "isError": true
+          }
+        }
+      ]
+    }
+  }
+}
